@@ -23,6 +23,8 @@ namespace Soenneker.Slack.OpenApiClient.Models
             else if (parseNode.GetChildNode("code_channel") is { } nullNodeCodeChannel && nullNodeCodeChannel.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) CodeChannel = null;
             if (parseNode.GetChildNode("has_slack_connect_invite_created") is null) { _explicitNullValueHasSlackConnectInviteCreated = default!; _explicitNullProperties?.Remove("has_slack_connect_invite_created"); }
             else if (parseNode.GetChildNode("has_slack_connect_invite_created") is { } nullNodeHasSlackConnectInviteCreated && nullNodeHasSlackConnectInviteCreated.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) HasSlackConnectInviteCreated = null;
+            if (parseNode.GetChildNode("is_channel_setup_eligible") is null) { _explicitNullValueIsChannelSetupEligible = default!; _explicitNullProperties?.Remove("is_channel_setup_eligible"); }
+            else if (parseNode.GetChildNode("is_channel_setup_eligible") is { } nullNodeIsChannelSetupEligible && nullNodeIsChannelSetupEligible.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) IsChannelSetupEligible = null;
             if (parseNode.GetChildNode("is_dormant") is null) { _explicitNullValueIsDormant = default!; _explicitNullProperties?.Remove("is_dormant"); }
             else if (parseNode.GetChildNode("is_dormant") is { } nullNodeIsDormant && nullNodeIsDormant.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) IsDormant = null;
             if (parseNode.GetChildNode("record_channel") is null) { _explicitNullValueRecordChannel = default!; _explicitNullProperties?.Remove("record_channel"); }
@@ -58,6 +60,9 @@ namespace Soenneker.Slack.OpenApiClient.Models
         /// <summary>The has_slack_connect_invite_created property</summary>
         public bool? HasSlackConnectInviteCreated { get => _explicitNullValueHasSlackConnectInviteCreated; set { _explicitNullValueHasSlackConnectInviteCreated = value; AdditionalData?.Remove("has_slack_connect_invite_created"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("has_slack_connect_invite_created"); else _explicitNullProperties?.Remove("has_slack_connect_invite_created"); } }
         private bool? _explicitNullValueHasSlackConnectInviteCreated = default!;
+        /// <summary>The is_channel_setup_eligible property</summary>
+        public bool? IsChannelSetupEligible { get => _explicitNullValueIsChannelSetupEligible; set { _explicitNullValueIsChannelSetupEligible = value; AdditionalData?.Remove("is_channel_setup_eligible"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("is_channel_setup_eligible"); else _explicitNullProperties?.Remove("is_channel_setup_eligible"); } }
+        private bool? _explicitNullValueIsChannelSetupEligible = default!;
         /// <summary>The is_dormant property</summary>
         public bool? IsDormant { get => _explicitNullValueIsDormant; set { _explicitNullValueIsDormant = value; AdditionalData?.Remove("is_dormant"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("is_dormant"); else _explicitNullProperties?.Remove("is_dormant"); } }
         private bool? _explicitNullValueIsDormant = default!;
@@ -114,11 +119,12 @@ namespace Soenneker.Slack.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(7)
+            return new Dictionary<string, Action<IParseNode>>(8)
             {
                 { "agent_session", n => { AgentSession = n.GetObjectValue<global::Soenneker.Slack.OpenApiClient.Models.AgentSession3>(global::Soenneker.Slack.OpenApiClient.Models.AgentSession3.CreateFromDiscriminatorValue); } },
                 { "code_channel", n => { CodeChannel = n.GetObjectValue<global::Soenneker.Slack.OpenApiClient.Models.CodeChannel>(global::Soenneker.Slack.OpenApiClient.Models.CodeChannel.CreateFromDiscriminatorValue); } },
                 { "has_slack_connect_invite_created", n => { HasSlackConnectInviteCreated = n.GetBoolValue(); } },
+                { "is_channel_setup_eligible", n => { IsChannelSetupEligible = n.GetBoolValue(); } },
                 { "is_dormant", n => { IsDormant = n.GetBoolValue(); } },
                 { "record_channel", n => { RecordChannel = n.GetObjectValue<global::Soenneker.Slack.OpenApiClient.Models.RecordChannel>(global::Soenneker.Slack.OpenApiClient.Models.RecordChannel.CreateFromDiscriminatorValue); } },
                 { "tabs", n => { Tabs = n.GetCollectionOfObjectValues<global::Soenneker.Slack.OpenApiClient.Models.Tab2>(global::Soenneker.Slack.OpenApiClient.Models.Tab2.CreateFromDiscriminatorValue)?.AsList(); } },
@@ -135,6 +141,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
             writer.WriteObjectValue<global::Soenneker.Slack.OpenApiClient.Models.AgentSession3>("agent_session", AgentSession);
             writer.WriteObjectValue<global::Soenneker.Slack.OpenApiClient.Models.CodeChannel>("code_channel", CodeChannel);
             writer.WriteBoolValue("has_slack_connect_invite_created", HasSlackConnectInviteCreated);
+            writer.WriteBoolValue("is_channel_setup_eligible", IsChannelSetupEligible);
             writer.WriteBoolValue("is_dormant", IsDormant);
             writer.WriteObjectValue<global::Soenneker.Slack.OpenApiClient.Models.RecordChannel>("record_channel", RecordChannel);
             writer.WriteCollectionOfObjectValues<global::Soenneker.Slack.OpenApiClient.Models.Tab2>("tabs", Tabs);

@@ -37,6 +37,8 @@ namespace Soenneker.Slack.OpenApiClient.Models
             else if (parseNode.GetChildNode("is_official") is { } nullNodeIsOfficial && nullNodeIsOfficial.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) IsOfficial = null;
             if (parseNode.GetChildNode("library_count") is null) { _explicitNullValueLibraryCount = default!; _explicitNullProperties?.Remove("library_count"); }
             else if (parseNode.GetChildNode("library_count") is { } nullNodeLibraryCount && nullNodeLibraryCount.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) LibraryCount = null;
+            if (parseNode.GetChildNode("mcp_servers") is null) { _explicitNullValueMcpServers = default!; _explicitNullProperties?.Remove("mcp_servers"); }
+            else if (parseNode.GetChildNode("mcp_servers") is { } nullNodeMcpServers && nullNodeMcpServers.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) McpServers = null;
             if (parseNode.GetChildNode("usage_count") is null) { _explicitNullValueUsageCount = default!; _explicitNullProperties?.Remove("usage_count"); }
             else if (parseNode.GetChildNode("usage_count") is { } nullNodeUsageCount && nullNodeUsageCount.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) UsageCount = null;
             if (parseNode.GetChildNode("visibility") is null) { _explicitNullValueVisibility = default!; _explicitNullProperties?.Remove("visibility"); }
@@ -117,6 +119,16 @@ namespace Soenneker.Slack.OpenApiClient.Models
         /// <summary>The library_count property</summary>
         public double? LibraryCount { get => _explicitNullValueLibraryCount; set { _explicitNullValueLibraryCount = value; AdditionalData?.Remove("library_count"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("library_count"); else _explicitNullProperties?.Remove("library_count"); } }
         private double? _explicitNullValueLibraryCount = default!;
+        /// <summary>The mcp_servers property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public List<global::Soenneker.Slack.OpenApiClient.Models.McpServer>? McpServers { get => _explicitNullValueMcpServers; set { _explicitNullValueMcpServers = value; AdditionalData?.Remove("mcp_servers"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("mcp_servers"); else _explicitNullProperties?.Remove("mcp_servers"); } }
+        private List<global::Soenneker.Slack.OpenApiClient.Models.McpServer>? _explicitNullValueMcpServers = default!;
+#nullable restore
+#else
+        public List<global::Soenneker.Slack.OpenApiClient.Models.McpServer> McpServers { get => _explicitNullValueMcpServers; set { _explicitNullValueMcpServers = value; AdditionalData?.Remove("mcp_servers"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("mcp_servers"); else _explicitNullProperties?.Remove("mcp_servers"); } }
+        private List<global::Soenneker.Slack.OpenApiClient.Models.McpServer> _explicitNullValueMcpServers = default!;
+#endif
         /// <summary>The usage_count property</summary>
         public double? UsageCount { get => _explicitNullValueUsageCount; set { _explicitNullValueUsageCount = value; AdditionalData?.Remove("usage_count"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("usage_count"); else _explicitNullProperties?.Remove("usage_count"); } }
         private double? _explicitNullValueUsageCount = default!;
@@ -153,7 +165,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(12)
+            return new Dictionary<string, Action<IParseNode>>(13)
             {
                 { "auto_enabled", n => { AutoEnabled = n.GetObjectValue<global::Soenneker.Slack.OpenApiClient.Models.AutoEnabled>(global::Soenneker.Slack.OpenApiClient.Models.AutoEnabled.CreateFromDiscriminatorValue); } },
                 { "category", n => { Category = n.GetStringValue(); } },
@@ -165,6 +177,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
                 { "id", n => { Id = n.GetStringValue(); } },
                 { "is_official", n => { IsOfficial = n.GetBoolValue(); } },
                 { "library_count", n => { LibraryCount = n.GetDoubleValue(); } },
+                { "mcp_servers", n => { McpServers = n.GetCollectionOfObjectValues<global::Soenneker.Slack.OpenApiClient.Models.McpServer>(global::Soenneker.Slack.OpenApiClient.Models.McpServer.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "usage_count", n => { UsageCount = n.GetDoubleValue(); } },
                 { "visibility", n => { Visibility = n.GetStringValue(); } },
             };
@@ -186,6 +199,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
             writer.WriteStringValue("id", Id);
             writer.WriteBoolValue("is_official", IsOfficial);
             writer.WriteDoubleValue("library_count", LibraryCount);
+            writer.WriteCollectionOfObjectValues<global::Soenneker.Slack.OpenApiClient.Models.McpServer>("mcp_servers", McpServers);
             writer.WriteDoubleValue("usage_count", UsageCount);
             writer.WriteStringValue("visibility", Visibility);
             if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);

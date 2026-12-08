@@ -19,6 +19,8 @@ namespace Soenneker.Slack.OpenApiClient.Models
         {
             if (parseNode.GetChildNode("error") is null) { _explicitNullValueError = default!; _explicitNullProperties?.Remove("error"); }
             else if (parseNode.GetChildNode("error") is { } nullNodeError && nullNodeError.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Error = null;
+            if (parseNode.GetChildNode("external_photo") is null) { _explicitNullValueExternalPhoto = default!; _explicitNullProperties?.Remove("external_photo"); }
+            else if (parseNode.GetChildNode("external_photo") is { } nullNodeExternalPhoto && nullNodeExternalPhoto.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ExternalPhoto = null;
             if (parseNode.GetChildNode("needed") is null) { _explicitNullValueNeeded = default!; _explicitNullProperties?.Remove("needed"); }
             else if (parseNode.GetChildNode("needed") is { } nullNodeNeeded && nullNodeNeeded.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Needed = null;
             if (parseNode.GetChildNode("ok") is null) { _explicitNullValueOk = default!; _explicitNullProperties?.Remove("ok"); }
@@ -44,6 +46,16 @@ namespace Soenneker.Slack.OpenApiClient.Models
 #else
         public string Error { get => _explicitNullValueError; set { _explicitNullValueError = value; AdditionalData?.Remove("error"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("error"); else _explicitNullProperties?.Remove("error"); } }
         private string _explicitNullValueError = default!;
+#endif
+        /// <summary>The external_photo property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public global::Soenneker.Slack.OpenApiClient.Models.UsersProfileGetResponseExternalPhoto? ExternalPhoto { get => _explicitNullValueExternalPhoto; set { _explicitNullValueExternalPhoto = value; AdditionalData?.Remove("external_photo"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("external_photo"); else _explicitNullProperties?.Remove("external_photo"); } }
+        private global::Soenneker.Slack.OpenApiClient.Models.UsersProfileGetResponseExternalPhoto? _explicitNullValueExternalPhoto = default!;
+#nullable restore
+#else
+        public global::Soenneker.Slack.OpenApiClient.Models.UsersProfileGetResponseExternalPhoto ExternalPhoto { get => _explicitNullValueExternalPhoto; set { _explicitNullValueExternalPhoto = value; AdditionalData?.Remove("external_photo"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("external_photo"); else _explicitNullProperties?.Remove("external_photo"); } }
+        private global::Soenneker.Slack.OpenApiClient.Models.UsersProfileGetResponseExternalPhoto _explicitNullValueExternalPhoto = default!;
 #endif
         /// <summary>The needed property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -121,9 +133,10 @@ namespace Soenneker.Slack.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(7)
+            return new Dictionary<string, Action<IParseNode>>(8)
             {
                 { "error", n => { Error = n.GetStringValue(); } },
+                { "external_photo", n => { ExternalPhoto = n.GetObjectValue<global::Soenneker.Slack.OpenApiClient.Models.UsersProfileGetResponseExternalPhoto>(global::Soenneker.Slack.OpenApiClient.Models.UsersProfileGetResponseExternalPhoto.CreateFromDiscriminatorValue); } },
                 { "needed", n => { Needed = n.GetStringValue(); } },
                 { "ok", n => { Ok = n.GetBoolValue(); } },
                 { "profile", n => { Profile = n.GetObjectValue<global::Soenneker.Slack.OpenApiClient.Models.Profile8>(global::Soenneker.Slack.OpenApiClient.Models.Profile8.CreateFromDiscriminatorValue); } },
@@ -140,6 +153,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteStringValue("error", Error);
+            writer.WriteObjectValue<global::Soenneker.Slack.OpenApiClient.Models.UsersProfileGetResponseExternalPhoto>("external_photo", ExternalPhoto);
             writer.WriteStringValue("needed", Needed);
             writer.WriteBoolValue("ok", Ok);
             writer.WriteObjectValue<global::Soenneker.Slack.OpenApiClient.Models.Profile8>("profile", Profile);

@@ -205,6 +205,8 @@ using Soenneker.Slack.OpenApiClient.Api.DndInfo;
 using Soenneker.Slack.OpenApiClient.Api.DndSetSnooze;
 using Soenneker.Slack.OpenApiClient.Api.DndTeamInfo;
 using Soenneker.Slack.OpenApiClient.Api.EmojiList;
+using Soenneker.Slack.OpenApiClient.Api.EntityAcknowledgeCommentAction;
+using Soenneker.Slack.OpenApiClient.Api.EntityPresentComments;
 using Soenneker.Slack.OpenApiClient.Api.EntityPresentDetails;
 using Soenneker.Slack.OpenApiClient.Api.FilesCommentsDelete;
 using Soenneker.Slack.OpenApiClient.Api.FilesCompleteUploadExternal;
@@ -226,6 +228,7 @@ using Soenneker.Slack.OpenApiClient.Api.MigrationExchange;
 using Soenneker.Slack.OpenApiClient.Api.OauthAccess;
 using Soenneker.Slack.OpenApiClient.Api.OauthV2Access;
 using Soenneker.Slack.OpenApiClient.Api.OauthV2Exchange;
+using Soenneker.Slack.OpenApiClient.Api.OauthV2UserAccess;
 using Soenneker.Slack.OpenApiClient.Api.OpenidConnectToken;
 using Soenneker.Slack.OpenApiClient.Api.OpenidConnectUserInfo;
 using Soenneker.Slack.OpenApiClient.Api.PinsAdd;
@@ -256,6 +259,15 @@ using Soenneker.Slack.OpenApiClient.Api.SlackListsItemsInfo;
 using Soenneker.Slack.OpenApiClient.Api.SlackListsItemsList;
 using Soenneker.Slack.OpenApiClient.Api.SlackListsItemsUpdate;
 using Soenneker.Slack.OpenApiClient.Api.SlackListsUpdate;
+using Soenneker.Slack.OpenApiClient.Api.SlackbotSkillSetsCreate;
+using Soenneker.Slack.OpenApiClient.Api.SlackbotSkillSetsDelete;
+using Soenneker.Slack.OpenApiClient.Api.SlackbotSkillSetsInfo;
+using Soenneker.Slack.OpenApiClient.Api.SlackbotSkillSetsItemsAdd;
+using Soenneker.Slack.OpenApiClient.Api.SlackbotSkillSetsItemsRemove;
+using Soenneker.Slack.OpenApiClient.Api.SlackbotSkillSetsLibraryAdd;
+using Soenneker.Slack.OpenApiClient.Api.SlackbotSkillSetsLibraryRemove;
+using Soenneker.Slack.OpenApiClient.Api.SlackbotSkillSetsList;
+using Soenneker.Slack.OpenApiClient.Api.SlackbotSkillSetsUpdate;
 using Soenneker.Slack.OpenApiClient.Api.SlackbotSkillsCreate;
 using Soenneker.Slack.OpenApiClient.Api.SlackbotSkillsDelete;
 using Soenneker.Slack.OpenApiClient.Api.SlackbotSkillsInfo;
@@ -1330,6 +1342,16 @@ namespace Soenneker.Slack.OpenApiClient.Api
         {
             get => new global::Soenneker.Slack.OpenApiClient.Api.EmojiList.EmojiListRequestBuilder(PathParameters, RequestAdapter);
         }
+        /// <summary>The entityAcknowledgeCommentAction property</summary>
+        public global::Soenneker.Slack.OpenApiClient.Api.EntityAcknowledgeCommentAction.EntityAcknowledgeCommentActionRequestBuilder EntityAcknowledgeCommentAction
+        {
+            get => new global::Soenneker.Slack.OpenApiClient.Api.EntityAcknowledgeCommentAction.EntityAcknowledgeCommentActionRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>The entityPresentComments property</summary>
+        public global::Soenneker.Slack.OpenApiClient.Api.EntityPresentComments.EntityPresentCommentsRequestBuilder EntityPresentComments
+        {
+            get => new global::Soenneker.Slack.OpenApiClient.Api.EntityPresentComments.EntityPresentCommentsRequestBuilder(PathParameters, RequestAdapter);
+        }
         /// <summary>The entityPresentDetails property</summary>
         public global::Soenneker.Slack.OpenApiClient.Api.EntityPresentDetails.EntityPresentDetailsRequestBuilder EntityPresentDetails
         {
@@ -1436,6 +1458,11 @@ namespace Soenneker.Slack.OpenApiClient.Api
         {
             get => new global::Soenneker.Slack.OpenApiClient.Api.OauthV2Exchange.OauthV2ExchangeRequestBuilder(PathParameters, RequestAdapter);
         }
+        /// <summary>The oauthV2UserAccess property</summary>
+        public global::Soenneker.Slack.OpenApiClient.Api.OauthV2UserAccess.OauthV2UserAccessRequestBuilder OauthV2UserAccess
+        {
+            get => new global::Soenneker.Slack.OpenApiClient.Api.OauthV2UserAccess.OauthV2UserAccessRequestBuilder(PathParameters, RequestAdapter);
+        }
         /// <summary>The openidConnectToken property</summary>
         public global::Soenneker.Slack.OpenApiClient.Api.OpenidConnectToken.OpenidConnectTokenRequestBuilder OpenidConnectToken
         {
@@ -1535,6 +1562,51 @@ namespace Soenneker.Slack.OpenApiClient.Api
         public global::Soenneker.Slack.OpenApiClient.Api.SlackbotSkillsDelete.SlackbotSkillsDeleteRequestBuilder SlackbotSkillsDelete
         {
             get => new global::Soenneker.Slack.OpenApiClient.Api.SlackbotSkillsDelete.SlackbotSkillsDeleteRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>The slackbotSkillSetsCreate property</summary>
+        public global::Soenneker.Slack.OpenApiClient.Api.SlackbotSkillSetsCreate.SlackbotSkillSetsCreateRequestBuilder SlackbotSkillSetsCreate
+        {
+            get => new global::Soenneker.Slack.OpenApiClient.Api.SlackbotSkillSetsCreate.SlackbotSkillSetsCreateRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>The slackbotSkillSetsDelete property</summary>
+        public global::Soenneker.Slack.OpenApiClient.Api.SlackbotSkillSetsDelete.SlackbotSkillSetsDeleteRequestBuilder SlackbotSkillSetsDelete
+        {
+            get => new global::Soenneker.Slack.OpenApiClient.Api.SlackbotSkillSetsDelete.SlackbotSkillSetsDeleteRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>The slackbotSkillSetsInfo property</summary>
+        public global::Soenneker.Slack.OpenApiClient.Api.SlackbotSkillSetsInfo.SlackbotSkillSetsInfoRequestBuilder SlackbotSkillSetsInfo
+        {
+            get => new global::Soenneker.Slack.OpenApiClient.Api.SlackbotSkillSetsInfo.SlackbotSkillSetsInfoRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>The slackbotSkillSetsItemsAdd property</summary>
+        public global::Soenneker.Slack.OpenApiClient.Api.SlackbotSkillSetsItemsAdd.SlackbotSkillSetsItemsAddRequestBuilder SlackbotSkillSetsItemsAdd
+        {
+            get => new global::Soenneker.Slack.OpenApiClient.Api.SlackbotSkillSetsItemsAdd.SlackbotSkillSetsItemsAddRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>The slackbotSkillSetsItemsRemove property</summary>
+        public global::Soenneker.Slack.OpenApiClient.Api.SlackbotSkillSetsItemsRemove.SlackbotSkillSetsItemsRemoveRequestBuilder SlackbotSkillSetsItemsRemove
+        {
+            get => new global::Soenneker.Slack.OpenApiClient.Api.SlackbotSkillSetsItemsRemove.SlackbotSkillSetsItemsRemoveRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>The slackbotSkillSetsLibraryAdd property</summary>
+        public global::Soenneker.Slack.OpenApiClient.Api.SlackbotSkillSetsLibraryAdd.SlackbotSkillSetsLibraryAddRequestBuilder SlackbotSkillSetsLibraryAdd
+        {
+            get => new global::Soenneker.Slack.OpenApiClient.Api.SlackbotSkillSetsLibraryAdd.SlackbotSkillSetsLibraryAddRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>The slackbotSkillSetsLibraryRemove property</summary>
+        public global::Soenneker.Slack.OpenApiClient.Api.SlackbotSkillSetsLibraryRemove.SlackbotSkillSetsLibraryRemoveRequestBuilder SlackbotSkillSetsLibraryRemove
+        {
+            get => new global::Soenneker.Slack.OpenApiClient.Api.SlackbotSkillSetsLibraryRemove.SlackbotSkillSetsLibraryRemoveRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>The slackbotSkillSetsList property</summary>
+        public global::Soenneker.Slack.OpenApiClient.Api.SlackbotSkillSetsList.SlackbotSkillSetsListRequestBuilder SlackbotSkillSetsList
+        {
+            get => new global::Soenneker.Slack.OpenApiClient.Api.SlackbotSkillSetsList.SlackbotSkillSetsListRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>The slackbotSkillSetsUpdate property</summary>
+        public global::Soenneker.Slack.OpenApiClient.Api.SlackbotSkillSetsUpdate.SlackbotSkillSetsUpdateRequestBuilder SlackbotSkillSetsUpdate
+        {
+            get => new global::Soenneker.Slack.OpenApiClient.Api.SlackbotSkillSetsUpdate.SlackbotSkillSetsUpdateRequestBuilder(PathParameters, RequestAdapter);
         }
         /// <summary>The slackbotSkillsInfo property</summary>
         public global::Soenneker.Slack.OpenApiClient.Api.SlackbotSkillsInfo.SlackbotSkillsInfoRequestBuilder SlackbotSkillsInfo

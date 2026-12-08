@@ -48,12 +48,12 @@ namespace Soenneker.Slack.OpenApiClient.Models
         /// <summary>The item property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Soenneker.Slack.OpenApiClient.Models.Item3? Item { get => _explicitNullValueItem; set { _explicitNullValueItem = value; AdditionalData?.Remove("item"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("item"); else _explicitNullProperties?.Remove("item"); } }
-        private global::Soenneker.Slack.OpenApiClient.Models.Item3? _explicitNullValueItem = default!;
+        public global::Soenneker.Slack.OpenApiClient.Models.Item4? Item { get => _explicitNullValueItem; set { _explicitNullValueItem = value; AdditionalData?.Remove("item"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("item"); else _explicitNullProperties?.Remove("item"); } }
+        private global::Soenneker.Slack.OpenApiClient.Models.Item4? _explicitNullValueItem = default!;
 #nullable restore
 #else
-        public global::Soenneker.Slack.OpenApiClient.Models.Item3 Item { get => _explicitNullValueItem; set { _explicitNullValueItem = value; AdditionalData?.Remove("item"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("item"); else _explicitNullProperties?.Remove("item"); } }
-        private global::Soenneker.Slack.OpenApiClient.Models.Item3 _explicitNullValueItem = default!;
+        public global::Soenneker.Slack.OpenApiClient.Models.Item4 Item { get => _explicitNullValueItem; set { _explicitNullValueItem = value; AdditionalData?.Remove("item"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("item"); else _explicitNullProperties?.Remove("item"); } }
+        private global::Soenneker.Slack.OpenApiClient.Models.Item4 _explicitNullValueItem = default!;
 #endif
         /// <summary>The needed property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -124,7 +124,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
             return new Dictionary<string, Action<IParseNode>>(7)
             {
                 { "error", n => { Error = n.GetStringValue(); } },
-                { "item", n => { Item = n.GetObjectValue<global::Soenneker.Slack.OpenApiClient.Models.Item3>(global::Soenneker.Slack.OpenApiClient.Models.Item3.CreateFromDiscriminatorValue); } },
+                { "item", n => { Item = n.GetObjectValue<global::Soenneker.Slack.OpenApiClient.Models.Item4>(global::Soenneker.Slack.OpenApiClient.Models.Item4.CreateFromDiscriminatorValue); } },
                 { "needed", n => { Needed = n.GetStringValue(); } },
                 { "ok", n => { Ok = n.GetBoolValue(); } },
                 { "provided", n => { Provided = n.GetStringValue(); } },
@@ -140,7 +140,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteStringValue("error", Error);
-            writer.WriteObjectValue<global::Soenneker.Slack.OpenApiClient.Models.Item3>("item", Item);
+            writer.WriteObjectValue<global::Soenneker.Slack.OpenApiClient.Models.Item4>("item", Item);
             writer.WriteStringValue("needed", Needed);
             writer.WriteBoolValue("ok", Ok);
             writer.WriteStringValue("provided", Provided);

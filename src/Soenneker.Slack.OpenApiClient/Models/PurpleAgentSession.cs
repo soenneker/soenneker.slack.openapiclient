@@ -40,12 +40,12 @@ namespace Soenneker.Slack.OpenApiClient.Models
         /// <summary>The agent_statuses property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Soenneker.Slack.OpenApiClient.Models.AgentStatus2>? AgentStatuses { get => _explicitNullValueAgentStatuses; set { _explicitNullValueAgentStatuses = value; AdditionalData?.Remove("agent_statuses"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("agent_statuses"); else _explicitNullProperties?.Remove("agent_statuses"); } }
-        private List<global::Soenneker.Slack.OpenApiClient.Models.AgentStatus2>? _explicitNullValueAgentStatuses = default!;
+        public List<global::Soenneker.Slack.OpenApiClient.Models.AgentStatus3>? AgentStatuses { get => _explicitNullValueAgentStatuses; set { _explicitNullValueAgentStatuses = value; AdditionalData?.Remove("agent_statuses"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("agent_statuses"); else _explicitNullProperties?.Remove("agent_statuses"); } }
+        private List<global::Soenneker.Slack.OpenApiClient.Models.AgentStatus3>? _explicitNullValueAgentStatuses = default!;
 #nullable restore
 #else
-        public List<global::Soenneker.Slack.OpenApiClient.Models.AgentStatus2> AgentStatuses { get => _explicitNullValueAgentStatuses; set { _explicitNullValueAgentStatuses = value; AdditionalData?.Remove("agent_statuses"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("agent_statuses"); else _explicitNullProperties?.Remove("agent_statuses"); } }
-        private List<global::Soenneker.Slack.OpenApiClient.Models.AgentStatus2> _explicitNullValueAgentStatuses = default!;
+        public List<global::Soenneker.Slack.OpenApiClient.Models.AgentStatus3> AgentStatuses { get => _explicitNullValueAgentStatuses; set { _explicitNullValueAgentStatuses = value; AdditionalData?.Remove("agent_statuses"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("agent_statuses"); else _explicitNullProperties?.Remove("agent_statuses"); } }
+        private List<global::Soenneker.Slack.OpenApiClient.Models.AgentStatus3> _explicitNullValueAgentStatuses = default!;
 #endif
         /// <summary>The status property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -83,7 +83,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
             return new Dictionary<string, Action<IParseNode>>
             {
                 { "agent_bot_user_ids", n => { AgentBotUserIds = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
-                { "agent_statuses", n => { AgentStatuses = n.GetCollectionOfObjectValues<global::Soenneker.Slack.OpenApiClient.Models.AgentStatus2>(global::Soenneker.Slack.OpenApiClient.Models.AgentStatus2.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "agent_statuses", n => { AgentStatuses = n.GetCollectionOfObjectValues<global::Soenneker.Slack.OpenApiClient.Models.AgentStatus3>(global::Soenneker.Slack.OpenApiClient.Models.AgentStatus3.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "status", n => { Status = n.GetStringValue(); } },
             };
         }
@@ -95,7 +95,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteCollectionOfPrimitiveValues<string>("agent_bot_user_ids", AgentBotUserIds);
-            writer.WriteCollectionOfObjectValues<global::Soenneker.Slack.OpenApiClient.Models.AgentStatus2>("agent_statuses", AgentStatuses);
+            writer.WriteCollectionOfObjectValues<global::Soenneker.Slack.OpenApiClient.Models.AgentStatus3>("agent_statuses", AgentStatuses);
             writer.WriteStringValue("status", Status);
             if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             writer.WriteAdditionalData(AdditionalData);

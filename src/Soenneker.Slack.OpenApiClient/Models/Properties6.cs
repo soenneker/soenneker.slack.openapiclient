@@ -17,6 +17,8 @@ namespace Soenneker.Slack.OpenApiClient.Models
 
         public virtual void CaptureExplicitNulls(global::Microsoft.Kiota.Abstractions.Serialization.IParseNode parseNode)
         {
+            if (parseNode.GetChildNode("agent_session") is null) { _explicitNullValueAgentSession = default!; _explicitNullProperties?.Remove("agent_session"); }
+            else if (parseNode.GetChildNode("agent_session") is { } nullNodeAgentSession && nullNodeAgentSession.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) AgentSession = null;
             if (parseNode.GetChildNode("at_channel_restricted") is null) { _explicitNullValueAtChannelRestricted = default!; _explicitNullProperties?.Remove("at_channel_restricted"); }
             else if (parseNode.GetChildNode("at_channel_restricted") is { } nullNodeAtChannelRestricted && nullNodeAtChannelRestricted.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) AtChannelRestricted = null;
             if (parseNode.GetChildNode("at_here_restricted") is null) { _explicitNullValueAtHereRestricted = default!; _explicitNullProperties?.Remove("at_here_restricted"); }
@@ -25,6 +27,8 @@ namespace Soenneker.Slack.OpenApiClient.Models
             else if (parseNode.GetChildNode("canvas") is { } nullNodeCanvas && nullNodeCanvas.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Canvas = null;
             if (parseNode.GetChildNode("channel_workflows") is null) { _explicitNullValueChannelWorkflows = default!; _explicitNullProperties?.Remove("channel_workflows"); }
             else if (parseNode.GetChildNode("channel_workflows") is { } nullNodeChannelWorkflows && nullNodeChannelWorkflows.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ChannelWorkflows = null;
+            if (parseNode.GetChildNode("code_channel") is null) { _explicitNullValueCodeChannel = default!; _explicitNullProperties?.Remove("code_channel"); }
+            else if (parseNode.GetChildNode("code_channel") is { } nullNodeCodeChannel && nullNodeCodeChannel.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) CodeChannel = null;
             if (parseNode.GetChildNode("has_slack_connect_invite_created") is null) { _explicitNullValueHasSlackConnectInviteCreated = default!; _explicitNullProperties?.Remove("has_slack_connect_invite_created"); }
             else if (parseNode.GetChildNode("has_slack_connect_invite_created") is { } nullNodeHasSlackConnectInviteCreated && nullNodeHasSlackConnectInviteCreated.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) HasSlackConnectInviteCreated = null;
             if (parseNode.GetChildNode("huddles_restricted") is null) { _explicitNullValueHuddlesRestricted = default!; _explicitNullProperties?.Remove("huddles_restricted"); }
@@ -35,6 +39,8 @@ namespace Soenneker.Slack.OpenApiClient.Models
             else if (parseNode.GetChildNode("meeting_notes") is { } nullNodeMeetingNotes && nullNodeMeetingNotes.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) MeetingNotes = null;
             if (parseNode.GetChildNode("posting_restricted_to") is null) { _explicitNullValuePostingRestrictedTo = default!; _explicitNullProperties?.Remove("posting_restricted_to"); }
             else if (parseNode.GetChildNode("posting_restricted_to") is { } nullNodePostingRestrictedTo && nullNodePostingRestrictedTo.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) PostingRestrictedTo = null;
+            if (parseNode.GetChildNode("record_channel") is null) { _explicitNullValueRecordChannel = default!; _explicitNullProperties?.Remove("record_channel"); }
+            else if (parseNode.GetChildNode("record_channel") is { } nullNodeRecordChannel && nullNodeRecordChannel.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) RecordChannel = null;
             if (parseNode.GetChildNode("tabs") is null) { _explicitNullValueTabs = default!; _explicitNullProperties?.Remove("tabs"); }
             else if (parseNode.GetChildNode("tabs") is { } nullNodeTabs && nullNodeTabs.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Tabs = null;
             if (parseNode.GetChildNode("tabz") is null) { _explicitNullValueTabz = default!; _explicitNullProperties?.Remove("tabz"); }
@@ -47,6 +53,16 @@ namespace Soenneker.Slack.OpenApiClient.Models
 
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
+        /// <summary>The agent_session property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public global::Soenneker.Slack.OpenApiClient.Models.AgentSession4? AgentSession { get => _explicitNullValueAgentSession; set { _explicitNullValueAgentSession = value; AdditionalData?.Remove("agent_session"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("agent_session"); else _explicitNullProperties?.Remove("agent_session"); } }
+        private global::Soenneker.Slack.OpenApiClient.Models.AgentSession4? _explicitNullValueAgentSession = default!;
+#nullable restore
+#else
+        public global::Soenneker.Slack.OpenApiClient.Models.AgentSession4 AgentSession { get => _explicitNullValueAgentSession; set { _explicitNullValueAgentSession = value; AdditionalData?.Remove("agent_session"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("agent_session"); else _explicitNullProperties?.Remove("agent_session"); } }
+        private global::Soenneker.Slack.OpenApiClient.Models.AgentSession4 _explicitNullValueAgentSession = default!;
+#endif
         /// <summary>The at_channel_restricted property</summary>
         public bool? AtChannelRestricted { get => _explicitNullValueAtChannelRestricted; set { _explicitNullValueAtChannelRestricted = value; AdditionalData?.Remove("at_channel_restricted"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("at_channel_restricted"); else _explicitNullProperties?.Remove("at_channel_restricted"); } }
         private bool? _explicitNullValueAtChannelRestricted = default!;
@@ -72,6 +88,16 @@ namespace Soenneker.Slack.OpenApiClient.Models
 #else
         public List<global::Soenneker.Slack.OpenApiClient.Models.ChannelWorkflow> ChannelWorkflows { get => _explicitNullValueChannelWorkflows; set { _explicitNullValueChannelWorkflows = value; AdditionalData?.Remove("channel_workflows"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("channel_workflows"); else _explicitNullProperties?.Remove("channel_workflows"); } }
         private List<global::Soenneker.Slack.OpenApiClient.Models.ChannelWorkflow> _explicitNullValueChannelWorkflows = default!;
+#endif
+        /// <summary>The code_channel property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public global::Soenneker.Slack.OpenApiClient.Models.Properties6CodeChannel? CodeChannel { get => _explicitNullValueCodeChannel; set { _explicitNullValueCodeChannel = value; AdditionalData?.Remove("code_channel"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("code_channel"); else _explicitNullProperties?.Remove("code_channel"); } }
+        private global::Soenneker.Slack.OpenApiClient.Models.Properties6CodeChannel? _explicitNullValueCodeChannel = default!;
+#nullable restore
+#else
+        public global::Soenneker.Slack.OpenApiClient.Models.Properties6CodeChannel CodeChannel { get => _explicitNullValueCodeChannel; set { _explicitNullValueCodeChannel = value; AdditionalData?.Remove("code_channel"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("code_channel"); else _explicitNullProperties?.Remove("code_channel"); } }
+        private global::Soenneker.Slack.OpenApiClient.Models.Properties6CodeChannel _explicitNullValueCodeChannel = default!;
 #endif
         /// <summary>The has_slack_connect_invite_created property</summary>
         public bool? HasSlackConnectInviteCreated { get => _explicitNullValueHasSlackConnectInviteCreated; set { _explicitNullValueHasSlackConnectInviteCreated = value; AdditionalData?.Remove("has_slack_connect_invite_created"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("has_slack_connect_invite_created"); else _explicitNullProperties?.Remove("has_slack_connect_invite_created"); } }
@@ -101,6 +127,16 @@ namespace Soenneker.Slack.OpenApiClient.Models
 #else
         public global::Soenneker.Slack.OpenApiClient.Models.RestrictedTo2 PostingRestrictedTo { get => _explicitNullValuePostingRestrictedTo; set { _explicitNullValuePostingRestrictedTo = value; AdditionalData?.Remove("posting_restricted_to"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("posting_restricted_to"); else _explicitNullProperties?.Remove("posting_restricted_to"); } }
         private global::Soenneker.Slack.OpenApiClient.Models.RestrictedTo2 _explicitNullValuePostingRestrictedTo = default!;
+#endif
+        /// <summary>The record_channel property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public global::Soenneker.Slack.OpenApiClient.Models.RecordChannel2? RecordChannel { get => _explicitNullValueRecordChannel; set { _explicitNullValueRecordChannel = value; AdditionalData?.Remove("record_channel"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("record_channel"); else _explicitNullProperties?.Remove("record_channel"); } }
+        private global::Soenneker.Slack.OpenApiClient.Models.RecordChannel2? _explicitNullValueRecordChannel = default!;
+#nullable restore
+#else
+        public global::Soenneker.Slack.OpenApiClient.Models.RecordChannel2 RecordChannel { get => _explicitNullValueRecordChannel; set { _explicitNullValueRecordChannel = value; AdditionalData?.Remove("record_channel"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("record_channel"); else _explicitNullProperties?.Remove("record_channel"); } }
+        private global::Soenneker.Slack.OpenApiClient.Models.RecordChannel2 _explicitNullValueRecordChannel = default!;
 #endif
         /// <summary>The tabs property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -165,17 +201,20 @@ namespace Soenneker.Slack.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(13)
+            return new Dictionary<string, Action<IParseNode>>(16)
             {
+                { "agent_session", n => { AgentSession = n.GetObjectValue<global::Soenneker.Slack.OpenApiClient.Models.AgentSession4>(global::Soenneker.Slack.OpenApiClient.Models.AgentSession4.CreateFromDiscriminatorValue); } },
                 { "at_channel_restricted", n => { AtChannelRestricted = n.GetBoolValue(); } },
                 { "at_here_restricted", n => { AtHereRestricted = n.GetBoolValue(); } },
                 { "canvas", n => { Canvas = n.GetObjectValue<global::Soenneker.Slack.OpenApiClient.Models.Canvas>(global::Soenneker.Slack.OpenApiClient.Models.Canvas.CreateFromDiscriminatorValue); } },
                 { "channel_workflows", n => { ChannelWorkflows = n.GetCollectionOfObjectValues<global::Soenneker.Slack.OpenApiClient.Models.ChannelWorkflow>(global::Soenneker.Slack.OpenApiClient.Models.ChannelWorkflow.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "code_channel", n => { CodeChannel = n.GetObjectValue<global::Soenneker.Slack.OpenApiClient.Models.Properties6CodeChannel>(global::Soenneker.Slack.OpenApiClient.Models.Properties6CodeChannel.CreateFromDiscriminatorValue); } },
                 { "has_slack_connect_invite_created", n => { HasSlackConnectInviteCreated = n.GetBoolValue(); } },
                 { "huddles_restricted", n => { HuddlesRestricted = n.GetBoolValue(); } },
                 { "is_dormant", n => { IsDormant = n.GetBoolValue(); } },
                 { "meeting_notes", n => { MeetingNotes = n.GetObjectValue<global::Soenneker.Slack.OpenApiClient.Models.MeetingNotes>(global::Soenneker.Slack.OpenApiClient.Models.MeetingNotes.CreateFromDiscriminatorValue); } },
                 { "posting_restricted_to", n => { PostingRestrictedTo = n.GetObjectValue<global::Soenneker.Slack.OpenApiClient.Models.RestrictedTo2>(global::Soenneker.Slack.OpenApiClient.Models.RestrictedTo2.CreateFromDiscriminatorValue); } },
+                { "record_channel", n => { RecordChannel = n.GetObjectValue<global::Soenneker.Slack.OpenApiClient.Models.RecordChannel2>(global::Soenneker.Slack.OpenApiClient.Models.RecordChannel2.CreateFromDiscriminatorValue); } },
                 { "tabs", n => { Tabs = n.GetCollectionOfObjectValues<global::Soenneker.Slack.OpenApiClient.Models.Tab4>(global::Soenneker.Slack.OpenApiClient.Models.Tab4.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "tabz", n => { Tabz = n.GetCollectionOfObjectValues<global::Soenneker.Slack.OpenApiClient.Models.Tab4>(global::Soenneker.Slack.OpenApiClient.Models.Tab4.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "threads_restricted_to", n => { ThreadsRestrictedTo = n.GetObjectValue<global::Soenneker.Slack.OpenApiClient.Models.RestrictedTo2>(global::Soenneker.Slack.OpenApiClient.Models.RestrictedTo2.CreateFromDiscriminatorValue); } },
@@ -189,15 +228,18 @@ namespace Soenneker.Slack.OpenApiClient.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
+            writer.WriteObjectValue<global::Soenneker.Slack.OpenApiClient.Models.AgentSession4>("agent_session", AgentSession);
             writer.WriteBoolValue("at_channel_restricted", AtChannelRestricted);
             writer.WriteBoolValue("at_here_restricted", AtHereRestricted);
             writer.WriteObjectValue<global::Soenneker.Slack.OpenApiClient.Models.Canvas>("canvas", Canvas);
             writer.WriteCollectionOfObjectValues<global::Soenneker.Slack.OpenApiClient.Models.ChannelWorkflow>("channel_workflows", ChannelWorkflows);
+            writer.WriteObjectValue<global::Soenneker.Slack.OpenApiClient.Models.Properties6CodeChannel>("code_channel", CodeChannel);
             writer.WriteBoolValue("has_slack_connect_invite_created", HasSlackConnectInviteCreated);
             writer.WriteBoolValue("huddles_restricted", HuddlesRestricted);
             writer.WriteBoolValue("is_dormant", IsDormant);
             writer.WriteObjectValue<global::Soenneker.Slack.OpenApiClient.Models.MeetingNotes>("meeting_notes", MeetingNotes);
             writer.WriteObjectValue<global::Soenneker.Slack.OpenApiClient.Models.RestrictedTo2>("posting_restricted_to", PostingRestrictedTo);
+            writer.WriteObjectValue<global::Soenneker.Slack.OpenApiClient.Models.RecordChannel2>("record_channel", RecordChannel);
             writer.WriteCollectionOfObjectValues<global::Soenneker.Slack.OpenApiClient.Models.Tab4>("tabs", Tabs);
             writer.WriteCollectionOfObjectValues<global::Soenneker.Slack.OpenApiClient.Models.Tab4>("tabz", Tabz);
             writer.WriteObjectValue<global::Soenneker.Slack.OpenApiClient.Models.RestrictedTo2>("threads_restricted_to", ThreadsRestrictedTo);

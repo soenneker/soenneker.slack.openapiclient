@@ -19,8 +19,6 @@ namespace Soenneker.Slack.OpenApiClient.Models
         {
             if (parseNode.GetChildNode("agent_bot_user_id") is null) { _explicitNullValueAgentBotUserId = default!; _explicitNullProperties?.Remove("agent_bot_user_id"); }
             else if (parseNode.GetChildNode("agent_bot_user_id") is { } nullNodeAgentBotUserId && nullNodeAgentBotUserId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) AgentBotUserId = null;
-            if (parseNode.GetChildNode("is_stoppable") is null) { _explicitNullValueIsStoppable = default!; _explicitNullProperties?.Remove("is_stoppable"); }
-            else if (parseNode.GetChildNode("is_stoppable") is { } nullNodeIsStoppable && nullNodeIsStoppable.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) IsStoppable = null;
             if (parseNode.GetChildNode("status") is null) { _explicitNullValueStatus = default!; _explicitNullProperties?.Remove("status"); }
             else if (parseNode.GetChildNode("status") is { } nullNodeStatus && nullNodeStatus.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Status = null;
         }
@@ -37,9 +35,6 @@ namespace Soenneker.Slack.OpenApiClient.Models
         public string AgentBotUserId { get => _explicitNullValueAgentBotUserId; set { _explicitNullValueAgentBotUserId = value; AdditionalData?.Remove("agent_bot_user_id"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("agent_bot_user_id"); else _explicitNullProperties?.Remove("agent_bot_user_id"); } }
         private string _explicitNullValueAgentBotUserId = default!;
 #endif
-        /// <summary>The is_stoppable property</summary>
-        public bool? IsStoppable { get => _explicitNullValueIsStoppable; set { _explicitNullValueIsStoppable = value; AdditionalData?.Remove("is_stoppable"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("is_stoppable"); else _explicitNullProperties?.Remove("is_stoppable"); } }
-        private bool? _explicitNullValueIsStoppable = default!;
         /// <summary>The status property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -76,7 +71,6 @@ namespace Soenneker.Slack.OpenApiClient.Models
             return new Dictionary<string, Action<IParseNode>>
             {
                 { "agent_bot_user_id", n => { AgentBotUserId = n.GetStringValue(); } },
-                { "is_stoppable", n => { IsStoppable = n.GetBoolValue(); } },
                 { "status", n => { Status = n.GetStringValue(); } },
             };
         }
@@ -88,7 +82,6 @@ namespace Soenneker.Slack.OpenApiClient.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteStringValue("agent_bot_user_id", AgentBotUserId);
-            writer.WriteBoolValue("is_stoppable", IsStoppable);
             writer.WriteStringValue("status", Status);
             if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             writer.WriteAdditionalData(AdditionalData);

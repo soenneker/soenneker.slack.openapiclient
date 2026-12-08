@@ -9,7 +9,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class CanvasesGetContentResponseResponseMetadata : IAdditionalDataHolder, IParsable
+    public partial class SlackbotSkillSetsItemsRemoveResponseResponseMetadata : IAdditionalDataHolder, IParsable
     #pragma warning restore CS1591
     , global::Soenneker.OpenApi.Generated.IOpenApiExplicitNulls {
         // Track explicitly assigned nulls separately from absent properties.
@@ -87,21 +87,21 @@ namespace Soenneker.Slack.OpenApiClient.Models
         private List<string> _explicitNullValueWarnings = default!;
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Soenneker.Slack.OpenApiClient.Models.CanvasesGetContentResponseResponseMetadata"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Soenneker.Slack.OpenApiClient.Models.SlackbotSkillSetsItemsRemoveResponseResponseMetadata"/> and sets the default values.
         /// </summary>
-        public CanvasesGetContentResponseResponseMetadata()
+        public SlackbotSkillSetsItemsRemoveResponseResponseMetadata()
         {
             AdditionalData = new Dictionary<string, object>();
         }
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Soenneker.Slack.OpenApiClient.Models.CanvasesGetContentResponseResponseMetadata"/></returns>
+        /// <returns>A <see cref="global::Soenneker.Slack.OpenApiClient.Models.SlackbotSkillSetsItemsRemoveResponseResponseMetadata"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Soenneker.Slack.OpenApiClient.Models.CanvasesGetContentResponseResponseMetadata CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Soenneker.Slack.OpenApiClient.Models.SlackbotSkillSetsItemsRemoveResponseResponseMetadata CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return global::Soenneker.OpenApi.Generated.OpenApiNullTracking.Capture(new global::Soenneker.Slack.OpenApiClient.Models.CanvasesGetContentResponseResponseMetadata(), parseNode);
+            return global::Soenneker.OpenApi.Generated.OpenApiNullTracking.Capture(new global::Soenneker.Slack.OpenApiClient.Models.SlackbotSkillSetsItemsRemoveResponseResponseMetadata(), parseNode);
         }
         /// <summary>
         /// The deserialization information for the current model

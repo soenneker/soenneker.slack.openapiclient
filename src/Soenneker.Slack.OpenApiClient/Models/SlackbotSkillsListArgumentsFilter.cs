@@ -7,10 +7,6 @@ namespace Soenneker.Slack.OpenApiClient.Models
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public enum SlackbotSkillsListArgumentsFilter
     {
-        [EnumMember(Value = "catalog")]
-        #pragma warning disable CS1591
-        Catalog,
-        #pragma warning restore CS1591
         [EnumMember(Value = "library")]
         #pragma warning disable CS1591
         Library,
@@ -18,6 +14,10 @@ namespace Soenneker.Slack.OpenApiClient.Models
         [EnumMember(Value = "owned")]
         #pragma warning disable CS1591
         Owned,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "catalog")]
+        #pragma warning disable CS1591
+        Catalog,
         #pragma warning restore CS1591
     }
 }
