@@ -33,8 +33,12 @@ namespace Soenneker.Slack.OpenApiClient.Models
             else if (parseNode.GetChildNode("content") is { } nullNodeContent && nullNodeContent.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Content = null;
             if (parseNode.GetChildNode("csp") is null) { _explicitNullValueCsp = default!; _explicitNullProperties?.Remove("csp"); }
             else if (parseNode.GetChildNode("csp") is { } nullNodeCsp && nullNodeCsp.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Csp = null;
+            if (parseNode.GetChildNode("file_id") is null) { _explicitNullValueFileId = default!; _explicitNullProperties?.Remove("file_id"); }
+            else if (parseNode.GetChildNode("file_id") is { } nullNodeFileId && nullNodeFileId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) FileId = null;
             if (parseNode.GetChildNode("head_branch") is null) { _explicitNullValueHeadBranch = default!; _explicitNullProperties?.Remove("head_branch"); }
             else if (parseNode.GetChildNode("head_branch") is { } nullNodeHeadBranch && nullNodeHeadBranch.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) HeadBranch = null;
+            if (parseNode.GetChildNode("list_id") is null) { _explicitNullValueListId = default!; _explicitNullProperties?.Remove("list_id"); }
+            else if (parseNode.GetChildNode("list_id") is { } nullNodeListId && nullNodeListId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ListId = null;
             if (parseNode.GetChildNode("name") is null) { _explicitNullValueName = default!; _explicitNullProperties?.Remove("name"); }
             else if (parseNode.GetChildNode("name") is { } nullNodeName && nullNodeName.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Name = null;
             if (parseNode.GetChildNode("pr_url") is null) { _explicitNullValuePrUrl = default!; _explicitNullProperties?.Remove("pr_url"); }
@@ -47,7 +51,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
             else if (parseNode.GetChildNode("view_key") is { } nullNodeViewKey && nullNodeViewKey.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ViewKey = null;
         }
 
-        /// <summary>For canvas views: access level granted to the channel for the canvas tab. Defaults to `write`. Use`comment` to grant channel members comment access (read and comment, no editing) so the agent remains the sole author of the canvas text.</summary>
+        /// <summary>For `canvas` and `list` views: access level granted to the channel for the canvas or list tab.Defaults to `write`. Use `comment` to grant channel members comment access (read and comment, no editing) so theagent remains the sole author of the canvas text. For a list your agent didn&apos;t create, the level is capped at youragent&apos;s own access to the list.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? AccessLevel { get => _explicitNullValueAccessLevel; set { _explicitNullValueAccessLevel = value; AdditionalData?.Remove("access_level"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("access_level"); else _explicitNullProperties?.Remove("access_level"); } }
@@ -109,7 +113,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
         public string ChannelId { get => _explicitNullValueChannelId; set { _explicitNullValueChannelId = value; AdditionalData?.Remove("channel_id"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("channel_id"); else _explicitNullProperties?.Remove("channel_id"); } }
         private string _explicitNullValueChannelId = default!;
 #endif
-        /// <summary>View content. For `html`, a full self-contained HTML document; for `diff`, raw unified diff text.Capped at 1,000,000 bytes — larger content returns content_too_large. The cap is enforced by the handler (not schema maxLength) so the documented error code actually surfaces instead of a generic argument-validation failure. Required when type is html or diff.</summary>
+        /// <summary>View content. For `html`, a full self-contained HTML document; for `diff`, raw unified diff text.Capped at 1,000,000 bytes; larger content returns `content_too_large`. The cap is enforced by the handler (notschema `maxLength`) so the documented error code actually surfaces instead of a generic argument-validationfailure. Required when `type` is `diff`. For `html`, pass exactly one of `content` or `file_id`.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Content { get => _explicitNullValueContent; set { _explicitNullValueContent = value; AdditionalData?.Remove("content"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("content"); else _explicitNullProperties?.Remove("content"); } }
@@ -129,6 +133,16 @@ namespace Soenneker.Slack.OpenApiClient.Models
         public global::Soenneker.Slack.OpenApiClient.Models.AgentsConversationsSetViewArgumentsCsp Csp { get => _explicitNullValueCsp; set { _explicitNullValueCsp = value; AdditionalData?.Remove("csp"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("csp"); else _explicitNullProperties?.Remove("csp"); } }
         private global::Soenneker.Slack.OpenApiClient.Models.AgentsConversationsSetViewArgumentsCsp _explicitNullValueCsp = default!;
 #endif
+        /// <summary>For `html` views: ID of an HTML file your bot uploaded, attached as the view instead of `content`.Subject to the same 1,000,000 byte cap as `content`, and can&apos;t be combined with `csp`. Your app owns the file: tochange the view, upload a new file and call again with the same `view_key`. Ignored for other view types.</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? FileId { get => _explicitNullValueFileId; set { _explicitNullValueFileId = value; AdditionalData?.Remove("file_id"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("file_id"); else _explicitNullProperties?.Remove("file_id"); } }
+        private string? _explicitNullValueFileId = default!;
+#nullable restore
+#else
+        public string FileId { get => _explicitNullValueFileId; set { _explicitNullValueFileId = value; AdditionalData?.Remove("file_id"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("file_id"); else _explicitNullProperties?.Remove("file_id"); } }
+        private string _explicitNullValueFileId = default!;
+#endif
         /// <summary>For diff views: head branch name for display purposes.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -138,6 +152,16 @@ namespace Soenneker.Slack.OpenApiClient.Models
 #else
         public string HeadBranch { get => _explicitNullValueHeadBranch; set { _explicitNullValueHeadBranch = value; AdditionalData?.Remove("head_branch"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("head_branch"); else _explicitNullProperties?.Remove("head_branch"); } }
         private string _explicitNullValueHeadBranch = default!;
+#endif
+        /// <summary>Encoded ID of the Slack List to attach as the view. Required when `type` is `list`; ignored otherwise.The list must be one the calling agent created or one already shared in the channel. If the list already has a tabin the channel, that tab is reused and keeps its access level.</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? ListId { get => _explicitNullValueListId; set { _explicitNullValueListId = value; AdditionalData?.Remove("list_id"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("list_id"); else _explicitNullProperties?.Remove("list_id"); } }
+        private string? _explicitNullValueListId = default!;
+#nullable restore
+#else
+        public string ListId { get => _explicitNullValueListId; set { _explicitNullValueListId = value; AdditionalData?.Remove("list_id"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("list_id"); else _explicitNullProperties?.Remove("list_id"); } }
+        private string _explicitNullValueListId = default!;
 #endif
         /// <summary>Display label for the view tab (`name` wins if both aresupplied). Defaults to the last path segment of `view_key`, stripped of any .html/.htm extension.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -169,7 +193,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
         public string Token { get => _explicitNullValueToken; set { _explicitNullValueToken = value; AdditionalData?.Remove("token"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("token"); else _explicitNullProperties?.Remove("token"); } }
         private string _explicitNullValueToken = default!;
 #endif
-        /// <summary>The kind of view to create or update. Defaults to `html`. Determines which other arguments arerequired: `html` and `diff` require `content`, `block_kit` requires `blocks`, `canvas` requires `canvas_id`,`pull_request` requires `pr_url`.</summary>
+        /// <summary>The kind of view to create or update: `html`, `diff`, `block_kit`, `canvas`, `list`, or`pull_request`. Defaults to `html`. Determines which other arguments are required: `html` requires exactly one of`content` or `file_id`, `diff` requires `content`, `block_kit` requires `blocks`, `canvas` requires `canvas_id`,`list` requires `list_id`, and `pull_request` requires `pr_url` and `view_key`.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Type { get => _explicitNullValueType; set { _explicitNullValueType = value; AdditionalData?.Remove("type"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("type"); else _explicitNullProperties?.Remove("type"); } }
@@ -179,7 +203,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
         public string Type { get => _explicitNullValueType; set { _explicitNullValueType = value; AdditionalData?.Remove("type"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("type"); else _explicitNullProperties?.Remove("type"); } }
         private string _explicitNullValueType = default!;
 #endif
-        /// <summary>Agent-assigned stable identity for the view (e.g. the source file path on the agent&apos;s machine). Used asthe upsert key: calls with the same `view_key` update the same view. Required for html, block_kit, and canvas views; ignored for diff (a diff view is a per-channel singleton).</summary>
+        /// <summary>Agent-assigned stable identity for the view (for example, the source file path on the agent&apos;smachine, or `owner/repo#number` for a pull request). Used as the upsert key: calls with the same `view_key` and`type` update the same view. Required for `html`, `block_kit`, and `pull_request` views. Optional for `diff`: omitit to write the channel&apos;s Code tab diff, or pass one to create or update a keyed diff with its own tab. Ignored for`canvas` and `list` (the canvas or list identifies the view).</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? ViewKey { get => _explicitNullValueViewKey; set { _explicitNullValueViewKey = value; AdditionalData?.Remove("view_key"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("view_key"); else _explicitNullProperties?.Remove("view_key"); } }
@@ -212,7 +236,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(14)
+            return new Dictionary<string, Action<IParseNode>>(16)
             {
                 { "access_level", n => { AccessLevel = n.GetStringValue(); } },
                 { "agent_content_hash", n => { AgentContentHash = n.GetStringValue(); } },
@@ -222,7 +246,9 @@ namespace Soenneker.Slack.OpenApiClient.Models
                 { "channel_id", n => { ChannelId = n.GetStringValue(); } },
                 { "content", n => { Content = n.GetStringValue(); } },
                 { "csp", n => { Csp = n.GetObjectValue<global::Soenneker.Slack.OpenApiClient.Models.AgentsConversationsSetViewArgumentsCsp>(global::Soenneker.Slack.OpenApiClient.Models.AgentsConversationsSetViewArgumentsCsp.CreateFromDiscriminatorValue); } },
+                { "file_id", n => { FileId = n.GetStringValue(); } },
                 { "head_branch", n => { HeadBranch = n.GetStringValue(); } },
+                { "list_id", n => { ListId = n.GetStringValue(); } },
                 { "name", n => { Name = n.GetStringValue(); } },
                 { "pr_url", n => { PrUrl = n.GetStringValue(); } },
                 { "token", n => { Token = n.GetStringValue(); } },
@@ -245,7 +271,9 @@ namespace Soenneker.Slack.OpenApiClient.Models
             writer.WriteStringValue("channel_id", ChannelId);
             writer.WriteStringValue("content", Content);
             writer.WriteObjectValue<global::Soenneker.Slack.OpenApiClient.Models.AgentsConversationsSetViewArgumentsCsp>("csp", Csp);
+            writer.WriteStringValue("file_id", FileId);
             writer.WriteStringValue("head_branch", HeadBranch);
+            writer.WriteStringValue("list_id", ListId);
             writer.WriteStringValue("name", Name);
             writer.WriteStringValue("pr_url", PrUrl);
             writer.WriteStringValue("token", Token);

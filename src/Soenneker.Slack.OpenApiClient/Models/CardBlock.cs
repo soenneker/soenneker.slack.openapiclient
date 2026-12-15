@@ -27,6 +27,8 @@ namespace Soenneker.Slack.OpenApiClient.Models
             else if (parseNode.GetChildNode("hero_image") is { } nullNodeHeroImage && nullNodeHeroImage.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) HeroImage = null;
             if (parseNode.GetChildNode("icon") is null) { _explicitNullValueIcon = default!; _explicitNullProperties?.Remove("icon"); }
             else if (parseNode.GetChildNode("icon") is { } nullNodeIcon && nullNodeIcon.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Icon = null;
+            if (parseNode.GetChildNode("slack_icon") is null) { _explicitNullValueSlackIcon = default!; _explicitNullProperties?.Remove("slack_icon"); }
+            else if (parseNode.GetChildNode("slack_icon") is { } nullNodeSlackIcon && nullNodeSlackIcon.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) SlackIcon = null;
             if (parseNode.GetChildNode("subtitle") is null) { _explicitNullValueSubtitle = default!; _explicitNullProperties?.Remove("subtitle"); }
             else if (parseNode.GetChildNode("subtitle") is { } nullNodeSubtitle && nullNodeSubtitle.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Subtitle = null;
             if (parseNode.GetChildNode("title") is null) { _explicitNullValueTitle = default!; _explicitNullProperties?.Remove("title"); }
@@ -87,6 +89,16 @@ namespace Soenneker.Slack.OpenApiClient.Models
         public global::Soenneker.Slack.OpenApiClient.Models.CardBlockIcon Icon { get => _explicitNullValueIcon; set { _explicitNullValueIcon = value; AdditionalData?.Remove("icon"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("icon"); else _explicitNullProperties?.Remove("icon"); } }
         private global::Soenneker.Slack.OpenApiClient.Models.CardBlockIcon _explicitNullValueIcon = default!;
 #endif
+        /// <summary>A Slack icon to be rendered next to the card&apos;s title and subtitle. Mutually exclusive with `icon`,that is, only one of `icon` &amp; `slack_icon` can be present as they render in the same location on the card.</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public global::Soenneker.Slack.OpenApiClient.Models.SlackIcon? SlackIcon { get => _explicitNullValueSlackIcon; set { _explicitNullValueSlackIcon = value; AdditionalData?.Remove("slack_icon"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("slack_icon"); else _explicitNullProperties?.Remove("slack_icon"); } }
+        private global::Soenneker.Slack.OpenApiClient.Models.SlackIcon? _explicitNullValueSlackIcon = default!;
+#nullable restore
+#else
+        public global::Soenneker.Slack.OpenApiClient.Models.SlackIcon SlackIcon { get => _explicitNullValueSlackIcon; set { _explicitNullValueSlackIcon = value; AdditionalData?.Remove("slack_icon"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("slack_icon"); else _explicitNullProperties?.Remove("slack_icon"); } }
+        private global::Soenneker.Slack.OpenApiClient.Models.SlackIcon _explicitNullValueSlackIcon = default!;
+#endif
         /// <summary>The subtitle of the card in the form of a [MrkdwnElement](MrkdwnElement).Maximum length for the text in this field is 150 characters.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -133,13 +145,14 @@ namespace Soenneker.Slack.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(8)
+            return new Dictionary<string, Action<IParseNode>>(9)
             {
                 { "actions", n => { Actions = n.GetCollectionOfObjectValues<global::Soenneker.Slack.OpenApiClient.Models.Button>(global::Soenneker.Slack.OpenApiClient.Models.Button.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "block_id", n => { BlockId = n.GetStringValue(); } },
                 { "body", n => { Body = n.GetObjectValue<global::Soenneker.Slack.OpenApiClient.Models.MrkdwnElement>(global::Soenneker.Slack.OpenApiClient.Models.MrkdwnElement.CreateFromDiscriminatorValue); } },
                 { "hero_image", n => { HeroImage = n.GetObjectValue<global::Soenneker.Slack.OpenApiClient.Models.CardBlockHeroImage>(global::Soenneker.Slack.OpenApiClient.Models.CardBlockHeroImage.CreateFromDiscriminatorValue); } },
                 { "icon", n => { Icon = n.GetObjectValue<global::Soenneker.Slack.OpenApiClient.Models.CardBlockIcon>(global::Soenneker.Slack.OpenApiClient.Models.CardBlockIcon.CreateFromDiscriminatorValue); } },
+                { "slack_icon", n => { SlackIcon = n.GetObjectValue<global::Soenneker.Slack.OpenApiClient.Models.SlackIcon>(global::Soenneker.Slack.OpenApiClient.Models.SlackIcon.CreateFromDiscriminatorValue); } },
                 { "subtitle", n => { Subtitle = n.GetObjectValue<global::Soenneker.Slack.OpenApiClient.Models.MrkdwnElement>(global::Soenneker.Slack.OpenApiClient.Models.MrkdwnElement.CreateFromDiscriminatorValue); } },
                 { "title", n => { Title = n.GetObjectValue<global::Soenneker.Slack.OpenApiClient.Models.MrkdwnElement>(global::Soenneker.Slack.OpenApiClient.Models.MrkdwnElement.CreateFromDiscriminatorValue); } },
                 { "type", n => { var parsed = n.GetEnumValue<global::Soenneker.Slack.OpenApiClient.Models.CardType>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueType = default; _explicitNullProperties?.Remove("type"); AdditionalData["type"] = unknown; } else { Type = parsed; AdditionalData.Remove("type"); } } },
@@ -157,6 +170,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
             writer.WriteObjectValue<global::Soenneker.Slack.OpenApiClient.Models.MrkdwnElement>("body", Body);
             writer.WriteObjectValue<global::Soenneker.Slack.OpenApiClient.Models.CardBlockHeroImage>("hero_image", HeroImage);
             writer.WriteObjectValue<global::Soenneker.Slack.OpenApiClient.Models.CardBlockIcon>("icon", Icon);
+            writer.WriteObjectValue<global::Soenneker.Slack.OpenApiClient.Models.SlackIcon>("slack_icon", SlackIcon);
             writer.WriteObjectValue<global::Soenneker.Slack.OpenApiClient.Models.MrkdwnElement>("subtitle", Subtitle);
             writer.WriteObjectValue<global::Soenneker.Slack.OpenApiClient.Models.MrkdwnElement>("title", Title);
             writer.WriteEnumValue<global::Soenneker.Slack.OpenApiClient.Models.CardType>("type", Type);

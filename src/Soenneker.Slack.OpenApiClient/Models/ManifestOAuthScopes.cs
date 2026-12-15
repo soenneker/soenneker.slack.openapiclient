@@ -29,7 +29,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
 
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>An array of strings containing [granular bot scopes](https://docs.slack.dev/reference/scopes?token_types=Bot)to request upon app installation. A maximum of 255 scopes can included in this array.</summary>
+        /// <summary>An array of strings containing [bot scopes](https://docs.slack.dev/reference/scopes) to requestupon app installation. A maximum of 255 scopes can be included in this array.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public List<global::Soenneker.Slack.OpenApiClient.Models.BotScope?>? Bot { get => _explicitNullValueBot; set { _explicitNullValueBot = value; AdditionalData?.Remove("bot"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("bot"); else _explicitNullProperties?.Remove("bot"); } }
@@ -39,7 +39,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
         public List<global::Soenneker.Slack.OpenApiClient.Models.BotScope?> Bot { get => _explicitNullValueBot; set { _explicitNullValueBot = value; AdditionalData?.Remove("bot"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("bot"); else _explicitNullProperties?.Remove("bot"); } }
         private List<global::Soenneker.Slack.OpenApiClient.Models.BotScope?> _explicitNullValueBot = default!;
 #endif
-        /// <summary>An array of strings containing optional [granular bot scopes](https://docs.slack.dev/reference/scopes?token_types=Bot)to request upon app installation. A maximum of 255 scopes can included in this array.</summary>
+        /// <summary>An array of strings containing[optional bot scopes](https://docs.slack.dev/authentication/installing-with-oauth#optional-scopes). Optionalscopes must also be listed in the corresponding bot fields. A maximum of 255 scopes can be included in this array.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public List<global::Soenneker.Slack.OpenApiClient.Models.BotScope?>? BotOptional { get => _explicitNullValueBotOptional; set { _explicitNullValueBotOptional = value; AdditionalData?.Remove("bot_optional"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("bot_optional"); else _explicitNullProperties?.Remove("bot_optional"); } }
@@ -49,7 +49,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
         public List<global::Soenneker.Slack.OpenApiClient.Models.BotScope?> BotOptional { get => _explicitNullValueBotOptional; set { _explicitNullValueBotOptional = value; AdditionalData?.Remove("bot_optional"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("bot_optional"); else _explicitNullProperties?.Remove("bot_optional"); } }
         private List<global::Soenneker.Slack.OpenApiClient.Models.BotScope?> _explicitNullValueBotOptional = default!;
 #endif
-        /// <summary>An array of strings containing [user scopes](https://docs.slack.dev/reference/scopes?token_types=User)to request upon app installation. A maximum of 255 scopes can included in this array.</summary>
+        /// <summary>An array of strings containing [user scopes](https://docs.slack.dev/reference/scopes) to requestupon app installation. A maximum of 255 scopes can be included in this array.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public List<global::Soenneker.Slack.OpenApiClient.Models.UserScope?>? User { get => _explicitNullValueUser; set { _explicitNullValueUser = value; AdditionalData?.Remove("user"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("user"); else _explicitNullProperties?.Remove("user"); } }
@@ -59,7 +59,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
         public List<global::Soenneker.Slack.OpenApiClient.Models.UserScope?> User { get => _explicitNullValueUser; set { _explicitNullValueUser = value; AdditionalData?.Remove("user"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("user"); else _explicitNullProperties?.Remove("user"); } }
         private List<global::Soenneker.Slack.OpenApiClient.Models.UserScope?> _explicitNullValueUser = default!;
 #endif
-        /// <summary>An array of strings containing optional [user scopes](https://docs.slack.dev/reference/scopes?token_types=User)to request upon app installation. A maximum of 255 scopes can included in this array.</summary>
+        /// <summary>An array of strings containing[optional user scopes](https://docs.slack.dev/authentication/installing-with-oauth#optional-scopes). Optionalscopes must also be listed in the corresponding user fields. A maximum of 255 scopes can be included in this array.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public List<global::Soenneker.Slack.OpenApiClient.Models.UserScope?>? UserOptional { get => _explicitNullValueUserOptional; set { _explicitNullValueUserOptional = value; AdditionalData?.Remove("user_optional"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("user_optional"); else _explicitNullProperties?.Remove("user_optional"); } }

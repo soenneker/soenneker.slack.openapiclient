@@ -39,7 +39,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
             else if (parseNode.GetChildNode("value") is { } nullNodeValue && nullNodeValue.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Value = null;
         }
 
-        /// <summary>Overflow menu shown when connected (e.g., Disconnect, Re-authenticate).</summary>
+        /// <summary>Overflow menu shown when connected (e.g., Switch accounts). Slack adds **Disconnect** as its firstoption, so up to four of your own options are shown. Picking **Disconnect** arrives on this overflow&apos;s `action_id`with a `selected_option.value` of `auth_provider_disconnect` and no provider `value`. Options of your own that usethat value are dropped. Don&apos;t use `auth_provider_connect` or `auth_provider_disconnect` as the overflow&apos;s`action_id`.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public global::Soenneker.Slack.OpenApiClient.Models.Overflow? Accessory { get => _explicitNullValueAccessory; set { _explicitNullValueAccessory = value; AdditionalData?.Remove("accessory"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("accessory"); else _explicitNullProperties?.Remove("accessory"); } }
@@ -51,7 +51,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
 #endif
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>OAuth redirect URL opened when the user clicks **Connect**. Must be HTTPs format.</summary>
+        /// <summary>OAuth redirect URL opened when the user clicks **Connect**. Must be HTTPs format on a host listed in`features.user_connections.auth_hosts`, or[localhost while you develop](https://docs.slack.dev/authentication/standardized-auth#local-development).Maximum 3,000 characters.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? AuthUrl { get => _explicitNullValueAuthUrl; set { _explicitNullValueAuthUrl = value; AdditionalData?.Remove("auth_url"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("auth_url"); else _explicitNullProperties?.Remove("auth_url"); } }
@@ -61,7 +61,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
         public string AuthUrl { get => _explicitNullValueAuthUrl; set { _explicitNullValueAuthUrl = value; AdditionalData?.Remove("auth_url"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("auth_url"); else _explicitNullProperties?.Remove("auth_url"); } }
         private string _explicitNullValueAuthUrl = default!;
 #endif
-        /// <summary>Additional context about the connection (e.g., org or workspace name).</summary>
+        /// <summary>Additional context about the connection, such as an org, tenant, or workspace name. Maximum 75characters.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public global::Soenneker.Slack.OpenApiClient.Models.PlainTextElement? ConnectedContext { get => _explicitNullValueConnectedContext; set { _explicitNullValueConnectedContext = value; AdditionalData?.Remove("connected_context"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("connected_context"); else _explicitNullProperties?.Remove("connected_context"); } }
@@ -71,7 +71,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
         public global::Soenneker.Slack.OpenApiClient.Models.PlainTextElement ConnectedContext { get => _explicitNullValueConnectedContext; set { _explicitNullValueConnectedContext = value; AdditionalData?.Remove("connected_context"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("connected_context"); else _explicitNullProperties?.Remove("connected_context"); } }
         private global::Soenneker.Slack.OpenApiClient.Models.PlainTextElement _explicitNullValueConnectedContext = default!;
 #endif
-        /// <summary>Display name of the connected account, shown when `is_connected` is `true`.</summary>
+        /// <summary>Display name of the connected account, shown when `is_connected` is `true`. Maximum 75 characters.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public global::Soenneker.Slack.OpenApiClient.Models.PlainTextElement? ConnectedIdentity { get => _explicitNullValueConnectedIdentity; set { _explicitNullValueConnectedIdentity = value; AdditionalData?.Remove("connected_identity"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("connected_identity"); else _explicitNullProperties?.Remove("connected_identity"); } }
@@ -81,7 +81,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
         public global::Soenneker.Slack.OpenApiClient.Models.PlainTextElement ConnectedIdentity { get => _explicitNullValueConnectedIdentity; set { _explicitNullValueConnectedIdentity = value; AdditionalData?.Remove("connected_identity"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("connected_identity"); else _explicitNullProperties?.Remove("connected_identity"); } }
         private global::Soenneker.Slack.OpenApiClient.Models.PlainTextElement _explicitNullValueConnectedIdentity = default!;
 #endif
-        /// <summary>Brief description of what this connection enables.</summary>
+        /// <summary>Brief description of what this connection enables. Shown only while the user isn&apos;t connected.Maximum 150 characters.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public global::Soenneker.Slack.OpenApiClient.Models.PlainTextElement? Description { get => _explicitNullValueDescription; set { _explicitNullValueDescription = value; AdditionalData?.Remove("description"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("description"); else _explicitNullProperties?.Remove("description"); } }
@@ -91,7 +91,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
         public global::Soenneker.Slack.OpenApiClient.Models.PlainTextElement Description { get => _explicitNullValueDescription; set { _explicitNullValueDescription = value; AdditionalData?.Remove("description"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("description"); else _explicitNullProperties?.Remove("description"); } }
         private global::Soenneker.Slack.OpenApiClient.Models.PlainTextElement _explicitNullValueDescription = default!;
 #endif
-        /// <summary>URL opened when the user clicks **Disconnect**. Must be HTTPs format on a registered auth host.</summary>
+        /// <summary>URL opened when the user clicks **Disconnect**. Must be HTTPs format on a host listed in`features.user_connections.auth_hosts`, or[localhost while you develop](https://docs.slack.dev/authentication/standardized-auth#local-development).Maximum 3,000 characters.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? DisconnectUrl { get => _explicitNullValueDisconnectUrl; set { _explicitNullValueDisconnectUrl = value; AdditionalData?.Remove("disconnect_url"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("disconnect_url"); else _explicitNullProperties?.Remove("disconnect_url"); } }
@@ -101,7 +101,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
         public string DisconnectUrl { get => _explicitNullValueDisconnectUrl; set { _explicitNullValueDisconnectUrl = value; AdditionalData?.Remove("disconnect_url"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("disconnect_url"); else _explicitNullProperties?.Remove("disconnect_url"); } }
         private string _explicitNullValueDisconnectUrl = default!;
 #endif
-        /// <summary>URL for the provider icon image. Must be HTTPs format. Falls back to the app&apos;s avatar when absent.</summary>
+        /// <summary>URL for the provider icon image. Must be HTTPs format. Falls back to the app&apos;s avatar when absent. Ifthe image fails to load, Slack shows a default icon. Maximum 3,000 characters.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? IconUrl { get => _explicitNullValueIconUrl; set { _explicitNullValueIconUrl = value; AdditionalData?.Remove("icon_url"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("icon_url"); else _explicitNullProperties?.Remove("icon_url"); } }
@@ -111,10 +111,10 @@ namespace Soenneker.Slack.OpenApiClient.Models
         public string IconUrl { get => _explicitNullValueIconUrl; set { _explicitNullValueIconUrl = value; AdditionalData?.Remove("icon_url"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("icon_url"); else _explicitNullProperties?.Remove("icon_url"); } }
         private string _explicitNullValueIconUrl = default!;
 #endif
-        /// <summary>Whether this provider is currently connected or disconnected. Slack records this state for the user,so an omitted value would be indistinguishable from an explicit `false` and silently mark the user disconnected.</summary>
+        /// <summary>Whether this provider is currently connected or disconnected. Slack records this state for the user,so an omitted value is rejected with `invalid_arguments` instead of defaulting to `false`.</summary>
         public bool? IsConnected { get => _explicitNullValueIsConnected; set { _explicitNullValueIsConnected = value; AdditionalData?.Remove("is_connected"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("is_connected"); else _explicitNullProperties?.Remove("is_connected"); } }
         private bool? _explicitNullValueIsConnected = default!;
-        /// <summary>Human-readable name of the provider.</summary>
+        /// <summary>Human-readable name of the provider. Maximum 75 characters.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public global::Soenneker.Slack.OpenApiClient.Models.PlainTextElement? Name { get => _explicitNullValueName; set { _explicitNullValueName = value; AdditionalData?.Remove("name"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("name"); else _explicitNullProperties?.Remove("name"); } }
@@ -124,7 +124,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
         public global::Soenneker.Slack.OpenApiClient.Models.PlainTextElement Name { get => _explicitNullValueName; set { _explicitNullValueName = value; AdditionalData?.Remove("name"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("name"); else _explicitNullProperties?.Remove("name"); } }
         private global::Soenneker.Slack.OpenApiClient.Models.PlainTextElement _explicitNullValueName = default!;
 #endif
-        /// <summary>Unique identifier for this provider within the app. Included in interaction payloads and used toderive the connect button `action_id` (`auth_provider_connect_&lt;value&gt;`).</summary>
+        /// <summary>Unique identifier for this provider within the app. Sent as the `value` of the **Connect** button andthe standalone **Disconnect** button in interaction payloads, which identifies the provider. Their `action_id`s arealways `auth_provider_connect` and `auth_provider_disconnect`. A **Disconnect** folded into your `accessory`overflow menu arrives on that overflow&apos;s `action_id` instead. Maximum 150 characters.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Value { get => _explicitNullValueValue; set { _explicitNullValueValue = value; AdditionalData?.Remove("value"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("value"); else _explicitNullProperties?.Remove("value"); } }

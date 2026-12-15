@@ -44,12 +44,12 @@ namespace Soenneker.Slack.OpenApiClient.Models
         /// <summary>The choices property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Soenneker.Slack.OpenApiClient.Models.Choice>? Choices { get => _explicitNullValueChoices; set { _explicitNullValueChoices = value; AdditionalData?.Remove("choices"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("choices"); else _explicitNullProperties?.Remove("choices"); } }
-        private List<global::Soenneker.Slack.OpenApiClient.Models.Choice>? _explicitNullValueChoices = default!;
+        public List<global::Soenneker.Slack.OpenApiClient.Models.Choice2>? Choices { get => _explicitNullValueChoices; set { _explicitNullValueChoices = value; AdditionalData?.Remove("choices"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("choices"); else _explicitNullProperties?.Remove("choices"); } }
+        private List<global::Soenneker.Slack.OpenApiClient.Models.Choice2>? _explicitNullValueChoices = default!;
 #nullable restore
 #else
-        public List<global::Soenneker.Slack.OpenApiClient.Models.Choice> Choices { get => _explicitNullValueChoices; set { _explicitNullValueChoices = value; AdditionalData?.Remove("choices"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("choices"); else _explicitNullProperties?.Remove("choices"); } }
-        private List<global::Soenneker.Slack.OpenApiClient.Models.Choice> _explicitNullValueChoices = default!;
+        public List<global::Soenneker.Slack.OpenApiClient.Models.Choice2> Choices { get => _explicitNullValueChoices; set { _explicitNullValueChoices = value; AdditionalData?.Remove("choices"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("choices"); else _explicitNullProperties?.Remove("choices"); } }
+        private List<global::Soenneker.Slack.OpenApiClient.Models.Choice2> _explicitNullValueChoices = default!;
 #endif
         /// <summary>The date_format property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -138,7 +138,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
         {
             return new Dictionary<string, Action<IParseNode>>(10)
             {
-                { "choices", n => { Choices = n.GetCollectionOfObjectValues<global::Soenneker.Slack.OpenApiClient.Models.Choice>(global::Soenneker.Slack.OpenApiClient.Models.Choice.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "choices", n => { Choices = n.GetCollectionOfObjectValues<global::Soenneker.Slack.OpenApiClient.Models.Choice2>(global::Soenneker.Slack.OpenApiClient.Models.Choice2.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "date_format", n => { DateFormat = n.GetStringValue(); } },
                 { "default_value_typed", n => { DefaultValueTyped = n.GetObjectValue<global::Soenneker.Slack.OpenApiClient.Models.DefaultValueTyped3>(global::Soenneker.Slack.OpenApiClient.Models.DefaultValueTyped3.CreateFromDiscriminatorValue); } },
                 { "emoji", n => { Emoji = n.GetStringValue(); } },
@@ -157,7 +157,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteCollectionOfObjectValues<global::Soenneker.Slack.OpenApiClient.Models.Choice>("choices", Choices);
+            writer.WriteCollectionOfObjectValues<global::Soenneker.Slack.OpenApiClient.Models.Choice2>("choices", Choices);
             writer.WriteStringValue("date_format", DateFormat);
             writer.WriteObjectValue<global::Soenneker.Slack.OpenApiClient.Models.DefaultValueTyped3>("default_value_typed", DefaultValueTyped);
             writer.WriteStringValue("emoji", Emoji);

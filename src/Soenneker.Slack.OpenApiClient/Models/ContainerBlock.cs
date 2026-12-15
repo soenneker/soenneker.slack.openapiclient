@@ -53,7 +53,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
         public string BlockId { get => _explicitNullValueBlockId; set { _explicitNullValueBlockId = value; AdditionalData?.Remove("block_id"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("block_id"); else _explicitNullProperties?.Remove("block_id"); } }
         private string _explicitNullValueBlockId = default!;
 #endif
-        /// <summary>An array of child blocks. Maximum 10 blocks.</summary>
+        /// <summary>An array of child blocks. Maximum 10 blocks. Nesting layout and container blocks is limited to 2levels of recursion.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public List<global::Soenneker.Slack.OpenApiClient.Models.ContainerBlockChildBlocksItem>? ChildBlocks { get => _explicitNullValueChildBlocks; set { _explicitNullValueChildBlocks = value; AdditionalData?.Remove("child_blocks"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("child_blocks"); else _explicitNullProperties?.Remove("child_blocks"); } }

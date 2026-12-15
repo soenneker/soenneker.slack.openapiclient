@@ -17,6 +17,8 @@ namespace Soenneker.Slack.OpenApiClient.Models
 
         public virtual void CaptureExplicitNulls(global::Microsoft.Kiota.Abstractions.Serialization.IParseNode parseNode)
         {
+            if (parseNode.GetChildNode("is_enterprise_managed_auth_supported") is null) { _explicitNullValueIsEnterpriseManagedAuthSupported = default!; _explicitNullProperties?.Remove("is_enterprise_managed_auth_supported"); }
+            else if (parseNode.GetChildNode("is_enterprise_managed_auth_supported") is { } nullNodeIsEnterpriseManagedAuthSupported && nullNodeIsEnterpriseManagedAuthSupported.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) IsEnterpriseManagedAuthSupported = null;
             if (parseNode.GetChildNode("pkce_enabled") is null) { _explicitNullValuePkceEnabled = default!; _explicitNullProperties?.Remove("pkce_enabled"); }
             else if (parseNode.GetChildNode("pkce_enabled") is { } nullNodePkceEnabled && nullNodePkceEnabled.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) PkceEnabled = null;
             if (parseNode.GetChildNode("redirect_urls") is null) { _explicitNullValueRedirectUrls = default!; _explicitNullProperties?.Remove("redirect_urls"); }
@@ -29,6 +31,9 @@ namespace Soenneker.Slack.OpenApiClient.Models
 
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
+        /// <summary>The is_enterprise_managed_auth_supported property</summary>
+        public bool? IsEnterpriseManagedAuthSupported { get => _explicitNullValueIsEnterpriseManagedAuthSupported; set { _explicitNullValueIsEnterpriseManagedAuthSupported = value; AdditionalData?.Remove("is_enterprise_managed_auth_supported"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("is_enterprise_managed_auth_supported"); else _explicitNullProperties?.Remove("is_enterprise_managed_auth_supported"); } }
+        private bool? _explicitNullValueIsEnterpriseManagedAuthSupported = default!;
         /// <summary>The pkce_enabled property</summary>
         public bool? PkceEnabled { get => _explicitNullValuePkceEnabled; set { _explicitNullValuePkceEnabled = value; AdditionalData?.Remove("pkce_enabled"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("pkce_enabled"); else _explicitNullProperties?.Remove("pkce_enabled"); } }
         private bool? _explicitNullValuePkceEnabled = default!;
@@ -78,8 +83,9 @@ namespace Soenneker.Slack.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(4)
+            return new Dictionary<string, Action<IParseNode>>(5)
             {
+                { "is_enterprise_managed_auth_supported", n => { IsEnterpriseManagedAuthSupported = n.GetBoolValue(); } },
                 { "pkce_enabled", n => { PkceEnabled = n.GetBoolValue(); } },
                 { "redirect_urls", n => { RedirectUrls = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "scopes", n => { Scopes = n.GetObjectValue<global::Soenneker.Slack.OpenApiClient.Models.Scopes>(global::Soenneker.Slack.OpenApiClient.Models.Scopes.CreateFromDiscriminatorValue); } },
@@ -93,6 +99,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
+            writer.WriteBoolValue("is_enterprise_managed_auth_supported", IsEnterpriseManagedAuthSupported);
             writer.WriteBoolValue("pkce_enabled", PkceEnabled);
             writer.WriteCollectionOfPrimitiveValues<string>("redirect_urls", RedirectUrls);
             writer.WriteObjectValue<global::Soenneker.Slack.OpenApiClient.Models.Scopes>("scopes", Scopes);

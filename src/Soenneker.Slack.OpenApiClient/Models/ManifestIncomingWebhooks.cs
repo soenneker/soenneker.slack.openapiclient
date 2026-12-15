@@ -23,7 +23,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
 
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>Whether to [enable Incoming Webhooks](https://docs.slack.dev/messaging/sending-messages-using-incoming-webhooks) for your application or not.</summary>
+        /// <summary>Accepted by manifest validation but has no effect. Turn on[incoming webhooks](https://docs.slack.dev/messaging/sending-messages-using-incoming-webhooks#enable_webhooks)in your app settings instead.</summary>
         public bool? IncomingWebhooksEnabled { get => _explicitNullValueIncomingWebhooksEnabled; set { _explicitNullValueIncomingWebhooksEnabled = value; AdditionalData?.Remove("incoming_webhooks_enabled"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("incoming_webhooks_enabled"); else _explicitNullProperties?.Remove("incoming_webhooks_enabled"); } }
         private bool? _explicitNullValueIncomingWebhooksEnabled = default!;
         /// <summary>

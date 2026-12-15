@@ -17,6 +17,8 @@ namespace Soenneker.Slack.OpenApiClient.Models
 
         public virtual void CaptureExplicitNulls(global::Microsoft.Kiota.Abstractions.Serialization.IParseNode parseNode)
         {
+            if (parseNode.GetChildNode("agent_tasks_enabled") is null) { _explicitNullValueAgentTasksEnabled = default!; _explicitNullProperties?.Remove("agent_tasks_enabled"); }
+            else if (parseNode.GetChildNode("agent_tasks_enabled") is { } nullNodeAgentTasksEnabled && nullNodeAgentTasksEnabled.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) AgentTasksEnabled = null;
             if (parseNode.GetChildNode("home_tab_enabled") is null) { _explicitNullValueHomeTabEnabled = default!; _explicitNullProperties?.Remove("home_tab_enabled"); }
             else if (parseNode.GetChildNode("home_tab_enabled") is { } nullNodeHomeTabEnabled && nullNodeHomeTabEnabled.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) HomeTabEnabled = null;
             if (parseNode.GetChildNode("messages_tab_enabled") is null) { _explicitNullValueMessagesTabEnabled = default!; _explicitNullProperties?.Remove("messages_tab_enabled"); }
@@ -27,6 +29,9 @@ namespace Soenneker.Slack.OpenApiClient.Models
 
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
+        /// <summary>The agent_tasks_enabled property</summary>
+        public bool? AgentTasksEnabled { get => _explicitNullValueAgentTasksEnabled; set { _explicitNullValueAgentTasksEnabled = value; AdditionalData?.Remove("agent_tasks_enabled"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("agent_tasks_enabled"); else _explicitNullProperties?.Remove("agent_tasks_enabled"); } }
+        private bool? _explicitNullValueAgentTasksEnabled = default!;
         /// <summary>The home_tab_enabled property</summary>
         public bool? HomeTabEnabled { get => _explicitNullValueHomeTabEnabled; set { _explicitNullValueHomeTabEnabled = value; AdditionalData?.Remove("home_tab_enabled"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("home_tab_enabled"); else _explicitNullProperties?.Remove("home_tab_enabled"); } }
         private bool? _explicitNullValueHomeTabEnabled = default!;
@@ -59,8 +64,9 @@ namespace Soenneker.Slack.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>
+            return new Dictionary<string, Action<IParseNode>>(4)
             {
+                { "agent_tasks_enabled", n => { AgentTasksEnabled = n.GetBoolValue(); } },
                 { "home_tab_enabled", n => { HomeTabEnabled = n.GetBoolValue(); } },
                 { "messages_tab_enabled", n => { MessagesTabEnabled = n.GetBoolValue(); } },
                 { "messages_tab_read_only_enabled", n => { MessagesTabReadOnlyEnabled = n.GetBoolValue(); } },
@@ -73,6 +79,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
+            writer.WriteBoolValue("agent_tasks_enabled", AgentTasksEnabled);
             writer.WriteBoolValue("home_tab_enabled", HomeTabEnabled);
             writer.WriteBoolValue("messages_tab_enabled", MessagesTabEnabled);
             writer.WriteBoolValue("messages_tab_read_only_enabled", MessagesTabReadOnlyEnabled);

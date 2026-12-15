@@ -34,7 +34,7 @@ namespace Soenneker.Slack.OpenApiClient.Api.StarsAdd
         {
         }
         /// <summary>
-        /// **DEPRECATED:** Stars can still be added but they can no longer be viewed or interacted with by end-users.
+        /// **DEPRECATED:** Stars can still be added but they can no longer be viewed or interacted with by end-users. Use `todos.create` to save a message instead.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Slack.OpenApiClient.Models.StarsAddResponse"/></returns>
         /// <param name="body">The request body</param>
@@ -55,7 +55,7 @@ namespace Soenneker.Slack.OpenApiClient.Api.StarsAdd
             return await RequestAdapter.SendAsync<global::Soenneker.Slack.OpenApiClient.Models.StarsAddResponse>(requestInfo, global::Soenneker.Slack.OpenApiClient.Models.StarsAddResponse.CreateFromDiscriminatorValue, new global::System.Collections.Generic.Dictionary<string, global::Microsoft.Kiota.Abstractions.Serialization.ParsableFactory<global::Microsoft.Kiota.Abstractions.Serialization.IParsable>> { { "4XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue }, { "5XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue } }, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// **DEPRECATED:** Stars can still be added but they can no longer be viewed or interacted with by end-users.
+        /// **DEPRECATED:** Stars can still be added but they can no longer be viewed or interacted with by end-users. Use `todos.create` to save a message instead.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>

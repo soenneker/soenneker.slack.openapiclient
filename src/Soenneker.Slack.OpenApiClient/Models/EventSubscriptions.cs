@@ -19,6 +19,8 @@ namespace Soenneker.Slack.OpenApiClient.Models
         {
             if (parseNode.GetChildNode("bot_events") is null) { _explicitNullValueBotEvents = default!; _explicitNullProperties?.Remove("bot_events"); }
             else if (parseNode.GetChildNode("bot_events") is { } nullNodeBotEvents && nullNodeBotEvents.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) BotEvents = null;
+            if (parseNode.GetChildNode("metadata_subscriptions") is null) { _explicitNullValueMetadataSubscriptions = default!; _explicitNullProperties?.Remove("metadata_subscriptions"); }
+            else if (parseNode.GetChildNode("metadata_subscriptions") is { } nullNodeMetadataSubscriptions && nullNodeMetadataSubscriptions.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) MetadataSubscriptions = null;
             if (parseNode.GetChildNode("request_url") is null) { _explicitNullValueRequestUrl = default!; _explicitNullProperties?.Remove("request_url"); }
             else if (parseNode.GetChildNode("request_url") is { } nullNodeRequestUrl && nullNodeRequestUrl.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) RequestUrl = null;
             if (parseNode.GetChildNode("user_events") is null) { _explicitNullValueUserEvents = default!; _explicitNullProperties?.Remove("user_events"); }
@@ -36,6 +38,16 @@ namespace Soenneker.Slack.OpenApiClient.Models
 #else
         public List<string> BotEvents { get => _explicitNullValueBotEvents; set { _explicitNullValueBotEvents = value; AdditionalData?.Remove("bot_events"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("bot_events"); else _explicitNullProperties?.Remove("bot_events"); } }
         private List<string> _explicitNullValueBotEvents = default!;
+#endif
+        /// <summary>The metadata_subscriptions property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public List<global::Soenneker.Slack.OpenApiClient.Models.MetadataSubscription>? MetadataSubscriptions { get => _explicitNullValueMetadataSubscriptions; set { _explicitNullValueMetadataSubscriptions = value; AdditionalData?.Remove("metadata_subscriptions"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("metadata_subscriptions"); else _explicitNullProperties?.Remove("metadata_subscriptions"); } }
+        private List<global::Soenneker.Slack.OpenApiClient.Models.MetadataSubscription>? _explicitNullValueMetadataSubscriptions = default!;
+#nullable restore
+#else
+        public List<global::Soenneker.Slack.OpenApiClient.Models.MetadataSubscription> MetadataSubscriptions { get => _explicitNullValueMetadataSubscriptions; set { _explicitNullValueMetadataSubscriptions = value; AdditionalData?.Remove("metadata_subscriptions"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("metadata_subscriptions"); else _explicitNullProperties?.Remove("metadata_subscriptions"); } }
+        private List<global::Soenneker.Slack.OpenApiClient.Models.MetadataSubscription> _explicitNullValueMetadataSubscriptions = default!;
 #endif
         /// <summary>The request_url property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -80,9 +92,10 @@ namespace Soenneker.Slack.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>
+            return new Dictionary<string, Action<IParseNode>>(4)
             {
                 { "bot_events", n => { BotEvents = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
+                { "metadata_subscriptions", n => { MetadataSubscriptions = n.GetCollectionOfObjectValues<global::Soenneker.Slack.OpenApiClient.Models.MetadataSubscription>(global::Soenneker.Slack.OpenApiClient.Models.MetadataSubscription.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "request_url", n => { RequestUrl = n.GetStringValue(); } },
                 { "user_events", n => { UserEvents = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
             };
@@ -95,6 +108,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteCollectionOfPrimitiveValues<string>("bot_events", BotEvents);
+            writer.WriteCollectionOfObjectValues<global::Soenneker.Slack.OpenApiClient.Models.MetadataSubscription>("metadata_subscriptions", MetadataSubscriptions);
             writer.WriteStringValue("request_url", RequestUrl);
             writer.WriteCollectionOfPrimitiveValues<string>("user_events", UserEvents);
             if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);

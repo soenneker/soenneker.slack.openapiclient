@@ -51,16 +51,23 @@ namespace Soenneker.Slack.OpenApiClient.Models
             var mappingValue = parseNode.GetChildNode("type")?.GetStringValue();
             return mappingValue switch
             {
+                "attachment_mention" => new global::Soenneker.Slack.OpenApiClient.Models.RichTextElementRichTextAttachmentMention(),
                 "broadcast" => new global::Soenneker.Slack.OpenApiClient.Models.RichTextElementRichTextBroadcastMention(),
+                "canvas" => new global::Soenneker.Slack.OpenApiClient.Models.RichTextElementRichTextCanvas(),
+                "canvas_message_unfurl" => new global::Soenneker.Slack.OpenApiClient.Models.RichTextElementRichTextCanvasMessageUnfurl(),
+                "canvas_user_mention" => new global::Soenneker.Slack.OpenApiClient.Models.RichTextElementRichTextCanvasUserMention(),
                 "channel" => new global::Soenneker.Slack.OpenApiClient.Models.RichTextElementRichTextChannelMention(),
                 "color" => new global::Soenneker.Slack.OpenApiClient.Models.RichTextElementRichTextColor(),
                 "date" => new global::Soenneker.Slack.OpenApiClient.Models.RichTextElementRichTextDate(),
                 "emoji" => new global::Soenneker.Slack.OpenApiClient.Models.RichTextElementRichTextEmoji(),
                 "link" => new global::Soenneker.Slack.OpenApiClient.Models.RichTextElementRichTextLink(),
+                "message_mention" => new global::Soenneker.Slack.OpenApiClient.Models.RichTextElementRichTextMessageMention(),
                 "team" => new global::Soenneker.Slack.OpenApiClient.Models.RichTextElementRichTextTeamMention(),
                 "text" => new global::Soenneker.Slack.OpenApiClient.Models.RichTextElementRichTextText(),
                 "user" => new global::Soenneker.Slack.OpenApiClient.Models.RichTextElementRichTextUserMention(),
                 "usergroup" => new global::Soenneker.Slack.OpenApiClient.Models.RichTextElementRichTextUsergroupMention(),
+                "workflow_mention" => new global::Soenneker.Slack.OpenApiClient.Models.RichTextElementRichTextWorkflowMention(),
+                "work_object_mention" => new global::Soenneker.Slack.OpenApiClient.Models.RichTextElementRichTextWorkObjectMention(),
                 _ => new global::Soenneker.Slack.OpenApiClient.Models.RichTextElement(),
             };
         }

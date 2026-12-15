@@ -49,6 +49,8 @@ namespace Soenneker.Slack.OpenApiClient.Models
             else if (parseNode.GetChildNode("is_archived") is { } nullNodeIsArchived && nullNodeIsArchived.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) IsArchived = null;
             if (parseNode.GetChildNode("is_disconnect_in_progress") is null) { _explicitNullValueIsDisconnectInProgress = default!; _explicitNullProperties?.Remove("is_disconnect_in_progress"); }
             else if (parseNode.GetChildNode("is_disconnect_in_progress") is { } nullNodeIsDisconnectInProgress && nullNodeIsDisconnectInProgress.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) IsDisconnectInProgress = null;
+            if (parseNode.GetChildNode("is_discoverable") is null) { _explicitNullValueIsDiscoverable = default!; _explicitNullProperties?.Remove("is_discoverable"); }
+            else if (parseNode.GetChildNode("is_discoverable") is { } nullNodeIsDiscoverable && nullNodeIsDiscoverable.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) IsDiscoverable = null;
             if (parseNode.GetChildNode("is_ext_shared") is null) { _explicitNullValueIsExtShared = default!; _explicitNullProperties?.Remove("is_ext_shared"); }
             else if (parseNode.GetChildNode("is_ext_shared") is { } nullNodeIsExtShared && nullNodeIsExtShared.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) IsExtShared = null;
             if (parseNode.GetChildNode("is_frozen") is null) { _explicitNullValueIsFrozen = default!; _explicitNullProperties?.Remove("is_frozen"); }
@@ -203,6 +205,9 @@ namespace Soenneker.Slack.OpenApiClient.Models
         /// <summary>The is_disconnect_in_progress property</summary>
         public bool? IsDisconnectInProgress { get => _explicitNullValueIsDisconnectInProgress; set { _explicitNullValueIsDisconnectInProgress = value; AdditionalData?.Remove("is_disconnect_in_progress"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("is_disconnect_in_progress"); else _explicitNullProperties?.Remove("is_disconnect_in_progress"); } }
         private bool? _explicitNullValueIsDisconnectInProgress = default!;
+        /// <summary>The is_discoverable property</summary>
+        public bool? IsDiscoverable { get => _explicitNullValueIsDiscoverable; set { _explicitNullValueIsDiscoverable = value; AdditionalData?.Remove("is_discoverable"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("is_discoverable"); else _explicitNullProperties?.Remove("is_discoverable"); } }
+        private bool? _explicitNullValueIsDiscoverable = default!;
         /// <summary>The is_ext_shared property</summary>
         public bool? IsExtShared { get => _explicitNullValueIsExtShared; set { _explicitNullValueIsExtShared = value; AdditionalData?.Remove("is_ext_shared"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("is_ext_shared"); else _explicitNullProperties?.Remove("is_ext_shared"); } }
         private bool? _explicitNullValueIsExtShared = default!;
@@ -309,7 +314,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(32)
+            return new Dictionary<string, Action<IParseNode>>(33)
             {
                 { "canvas", n => { Canvas = n.GetObjectValue<global::Soenneker.Slack.OpenApiClient.Models.ListsClass>(global::Soenneker.Slack.OpenApiClient.Models.ListsClass.CreateFromDiscriminatorValue); } },
                 { "channel_email_addresses", n => { ChannelEmailAddresses = n.GetCollectionOfObjectValues<global::Soenneker.Slack.OpenApiClient.Models.ChannelEmailAddress>(global::Soenneker.Slack.OpenApiClient.Models.ChannelEmailAddress.CreateFromDiscriminatorValue)?.AsList(); } },
@@ -327,6 +332,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
                 { "internal_team_ids_sample_team", n => { InternalTeamIdsSampleTeam = n.GetStringValue(); } },
                 { "is_archived", n => { IsArchived = n.GetBoolValue(); } },
                 { "is_disconnect_in_progress", n => { IsDisconnectInProgress = n.GetBoolValue(); } },
+                { "is_discoverable", n => { IsDiscoverable = n.GetBoolValue(); } },
                 { "is_ext_shared", n => { IsExtShared = n.GetBoolValue(); } },
                 { "is_frozen", n => { IsFrozen = n.GetBoolValue(); } },
                 { "is_general", n => { IsGeneral = n.GetBoolValue(); } },
@@ -368,6 +374,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
             writer.WriteStringValue("internal_team_ids_sample_team", InternalTeamIdsSampleTeam);
             writer.WriteBoolValue("is_archived", IsArchived);
             writer.WriteBoolValue("is_disconnect_in_progress", IsDisconnectInProgress);
+            writer.WriteBoolValue("is_discoverable", IsDiscoverable);
             writer.WriteBoolValue("is_ext_shared", IsExtShared);
             writer.WriteBoolValue("is_frozen", IsFrozen);
             writer.WriteBoolValue("is_general", IsGeneral);

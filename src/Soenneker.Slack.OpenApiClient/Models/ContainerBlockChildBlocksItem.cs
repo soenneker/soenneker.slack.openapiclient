@@ -8,7 +8,7 @@ using System;
 namespace Soenneker.Slack.OpenApiClient.Models
 {
     /// <summary>
-    /// Composed type wrapper for classes <see cref="global::Soenneker.Slack.OpenApiClient.Models.ActionsBlock"/>, <see cref="global::Soenneker.Slack.OpenApiClient.Models.ContainerBlockChildBlocksItemAnyOf6"/>, <see cref="global::Soenneker.Slack.OpenApiClient.Models.ContainerBlockChildBlocksItemAnyOf7"/>, <see cref="global::Soenneker.Slack.OpenApiClient.Models.ContextBlock"/>, <see cref="global::Soenneker.Slack.OpenApiClient.Models.DividerBlock"/>, <see cref="global::Soenneker.Slack.OpenApiClient.Models.FileBlock"/>, <see cref="global::Soenneker.Slack.OpenApiClient.Models.HeaderBlock"/>, <see cref="global::Soenneker.Slack.OpenApiClient.Models.InputBlock"/>, <see cref="global::Soenneker.Slack.OpenApiClient.Models.RichTextBlock"/>, <see cref="global::Soenneker.Slack.OpenApiClient.Models.SectionBlock"/>, <see cref="global::Soenneker.Slack.OpenApiClient.Models.TableBlock"/>, <see cref="global::Soenneker.Slack.OpenApiClient.Models.VideoBlock"/>
+    /// Composed type wrapper for classes <see cref="global::Soenneker.Slack.OpenApiClient.Models.ActionsBlock"/>, <see cref="global::Soenneker.Slack.OpenApiClient.Models.ContainerBlockChildBlocksItemAnyOf6"/>, <see cref="global::Soenneker.Slack.OpenApiClient.Models.ContainerBlockChildBlocksItemAnyOf7"/>, <see cref="global::Soenneker.Slack.OpenApiClient.Models.ContextBlock"/>, <see cref="global::Soenneker.Slack.OpenApiClient.Models.DividerBlock"/>, <see cref="global::Soenneker.Slack.OpenApiClient.Models.FileBlock"/>, <see cref="global::Soenneker.Slack.OpenApiClient.Models.HeaderBlock"/>, <see cref="global::Soenneker.Slack.OpenApiClient.Models.InputBlock"/>, <see cref="global::Soenneker.Slack.OpenApiClient.Models.LayoutBlock"/>, <see cref="global::Soenneker.Slack.OpenApiClient.Models.RichTextBlock"/>, <see cref="global::Soenneker.Slack.OpenApiClient.Models.SectionBlock"/>, <see cref="global::Soenneker.Slack.OpenApiClient.Models.TableBlock"/>, <see cref="global::Soenneker.Slack.OpenApiClient.Models.VideoBlock"/>
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public partial class ContainerBlockChildBlocksItem : IComposedTypeWrapper, IParsable
@@ -82,6 +82,14 @@ namespace Soenneker.Slack.OpenApiClient.Models
 #else
         public global::Soenneker.Slack.OpenApiClient.Models.InputBlock InputBlock { get; set; }
 #endif
+        /// <summary>Composed type representation for type <see cref="global::Soenneker.Slack.OpenApiClient.Models.LayoutBlock"/></summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public global::Soenneker.Slack.OpenApiClient.Models.LayoutBlock? LayoutBlock { get; set; }
+#nullable restore
+#else
+        public global::Soenneker.Slack.OpenApiClient.Models.LayoutBlock LayoutBlock { get; set; }
+#endif
         /// <summary>Composed type representation for type <see cref="global::Soenneker.Slack.OpenApiClient.Models.RichTextBlock"/></summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -136,8 +144,9 @@ namespace Soenneker.Slack.OpenApiClient.Models
             
             
             
+            
             var unionPayload = parseNode.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue);
-            var unionBranchMatches = unionPayload is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject ? new bool?[] { global::Soenneker.OpenApi.Generated.OpenApiUnionMatchers.MatchSchema900(unionPayload), global::Soenneker.OpenApi.Generated.OpenApiUnionMatchers.MatchSchema10285(unionPayload), global::Soenneker.OpenApi.Generated.OpenApiUnionMatchers.MatchSchema11547(unionPayload), global::Soenneker.OpenApi.Generated.OpenApiUnionMatchers.MatchSchema14245(unionPayload), global::Soenneker.OpenApi.Generated.OpenApiUnionMatchers.MatchSchema16898(unionPayload), global::Soenneker.OpenApi.Generated.OpenApiUnionMatchers.MatchSchema10196(unionPayload), global::Soenneker.OpenApi.Generated.OpenApiUnionMatchers.MatchSchema10203(unionPayload), global::Soenneker.OpenApi.Generated.OpenApiUnionMatchers.MatchSchema17086(unionPayload), global::Soenneker.OpenApi.Generated.OpenApiUnionMatchers.MatchSchema25027(unionPayload), global::Soenneker.OpenApi.Generated.OpenApiUnionMatchers.MatchSchema25980(unionPayload), global::Soenneker.OpenApi.Generated.OpenApiUnionMatchers.MatchSchema27846(unionPayload), global::Soenneker.OpenApi.Generated.OpenApiUnionMatchers.MatchSchema30361(unionPayload) } : null;
+            var unionBranchMatches = unionPayload is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject ? new bool?[] { global::Soenneker.OpenApi.Generated.OpenApiUnionMatchers.MatchSchema915(unionPayload), global::Soenneker.OpenApi.Generated.OpenApiUnionMatchers.MatchSchema10604(unionPayload), global::Soenneker.OpenApi.Generated.OpenApiUnionMatchers.MatchSchema11942(unionPayload), global::Soenneker.OpenApi.Generated.OpenApiUnionMatchers.MatchSchema14701(unionPayload), global::Soenneker.OpenApi.Generated.OpenApiUnionMatchers.MatchSchema17360(unionPayload), global::Soenneker.OpenApi.Generated.OpenApiUnionMatchers.MatchSchema10515(unionPayload), global::Soenneker.OpenApi.Generated.OpenApiUnionMatchers.MatchSchema10522(unionPayload), global::Soenneker.OpenApi.Generated.OpenApiUnionMatchers.MatchSchema17562(unionPayload), global::Soenneker.OpenApi.Generated.OpenApiUnionMatchers.MatchSchema18146(unionPayload), global::Soenneker.OpenApi.Generated.OpenApiUnionMatchers.MatchSchema25921(unionPayload), global::Soenneker.OpenApi.Generated.OpenApiUnionMatchers.MatchSchema27058(unionPayload), global::Soenneker.OpenApi.Generated.OpenApiUnionMatchers.MatchSchema29094(unionPayload), global::Soenneker.OpenApi.Generated.OpenApiUnionMatchers.MatchSchema31785(unionPayload) } : null;
             bool? matchesUnionBranch0 = unionPayload is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject ? unionBranchMatches![0] : (bool?)false;
             bool? matchesUnionBranch1 = unionPayload is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject ? unionBranchMatches![1] : (bool?)false;
             bool? matchesUnionBranch2 = unionPayload is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject ? unionBranchMatches![2] : (bool?)false;
@@ -150,6 +159,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
             bool? matchesUnionBranch9 = unionPayload is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject ? unionBranchMatches![9] : (bool?)false;
             bool? matchesUnionBranch10 = unionPayload is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject ? unionBranchMatches![10] : (bool?)false;
             bool? matchesUnionBranch11 = unionPayload is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject ? unionBranchMatches![11] : (bool?)false;
+            bool? matchesUnionBranch12 = unionPayload is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject ? unionBranchMatches![12] : (bool?)false;
             int matchingUnionBranches = 0;
             if (matchesUnionBranch0 != false) matchingUnionBranches++;
             if (matchesUnionBranch1 != false) matchingUnionBranches++;
@@ -163,7 +173,8 @@ namespace Soenneker.Slack.OpenApiClient.Models
             if (matchesUnionBranch9 != false) matchingUnionBranches++;
             if (matchesUnionBranch10 != false) matchingUnionBranches++;
             if (matchesUnionBranch11 != false) matchingUnionBranches++;
-            bool noSelectedUnionBranch = result.ActionsBlock == null && result.ContainerBlockChildBlocksItemAnyOf6 == null && result.ContainerBlockChildBlocksItemAnyOf7 == null && result.ContextBlock == null && result.DividerBlock == null && result.FileBlock == null && result.HeaderBlock == null && result.InputBlock == null && result.RichTextBlock == null && result.SectionBlock == null && result.TableBlock == null && result.VideoBlock == null;
+            if (matchesUnionBranch12 != false) matchingUnionBranches++;
+            bool noSelectedUnionBranch = result.ActionsBlock == null && result.ContainerBlockChildBlocksItemAnyOf6 == null && result.ContainerBlockChildBlocksItemAnyOf7 == null && result.ContextBlock == null && result.DividerBlock == null && result.FileBlock == null && result.HeaderBlock == null && result.InputBlock == null && result.LayoutBlock == null && result.RichTextBlock == null && result.SectionBlock == null && result.TableBlock == null && result.VideoBlock == null;
             if (noSelectedUnionBranch && matchesUnionBranch0 == true && matchingUnionBranches == 1) result.ActionsBlock = global::Soenneker.OpenApi.Generated.OpenApiNullTracking.Capture(new global::Soenneker.Slack.OpenApiClient.Models.ActionsBlock(), parseNode);
             if (noSelectedUnionBranch && matchesUnionBranch1 == true && matchingUnionBranches == 1) result.ContextBlock = global::Soenneker.OpenApi.Generated.OpenApiNullTracking.Capture(new global::Soenneker.Slack.OpenApiClient.Models.ContextBlock(), parseNode);
             if (noSelectedUnionBranch && matchesUnionBranch2 == true && matchingUnionBranches == 1) result.DividerBlock = global::Soenneker.OpenApi.Generated.OpenApiNullTracking.Capture(new global::Soenneker.Slack.OpenApiClient.Models.DividerBlock(), parseNode);
@@ -172,11 +183,12 @@ namespace Soenneker.Slack.OpenApiClient.Models
             if (noSelectedUnionBranch && matchesUnionBranch5 == true && matchingUnionBranches == 1) result.ContainerBlockChildBlocksItemAnyOf6 = global::Soenneker.OpenApi.Generated.OpenApiNullTracking.Capture(new global::Soenneker.Slack.OpenApiClient.Models.ContainerBlockChildBlocksItemAnyOf6(), parseNode);
             if (noSelectedUnionBranch && matchesUnionBranch6 == true && matchingUnionBranches == 1) result.ContainerBlockChildBlocksItemAnyOf7 = global::Soenneker.OpenApi.Generated.OpenApiNullTracking.Capture(new global::Soenneker.Slack.OpenApiClient.Models.ContainerBlockChildBlocksItemAnyOf7(), parseNode);
             if (noSelectedUnionBranch && matchesUnionBranch7 == true && matchingUnionBranches == 1) result.InputBlock = global::Soenneker.OpenApi.Generated.OpenApiNullTracking.Capture(new global::Soenneker.Slack.OpenApiClient.Models.InputBlock(), parseNode);
-            if (noSelectedUnionBranch && matchesUnionBranch8 == true && matchingUnionBranches == 1) result.RichTextBlock = global::Soenneker.OpenApi.Generated.OpenApiNullTracking.Capture(new global::Soenneker.Slack.OpenApiClient.Models.RichTextBlock(), parseNode);
-            if (noSelectedUnionBranch && matchesUnionBranch9 == true && matchingUnionBranches == 1) result.SectionBlock = global::Soenneker.OpenApi.Generated.OpenApiNullTracking.Capture(new global::Soenneker.Slack.OpenApiClient.Models.SectionBlock(), parseNode);
-            if (noSelectedUnionBranch && matchesUnionBranch10 == true && matchingUnionBranches == 1) result.TableBlock = global::Soenneker.OpenApi.Generated.OpenApiNullTracking.Capture(new global::Soenneker.Slack.OpenApiClient.Models.TableBlock(), parseNode);
-            if (noSelectedUnionBranch && matchesUnionBranch11 == true && matchingUnionBranches == 1) result.VideoBlock = global::Soenneker.OpenApi.Generated.OpenApiNullTracking.Capture(new global::Soenneker.Slack.OpenApiClient.Models.VideoBlock(), parseNode);
-            if (result.ActionsBlock == null && result.ContainerBlockChildBlocksItemAnyOf6 == null && result.ContainerBlockChildBlocksItemAnyOf7 == null && result.ContextBlock == null && result.DividerBlock == null && result.FileBlock == null && result.HeaderBlock == null && result.InputBlock == null && result.RichTextBlock == null && result.SectionBlock == null && result.TableBlock == null && result.VideoBlock == null) result.UnrecognizedValue = unionPayload;
+            if (noSelectedUnionBranch && matchesUnionBranch8 == true && matchingUnionBranches == 1) result.LayoutBlock = global::Soenneker.OpenApi.Generated.OpenApiNullTracking.Capture(new global::Soenneker.Slack.OpenApiClient.Models.LayoutBlock(), parseNode);
+            if (noSelectedUnionBranch && matchesUnionBranch9 == true && matchingUnionBranches == 1) result.RichTextBlock = global::Soenneker.OpenApi.Generated.OpenApiNullTracking.Capture(new global::Soenneker.Slack.OpenApiClient.Models.RichTextBlock(), parseNode);
+            if (noSelectedUnionBranch && matchesUnionBranch10 == true && matchingUnionBranches == 1) result.SectionBlock = global::Soenneker.OpenApi.Generated.OpenApiNullTracking.Capture(new global::Soenneker.Slack.OpenApiClient.Models.SectionBlock(), parseNode);
+            if (noSelectedUnionBranch && matchesUnionBranch11 == true && matchingUnionBranches == 1) result.TableBlock = global::Soenneker.OpenApi.Generated.OpenApiNullTracking.Capture(new global::Soenneker.Slack.OpenApiClient.Models.TableBlock(), parseNode);
+            if (noSelectedUnionBranch && matchesUnionBranch12 == true && matchingUnionBranches == 1) result.VideoBlock = global::Soenneker.OpenApi.Generated.OpenApiNullTracking.Capture(new global::Soenneker.Slack.OpenApiClient.Models.VideoBlock(), parseNode);
+            if (result.ActionsBlock == null && result.ContainerBlockChildBlocksItemAnyOf6 == null && result.ContainerBlockChildBlocksItemAnyOf7 == null && result.ContextBlock == null && result.DividerBlock == null && result.FileBlock == null && result.HeaderBlock == null && result.InputBlock == null && result.LayoutBlock == null && result.RichTextBlock == null && result.SectionBlock == null && result.TableBlock == null && result.VideoBlock == null) result.UnrecognizedValue = unionPayload;
 return result;
         }
         /// <summary>
@@ -187,9 +199,9 @@ return result;
         {
             if (UnrecognizedValue is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject rawFields) { var fields = new global::System.Collections.Generic.Dictionary<string, global::System.Action<IParseNode>>(); foreach (var entry in rawFields.GetValue()) fields[entry.Key] = _ => { }; return fields; }
 
-            if(ActionsBlock != null || ContainerBlockChildBlocksItemAnyOf6 != null || ContainerBlockChildBlocksItemAnyOf7 != null || ContextBlock != null || DividerBlock != null || FileBlock != null || HeaderBlock != null || InputBlock != null || RichTextBlock != null || SectionBlock != null || TableBlock != null || VideoBlock != null)
+            if(ActionsBlock != null || ContainerBlockChildBlocksItemAnyOf6 != null || ContainerBlockChildBlocksItemAnyOf7 != null || ContextBlock != null || DividerBlock != null || FileBlock != null || HeaderBlock != null || InputBlock != null || LayoutBlock != null || RichTextBlock != null || SectionBlock != null || TableBlock != null || VideoBlock != null)
             {
-                return ParseNodeHelper.MergeDeserializersForIntersectionWrapper(ActionsBlock, ContainerBlockChildBlocksItemAnyOf6, ContainerBlockChildBlocksItemAnyOf7, ContextBlock, DividerBlock, FileBlock, HeaderBlock, InputBlock, RichTextBlock, SectionBlock, TableBlock, VideoBlock);
+                return ParseNodeHelper.MergeDeserializersForIntersectionWrapper(ActionsBlock, ContainerBlockChildBlocksItemAnyOf6, ContainerBlockChildBlocksItemAnyOf7, ContextBlock, DividerBlock, FileBlock, HeaderBlock, InputBlock, LayoutBlock, RichTextBlock, SectionBlock, TableBlock, VideoBlock);
             }
             return new Dictionary<string, Action<IParseNode>>();
         }
@@ -200,7 +212,7 @@ return result;
         public virtual void Serialize(ISerializationWriter writer)
         {
             if (global::System.Object.ReferenceEquals(writer, null)) throw new global::System.ArgumentNullException(nameof(writer));
-            if (ActionsBlock == null && ContainerBlockChildBlocksItemAnyOf6 == null && ContainerBlockChildBlocksItemAnyOf7 == null && ContextBlock == null && DividerBlock == null && FileBlock == null && HeaderBlock == null && InputBlock == null && RichTextBlock == null && SectionBlock == null && TableBlock == null && VideoBlock == null) { if (UnrecognizedValue is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject rawObject) writer.WriteObjectValue(null, new global::Soenneker.OpenApi.Generated.OpenApiUnionAdditionalData(AdditionalData, rawObject)); else if (UnrecognizedValue != null) writer.WriteObjectValue(null, UnrecognizedValue); else if (AdditionalData.Count > 0) writer.WriteObjectValue(null, new global::Soenneker.OpenApi.Generated.OpenApiUnionAdditionalData(AdditionalData)); else writer.WriteNullValue(null); return; }
+            if (ActionsBlock == null && ContainerBlockChildBlocksItemAnyOf6 == null && ContainerBlockChildBlocksItemAnyOf7 == null && ContextBlock == null && DividerBlock == null && FileBlock == null && HeaderBlock == null && InputBlock == null && LayoutBlock == null && RichTextBlock == null && SectionBlock == null && TableBlock == null && VideoBlock == null) { if (UnrecognizedValue is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject rawObject) writer.WriteObjectValue(null, new global::Soenneker.OpenApi.Generated.OpenApiUnionAdditionalData(AdditionalData, rawObject)); else if (UnrecognizedValue != null) writer.WriteObjectValue(null, UnrecognizedValue); else if (AdditionalData.Count > 0) writer.WriteObjectValue(null, new global::Soenneker.OpenApi.Generated.OpenApiUnionAdditionalData(AdditionalData)); else writer.WriteNullValue(null); return; }
             int selectedUnionBranches = 0;
             if (ActionsBlock != null) selectedUnionBranches++;
             if (ContainerBlockChildBlocksItemAnyOf6 != null) selectedUnionBranches++;
@@ -210,6 +222,7 @@ return result;
             if (FileBlock != null) selectedUnionBranches++;
             if (HeaderBlock != null) selectedUnionBranches++;
             if (InputBlock != null) selectedUnionBranches++;
+            if (LayoutBlock != null) selectedUnionBranches++;
             if (RichTextBlock != null) selectedUnionBranches++;
             if (SectionBlock != null) selectedUnionBranches++;
             if (TableBlock != null) selectedUnionBranches++;
@@ -222,13 +235,14 @@ return result;
             if (FileBlock != null && selectedUnionBranches == 1) { if (FileBlock is global::Microsoft.Kiota.Abstractions.Serialization.IAdditionalDataHolder selectedData) foreach (var entry in AdditionalData) selectedData.AdditionalData[entry.Key] = entry.Value; writer.WriteObjectValue(null, FileBlock); return; }
             if (HeaderBlock != null && selectedUnionBranches == 1) { if (HeaderBlock is global::Microsoft.Kiota.Abstractions.Serialization.IAdditionalDataHolder selectedData) foreach (var entry in AdditionalData) selectedData.AdditionalData[entry.Key] = entry.Value; writer.WriteObjectValue(null, HeaderBlock); return; }
             if (InputBlock != null && selectedUnionBranches == 1) { if (InputBlock is global::Microsoft.Kiota.Abstractions.Serialization.IAdditionalDataHolder selectedData) foreach (var entry in AdditionalData) selectedData.AdditionalData[entry.Key] = entry.Value; writer.WriteObjectValue(null, InputBlock); return; }
+            if (LayoutBlock != null && selectedUnionBranches == 1) { if (LayoutBlock is global::Microsoft.Kiota.Abstractions.Serialization.IAdditionalDataHolder selectedData) foreach (var entry in AdditionalData) selectedData.AdditionalData[entry.Key] = entry.Value; writer.WriteObjectValue(null, LayoutBlock); return; }
             if (RichTextBlock != null && selectedUnionBranches == 1) { if (RichTextBlock is global::Microsoft.Kiota.Abstractions.Serialization.IAdditionalDataHolder selectedData) foreach (var entry in AdditionalData) selectedData.AdditionalData[entry.Key] = entry.Value; writer.WriteObjectValue(null, RichTextBlock); return; }
             if (SectionBlock != null && selectedUnionBranches == 1) { if (SectionBlock is global::Microsoft.Kiota.Abstractions.Serialization.IAdditionalDataHolder selectedData) foreach (var entry in AdditionalData) selectedData.AdditionalData[entry.Key] = entry.Value; writer.WriteObjectValue(null, SectionBlock); return; }
             if (TableBlock != null && selectedUnionBranches == 1) { if (TableBlock is global::Microsoft.Kiota.Abstractions.Serialization.IAdditionalDataHolder selectedData) foreach (var entry in AdditionalData) selectedData.AdditionalData[entry.Key] = entry.Value; writer.WriteObjectValue(null, TableBlock); return; }
             if (VideoBlock != null && selectedUnionBranches == 1) { if (VideoBlock is global::Microsoft.Kiota.Abstractions.Serialization.IAdditionalDataHolder selectedData) foreach (var entry in AdditionalData) selectedData.AdditionalData[entry.Key] = entry.Value; writer.WriteObjectValue(null, VideoBlock); return; }
 
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteObjectValue<global::Soenneker.Slack.OpenApiClient.Models.ActionsBlock>(null, ActionsBlock, ContainerBlockChildBlocksItemAnyOf6, ContainerBlockChildBlocksItemAnyOf7, ContextBlock, DividerBlock, FileBlock, HeaderBlock, InputBlock, RichTextBlock, SectionBlock, TableBlock, VideoBlock);
+            writer.WriteObjectValue<global::Soenneker.Slack.OpenApiClient.Models.ActionsBlock>(null, ActionsBlock, ContainerBlockChildBlocksItemAnyOf6, ContainerBlockChildBlocksItemAnyOf7, ContextBlock, DividerBlock, FileBlock, HeaderBlock, InputBlock, LayoutBlock, RichTextBlock, SectionBlock, TableBlock, VideoBlock);
         }
     }
 }

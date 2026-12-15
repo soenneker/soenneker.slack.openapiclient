@@ -8,9 +8,17 @@ namespace Soenneker.Slack.OpenApiClient.Models
     public enum BotScope
     #pragma warning restore CS1591
     {
+        [EnumMember(Value = "none")]
+        #pragma warning disable CS1591
+        None,
+        #pragma warning restore CS1591
         [EnumMember(Value = "app_mentions:read")]
         #pragma warning disable CS1591
         AppMentionsColonRead,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "assistant:write")]
+        #pragma warning disable CS1591
+        AssistantColonWrite,
         #pragma warning restore CS1591
         [EnumMember(Value = "bookmarks:read")]
         #pragma warning disable CS1591
@@ -27,6 +35,14 @@ namespace Soenneker.Slack.OpenApiClient.Models
         [EnumMember(Value = "calls:write")]
         #pragma warning disable CS1591
         CallsColonWrite,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "canvases:read")]
+        #pragma warning disable CS1591
+        CanvasesColonRead,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "canvases:write")]
+        #pragma warning disable CS1591
+        CanvasesColonWrite,
         #pragma warning restore CS1591
         [EnumMember(Value = "channels:history")]
         #pragma warning disable CS1591
@@ -92,6 +108,18 @@ namespace Soenneker.Slack.OpenApiClient.Models
         #pragma warning disable CS1591
         DatastoreColonWrite,
         #pragma warning restore CS1591
+        [EnumMember(Value = "developer_accounts:write")]
+        #pragma warning disable CS1591
+        DeveloperAccountsColonWrite,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "developer_sandboxes:read")]
+        #pragma warning disable CS1591
+        DeveloperSandboxesColonRead,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "developer_sandboxes:write")]
+        #pragma warning disable CS1591
+        DeveloperSandboxesColonWrite,
+        #pragma warning restore CS1591
         [EnumMember(Value = "dnd:read")]
         #pragma warning disable CS1591
         DndColonRead,
@@ -140,6 +168,10 @@ namespace Soenneker.Slack.OpenApiClient.Models
         #pragma warning disable CS1591
         ImColonWrite,
         #pragma warning restore CS1591
+        [EnumMember(Value = "im:write.topic")]
+        #pragma warning disable CS1591
+        ImColonWriteTopic,
+        #pragma warning restore CS1591
         [EnumMember(Value = "incoming-webhook")]
         #pragma warning disable CS1591
         IncomingWebhook,
@@ -155,6 +187,22 @@ namespace Soenneker.Slack.OpenApiClient.Models
         [EnumMember(Value = "links:write")]
         #pragma warning disable CS1591
         LinksColonWrite,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "lists:read")]
+        #pragma warning disable CS1591
+        ListsColonRead,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "lists:write")]
+        #pragma warning disable CS1591
+        ListsColonWrite,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "managed_apps:install")]
+        #pragma warning disable CS1591
+        ManagedAppsColonInstall,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "mcp:connect")]
+        #pragma warning disable CS1591
+        McpColonConnect,
         #pragma warning restore CS1591
         [EnumMember(Value = "metadata.message:read")]
         #pragma warning disable CS1591
@@ -179,10 +227,6 @@ namespace Soenneker.Slack.OpenApiClient.Models
         [EnumMember(Value = "mpim:write.topic")]
         #pragma warning disable CS1591
         MpimColonWriteTopic,
-        #pragma warning restore CS1591
-        [EnumMember(Value = "none")]
-        #pragma warning disable CS1591
-        None,
         #pragma warning restore CS1591
         [EnumMember(Value = "pins:read")]
         #pragma warning disable CS1591
@@ -219,6 +263,30 @@ namespace Soenneker.Slack.OpenApiClient.Models
         [EnumMember(Value = "remote_files:write")]
         #pragma warning disable CS1591
         RemoteFilesColonWrite,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "search:read.enterprise")]
+        #pragma warning disable CS1591
+        SearchColonReadEnterprise,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "search:read.files")]
+        #pragma warning disable CS1591
+        SearchColonReadFiles,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "search:read.public")]
+        #pragma warning disable CS1591
+        SearchColonReadPublic,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "search:read.users")]
+        #pragma warning disable CS1591
+        SearchColonReadUsers,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "skills:read")]
+        #pragma warning disable CS1591
+        SkillsColonRead,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "skills:write")]
+        #pragma warning disable CS1591
+        SkillsColonWrite,
         #pragma warning restore CS1591
         [EnumMember(Value = "team.billing:read")]
         #pragma warning disable CS1591
@@ -271,6 +339,14 @@ namespace Soenneker.Slack.OpenApiClient.Models
         [EnumMember(Value = "workflow.steps:execute")]
         #pragma warning disable CS1591
         WorkflowStepsColonExecute,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "workflows.templates:read")]
+        #pragma warning disable CS1591
+        WorkflowsTemplatesColonRead,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "workflows.templates:write")]
+        #pragma warning disable CS1591
+        WorkflowsTemplatesColonWrite,
         #pragma warning restore CS1591
     }
 }

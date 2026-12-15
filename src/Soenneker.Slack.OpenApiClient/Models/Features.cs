@@ -17,10 +17,20 @@ namespace Soenneker.Slack.OpenApiClient.Models
 
         public virtual void CaptureExplicitNulls(global::Microsoft.Kiota.Abstractions.Serialization.IParseNode parseNode)
         {
+            if (parseNode.GetChildNode("agent_view") is null) { _explicitNullValueAgentView = default!; _explicitNullProperties?.Remove("agent_view"); }
+            else if (parseNode.GetChildNode("agent_view") is { } nullNodeAgentView && nullNodeAgentView.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) AgentView = null;
             if (parseNode.GetChildNode("app_home") is null) { _explicitNullValueAppHome = default!; _explicitNullProperties?.Remove("app_home"); }
             else if (parseNode.GetChildNode("app_home") is { } nullNodeAppHome && nullNodeAppHome.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) AppHome = null;
+            if (parseNode.GetChildNode("assistant_view") is null) { _explicitNullValueAssistantView = default!; _explicitNullProperties?.Remove("assistant_view"); }
+            else if (parseNode.GetChildNode("assistant_view") is { } nullNodeAssistantView && nullNodeAssistantView.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) AssistantView = null;
             if (parseNode.GetChildNode("bot_user") is null) { _explicitNullValueBotUser = default!; _explicitNullProperties?.Remove("bot_user"); }
             else if (parseNode.GetChildNode("bot_user") is { } nullNodeBotUser && nullNodeBotUser.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) BotUser = null;
+            if (parseNode.GetChildNode("code_channels") is null) { _explicitNullValueCodeChannels = default!; _explicitNullProperties?.Remove("code_channels"); }
+            else if (parseNode.GetChildNode("code_channels") is { } nullNodeCodeChannels && nullNodeCodeChannels.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) CodeChannels = null;
+            if (parseNode.GetChildNode("rich_previews") is null) { _explicitNullValueRichPreviews = default!; _explicitNullProperties?.Remove("rich_previews"); }
+            else if (parseNode.GetChildNode("rich_previews") is { } nullNodeRichPreviews && nullNodeRichPreviews.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) RichPreviews = null;
+            if (parseNode.GetChildNode("search") is null) { _explicitNullValueSearch = default!; _explicitNullProperties?.Remove("search"); }
+            else if (parseNode.GetChildNode("search") is { } nullNodeSearch && nullNodeSearch.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Search = null;
             if (parseNode.GetChildNode("shortcuts") is null) { _explicitNullValueShortcuts = default!; _explicitNullProperties?.Remove("shortcuts"); }
             else if (parseNode.GetChildNode("shortcuts") is { } nullNodeShortcuts && nullNodeShortcuts.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Shortcuts = null;
             if (parseNode.GetChildNode("slash_commands") is null) { _explicitNullValueSlashCommands = default!; _explicitNullProperties?.Remove("slash_commands"); }
@@ -33,6 +43,16 @@ namespace Soenneker.Slack.OpenApiClient.Models
 
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
+        /// <summary>The agent_view property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public global::Soenneker.Slack.OpenApiClient.Models.AgentView? AgentView { get => _explicitNullValueAgentView; set { _explicitNullValueAgentView = value; AdditionalData?.Remove("agent_view"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("agent_view"); else _explicitNullProperties?.Remove("agent_view"); } }
+        private global::Soenneker.Slack.OpenApiClient.Models.AgentView? _explicitNullValueAgentView = default!;
+#nullable restore
+#else
+        public global::Soenneker.Slack.OpenApiClient.Models.AgentView AgentView { get => _explicitNullValueAgentView; set { _explicitNullValueAgentView = value; AdditionalData?.Remove("agent_view"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("agent_view"); else _explicitNullProperties?.Remove("agent_view"); } }
+        private global::Soenneker.Slack.OpenApiClient.Models.AgentView _explicitNullValueAgentView = default!;
+#endif
         /// <summary>The app_home property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -43,6 +63,16 @@ namespace Soenneker.Slack.OpenApiClient.Models
         public global::Soenneker.Slack.OpenApiClient.Models.AppHome AppHome { get => _explicitNullValueAppHome; set { _explicitNullValueAppHome = value; AdditionalData?.Remove("app_home"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("app_home"); else _explicitNullProperties?.Remove("app_home"); } }
         private global::Soenneker.Slack.OpenApiClient.Models.AppHome _explicitNullValueAppHome = default!;
 #endif
+        /// <summary>The assistant_view property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public global::Soenneker.Slack.OpenApiClient.Models.AssistantView? AssistantView { get => _explicitNullValueAssistantView; set { _explicitNullValueAssistantView = value; AdditionalData?.Remove("assistant_view"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("assistant_view"); else _explicitNullProperties?.Remove("assistant_view"); } }
+        private global::Soenneker.Slack.OpenApiClient.Models.AssistantView? _explicitNullValueAssistantView = default!;
+#nullable restore
+#else
+        public global::Soenneker.Slack.OpenApiClient.Models.AssistantView AssistantView { get => _explicitNullValueAssistantView; set { _explicitNullValueAssistantView = value; AdditionalData?.Remove("assistant_view"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("assistant_view"); else _explicitNullProperties?.Remove("assistant_view"); } }
+        private global::Soenneker.Slack.OpenApiClient.Models.AssistantView _explicitNullValueAssistantView = default!;
+#endif
         /// <summary>The bot_user property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -52,6 +82,36 @@ namespace Soenneker.Slack.OpenApiClient.Models
 #else
         public global::Soenneker.Slack.OpenApiClient.Models.BotUser BotUser { get => _explicitNullValueBotUser; set { _explicitNullValueBotUser = value; AdditionalData?.Remove("bot_user"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("bot_user"); else _explicitNullProperties?.Remove("bot_user"); } }
         private global::Soenneker.Slack.OpenApiClient.Models.BotUser _explicitNullValueBotUser = default!;
+#endif
+        /// <summary>The code_channels property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public global::Soenneker.Slack.OpenApiClient.Models.CodeChannels? CodeChannels { get => _explicitNullValueCodeChannels; set { _explicitNullValueCodeChannels = value; AdditionalData?.Remove("code_channels"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("code_channels"); else _explicitNullProperties?.Remove("code_channels"); } }
+        private global::Soenneker.Slack.OpenApiClient.Models.CodeChannels? _explicitNullValueCodeChannels = default!;
+#nullable restore
+#else
+        public global::Soenneker.Slack.OpenApiClient.Models.CodeChannels CodeChannels { get => _explicitNullValueCodeChannels; set { _explicitNullValueCodeChannels = value; AdditionalData?.Remove("code_channels"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("code_channels"); else _explicitNullProperties?.Remove("code_channels"); } }
+        private global::Soenneker.Slack.OpenApiClient.Models.CodeChannels _explicitNullValueCodeChannels = default!;
+#endif
+        /// <summary>The rich_previews property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public global::Soenneker.Slack.OpenApiClient.Models.RichPreviews? RichPreviews { get => _explicitNullValueRichPreviews; set { _explicitNullValueRichPreviews = value; AdditionalData?.Remove("rich_previews"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("rich_previews"); else _explicitNullProperties?.Remove("rich_previews"); } }
+        private global::Soenneker.Slack.OpenApiClient.Models.RichPreviews? _explicitNullValueRichPreviews = default!;
+#nullable restore
+#else
+        public global::Soenneker.Slack.OpenApiClient.Models.RichPreviews RichPreviews { get => _explicitNullValueRichPreviews; set { _explicitNullValueRichPreviews = value; AdditionalData?.Remove("rich_previews"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("rich_previews"); else _explicitNullProperties?.Remove("rich_previews"); } }
+        private global::Soenneker.Slack.OpenApiClient.Models.RichPreviews _explicitNullValueRichPreviews = default!;
+#endif
+        /// <summary>The search property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public global::Soenneker.Slack.OpenApiClient.Models.Search? Search { get => _explicitNullValueSearch; set { _explicitNullValueSearch = value; AdditionalData?.Remove("search"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("search"); else _explicitNullProperties?.Remove("search"); } }
+        private global::Soenneker.Slack.OpenApiClient.Models.Search? _explicitNullValueSearch = default!;
+#nullable restore
+#else
+        public global::Soenneker.Slack.OpenApiClient.Models.Search Search { get => _explicitNullValueSearch; set { _explicitNullValueSearch = value; AdditionalData?.Remove("search"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("search"); else _explicitNullProperties?.Remove("search"); } }
+        private global::Soenneker.Slack.OpenApiClient.Models.Search _explicitNullValueSearch = default!;
 #endif
         /// <summary>The shortcuts property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -116,10 +176,15 @@ namespace Soenneker.Slack.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(6)
+            return new Dictionary<string, Action<IParseNode>>(11)
             {
+                { "agent_view", n => { AgentView = n.GetObjectValue<global::Soenneker.Slack.OpenApiClient.Models.AgentView>(global::Soenneker.Slack.OpenApiClient.Models.AgentView.CreateFromDiscriminatorValue); } },
                 { "app_home", n => { AppHome = n.GetObjectValue<global::Soenneker.Slack.OpenApiClient.Models.AppHome>(global::Soenneker.Slack.OpenApiClient.Models.AppHome.CreateFromDiscriminatorValue); } },
+                { "assistant_view", n => { AssistantView = n.GetObjectValue<global::Soenneker.Slack.OpenApiClient.Models.AssistantView>(global::Soenneker.Slack.OpenApiClient.Models.AssistantView.CreateFromDiscriminatorValue); } },
                 { "bot_user", n => { BotUser = n.GetObjectValue<global::Soenneker.Slack.OpenApiClient.Models.BotUser>(global::Soenneker.Slack.OpenApiClient.Models.BotUser.CreateFromDiscriminatorValue); } },
+                { "code_channels", n => { CodeChannels = n.GetObjectValue<global::Soenneker.Slack.OpenApiClient.Models.CodeChannels>(global::Soenneker.Slack.OpenApiClient.Models.CodeChannels.CreateFromDiscriminatorValue); } },
+                { "rich_previews", n => { RichPreviews = n.GetObjectValue<global::Soenneker.Slack.OpenApiClient.Models.RichPreviews>(global::Soenneker.Slack.OpenApiClient.Models.RichPreviews.CreateFromDiscriminatorValue); } },
+                { "search", n => { Search = n.GetObjectValue<global::Soenneker.Slack.OpenApiClient.Models.Search>(global::Soenneker.Slack.OpenApiClient.Models.Search.CreateFromDiscriminatorValue); } },
                 { "shortcuts", n => { Shortcuts = n.GetCollectionOfObjectValues<global::Soenneker.Slack.OpenApiClient.Models.Shortcut>(global::Soenneker.Slack.OpenApiClient.Models.Shortcut.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "slash_commands", n => { SlashCommands = n.GetCollectionOfObjectValues<global::Soenneker.Slack.OpenApiClient.Models.SlashCommand>(global::Soenneker.Slack.OpenApiClient.Models.SlashCommand.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "unfurl_domains", n => { UnfurlDomains = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
@@ -133,8 +198,13 @@ namespace Soenneker.Slack.OpenApiClient.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
+            writer.WriteObjectValue<global::Soenneker.Slack.OpenApiClient.Models.AgentView>("agent_view", AgentView);
             writer.WriteObjectValue<global::Soenneker.Slack.OpenApiClient.Models.AppHome>("app_home", AppHome);
+            writer.WriteObjectValue<global::Soenneker.Slack.OpenApiClient.Models.AssistantView>("assistant_view", AssistantView);
             writer.WriteObjectValue<global::Soenneker.Slack.OpenApiClient.Models.BotUser>("bot_user", BotUser);
+            writer.WriteObjectValue<global::Soenneker.Slack.OpenApiClient.Models.CodeChannels>("code_channels", CodeChannels);
+            writer.WriteObjectValue<global::Soenneker.Slack.OpenApiClient.Models.RichPreviews>("rich_previews", RichPreviews);
+            writer.WriteObjectValue<global::Soenneker.Slack.OpenApiClient.Models.Search>("search", Search);
             writer.WriteCollectionOfObjectValues<global::Soenneker.Slack.OpenApiClient.Models.Shortcut>("shortcuts", Shortcuts);
             writer.WriteCollectionOfObjectValues<global::Soenneker.Slack.OpenApiClient.Models.SlashCommand>("slash_commands", SlashCommands);
             writer.WriteCollectionOfPrimitiveValues<string>("unfurl_domains", UnfurlDomains);

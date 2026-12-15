@@ -30,7 +30,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
         /// <summary>A boolean that specifies whether or not interactivity features are enabled.</summary>
         public bool? IsEnabled { get => _explicitNullValueIsEnabled; set { _explicitNullValueIsEnabled = value; AdditionalData?.Remove("is_enabled"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("is_enabled"); else _explicitNullProperties?.Remove("is_enabled"); } }
         private bool? _explicitNullValueIsEnabled = default!;
-        /// <summary>A string containing the full https URL that acts as the [interactive Options Load URL](https://docs.slack.dev/interactivity/handling-user-interaction).</summary>
+        /// <summary>A string containing the full `https` URL that acts as the[interactive **Options Load URL**](https://docs.slack.dev/interactivity/handling-user-interaction#setup). Maximumlength is 3500 characters.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? MessageMenuOptionsUrl { get => _explicitNullValueMessageMenuOptionsUrl; set { _explicitNullValueMessageMenuOptionsUrl = value; AdditionalData?.Remove("message_menu_options_url"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("message_menu_options_url"); else _explicitNullProperties?.Remove("message_menu_options_url"); } }
@@ -40,7 +40,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
         public string MessageMenuOptionsUrl { get => _explicitNullValueMessageMenuOptionsUrl; set { _explicitNullValueMessageMenuOptionsUrl = value; AdditionalData?.Remove("message_menu_options_url"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("message_menu_options_url"); else _explicitNullProperties?.Remove("message_menu_options_url"); } }
         private string _explicitNullValueMessageMenuOptionsUrl = default!;
 #endif
-        /// <summary>A string containing the full https URL that acts as the [interactive Request URL](https://docs.slack.dev/interactivity/handling-user-interaction).</summary>
+        /// <summary>A string containing the full `https` URL that acts as the[interactive **Request URL**](https://docs.slack.dev/interactivity/handling-user-interaction#setup). Maximumlength is 3500 characters.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? RequestUrl { get => _explicitNullValueRequestUrl; set { _explicitNullValueRequestUrl = value; AdditionalData?.Remove("request_url"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("request_url"); else _explicitNullProperties?.Remove("request_url"); } }

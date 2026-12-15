@@ -34,12 +34,13 @@ namespace Soenneker.Slack.OpenApiClient.Api.AssistantThreadsSetTitle
         {
         }
         /// <summary>
-        /// Set the title of the thread. This is shown when a user views the app&apos;s chat history.
+        /// **DEPRECATED:** Use `agents.sessions.rename` instead.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Slack.OpenApiClient.Models.AssistantThreadsSetTitleResponse"/></returns>
         /// <param name="body">The request body</param>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
+        [Obsolete("")]
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public async Task<global::Soenneker.Slack.OpenApiClient.Models.AssistantThreadsSetTitleResponse?> PostAsync(global::Soenneker.Slack.OpenApiClient.Models.AssistantThreadsSetTitleArguments body, Action<RequestConfiguration<DefaultQueryParameters>>? requestConfiguration = default, CancellationToken cancellationToken = default)
@@ -54,11 +55,12 @@ namespace Soenneker.Slack.OpenApiClient.Api.AssistantThreadsSetTitle
             return await RequestAdapter.SendAsync<global::Soenneker.Slack.OpenApiClient.Models.AssistantThreadsSetTitleResponse>(requestInfo, global::Soenneker.Slack.OpenApiClient.Models.AssistantThreadsSetTitleResponse.CreateFromDiscriminatorValue, new global::System.Collections.Generic.Dictionary<string, global::Microsoft.Kiota.Abstractions.Serialization.ParsableFactory<global::Microsoft.Kiota.Abstractions.Serialization.IParsable>> { { "4XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue }, { "5XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue } }, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Set the title of the thread. This is shown when a user views the app&apos;s chat history.
+        /// **DEPRECATED:** Use `agents.sessions.rename` instead.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
+        [Obsolete("")]
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public RequestInformation ToPostRequestInformation(global::Soenneker.Slack.OpenApiClient.Models.AssistantThreadsSetTitleArguments body, Action<RequestConfiguration<DefaultQueryParameters>>? requestConfiguration = default)
@@ -80,6 +82,7 @@ namespace Soenneker.Slack.OpenApiClient.Api.AssistantThreadsSetTitle
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Slack.OpenApiClient.Api.AssistantThreadsSetTitle.AssistantThreadsSetTitleRequestBuilder"/></returns>
         /// <param name="rawUrl">The raw URL to use for the request builder.</param>
+        [Obsolete("")]
         public global::Soenneker.Slack.OpenApiClient.Api.AssistantThreadsSetTitle.AssistantThreadsSetTitleRequestBuilder WithUrl(string rawUrl)
         {
             return new global::Soenneker.Slack.OpenApiClient.Api.AssistantThreadsSetTitle.AssistantThreadsSetTitleRequestBuilder(rawUrl, RequestAdapter);

@@ -20,6 +20,8 @@ namespace Soenneker.Slack.OpenApiClient.Models
         {
             if (parseNode.GetChildNode("context_bar_items") is null) { _explicitNullValueContextBarItems = default!; _explicitNullProperties?.Remove("context_bar_items"); }
             else if (parseNode.GetChildNode("context_bar_items") is { } nullNodeContextBarItems && nullNodeContextBarItems.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ContextBarItems = null;
+            if (parseNode.GetChildNode("pr_status") is null) { _explicitNullValuePrStatus = default!; _explicitNullProperties?.Remove("pr_status"); }
+            else if (parseNode.GetChildNode("pr_status") is { } nullNodePrStatus && nullNodePrStatus.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) PrStatus = null;
             if (parseNode.GetChildNode("summary_message") is null) { _explicitNullValueSummaryMessage = default!; _explicitNullProperties?.Remove("summary_message"); }
             else if (parseNode.GetChildNode("summary_message") is { } nullNodeSummaryMessage && nullNodeSummaryMessage.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) SummaryMessage = null;
         }
@@ -35,6 +37,16 @@ namespace Soenneker.Slack.OpenApiClient.Models
 #else
         public List<global::Soenneker.Slack.OpenApiClient.Models.AgentsConversationsSetPropertiesArgumentsCodeChannelContextBarItemsItem> ContextBarItems { get => _explicitNullValueContextBarItems; set { _explicitNullValueContextBarItems = value; AdditionalData?.Remove("context_bar_items"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("context_bar_items"); else _explicitNullProperties?.Remove("context_bar_items"); } }
         private List<global::Soenneker.Slack.OpenApiClient.Models.AgentsConversationsSetPropertiesArgumentsCodeChannelContextBarItemsItem> _explicitNullValueContextBarItems = default!;
+#endif
+        /// <summary>The PR status of the channel as a whole, a rollup of all of its pull requests: `open`, `draft`,`merged`, `closed`, or `blocked`, or an empty string to clear it. Your app sets it, and Slack never changes it.[Setting the channel&apos;s PR status](https://docs.slack.dev/ai/slack-code/pr-tabs#pr-status).</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? PrStatus { get => _explicitNullValuePrStatus; set { _explicitNullValuePrStatus = value; AdditionalData?.Remove("pr_status"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("pr_status"); else _explicitNullProperties?.Remove("pr_status"); } }
+        private string? _explicitNullValuePrStatus = default!;
+#nullable restore
+#else
+        public string PrStatus { get => _explicitNullValuePrStatus; set { _explicitNullValuePrStatus = value; AdditionalData?.Remove("pr_status"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("pr_status"); else _explicitNullProperties?.Remove("pr_status"); } }
+        private string _explicitNullValuePrStatus = default!;
 #endif
         /// <summary>Records which message in the channel represents the current session summary.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -72,6 +84,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
             return new Dictionary<string, Action<IParseNode>>
             {
                 { "context_bar_items", n => { ContextBarItems = n.GetCollectionOfObjectValues<global::Soenneker.Slack.OpenApiClient.Models.AgentsConversationsSetPropertiesArgumentsCodeChannelContextBarItemsItem>(global::Soenneker.Slack.OpenApiClient.Models.AgentsConversationsSetPropertiesArgumentsCodeChannelContextBarItemsItem.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "pr_status", n => { PrStatus = n.GetStringValue(); } },
                 { "summary_message", n => { SummaryMessage = n.GetObjectValue<global::Soenneker.Slack.OpenApiClient.Models.AgentsConversationsSetPropertiesArgumentsCodeChannelSummaryMessage>(global::Soenneker.Slack.OpenApiClient.Models.AgentsConversationsSetPropertiesArgumentsCodeChannelSummaryMessage.CreateFromDiscriminatorValue); } },
             };
         }
@@ -83,6 +96,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteCollectionOfObjectValues<global::Soenneker.Slack.OpenApiClient.Models.AgentsConversationsSetPropertiesArgumentsCodeChannelContextBarItemsItem>("context_bar_items", ContextBarItems);
+            writer.WriteStringValue("pr_status", PrStatus);
             writer.WriteObjectValue<global::Soenneker.Slack.OpenApiClient.Models.AgentsConversationsSetPropertiesArgumentsCodeChannelSummaryMessage>("summary_message", SummaryMessage);
             if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             writer.WriteAdditionalData(AdditionalData);

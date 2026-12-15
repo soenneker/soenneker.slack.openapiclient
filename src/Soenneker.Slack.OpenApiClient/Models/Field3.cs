@@ -94,12 +94,12 @@ namespace Soenneker.Slack.OpenApiClient.Models
         /// <summary>The options property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Soenneker.Slack.OpenApiClient.Models.Options2? Options { get => _explicitNullValueOptions; set { _explicitNullValueOptions = value; AdditionalData?.Remove("options"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("options"); else _explicitNullProperties?.Remove("options"); } }
-        private global::Soenneker.Slack.OpenApiClient.Models.Options2? _explicitNullValueOptions = default!;
+        public global::Soenneker.Slack.OpenApiClient.Models.Options3? Options { get => _explicitNullValueOptions; set { _explicitNullValueOptions = value; AdditionalData?.Remove("options"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("options"); else _explicitNullProperties?.Remove("options"); } }
+        private global::Soenneker.Slack.OpenApiClient.Models.Options3? _explicitNullValueOptions = default!;
 #nullable restore
 #else
-        public global::Soenneker.Slack.OpenApiClient.Models.Options2 Options { get => _explicitNullValueOptions; set { _explicitNullValueOptions = value; AdditionalData?.Remove("options"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("options"); else _explicitNullProperties?.Remove("options"); } }
-        private global::Soenneker.Slack.OpenApiClient.Models.Options2 _explicitNullValueOptions = default!;
+        public global::Soenneker.Slack.OpenApiClient.Models.Options3 Options { get => _explicitNullValueOptions; set { _explicitNullValueOptions = value; AdditionalData?.Remove("options"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("options"); else _explicitNullProperties?.Remove("options"); } }
+        private global::Soenneker.Slack.OpenApiClient.Models.Options3 _explicitNullValueOptions = default!;
 #endif
         /// <summary>The ordering property</summary>
         public double? Ordering { get => _explicitNullValueOrdering; set { _explicitNullValueOrdering = value; AdditionalData?.Remove("ordering"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("ordering"); else _explicitNullProperties?.Remove("ordering"); } }
@@ -175,7 +175,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
                 { "is_hidden", n => { IsHidden = n.GetBoolValue(); } },
                 { "is_inverse", n => { IsInverse = n.GetBoolValue(); } },
                 { "label", n => { Label = n.GetStringValue(); } },
-                { "options", n => { Options = n.GetObjectValue<global::Soenneker.Slack.OpenApiClient.Models.Options2>(global::Soenneker.Slack.OpenApiClient.Models.Options2.CreateFromDiscriminatorValue); } },
+                { "options", n => { Options = n.GetObjectValue<global::Soenneker.Slack.OpenApiClient.Models.Options3>(global::Soenneker.Slack.OpenApiClient.Models.Options3.CreateFromDiscriminatorValue); } },
                 { "ordering", n => { Ordering = n.GetDoubleValue(); } },
                 { "permissions", n => { Permissions = n.GetObjectValue<global::Soenneker.Slack.OpenApiClient.Models.Permissions>(global::Soenneker.Slack.OpenApiClient.Models.Permissions.CreateFromDiscriminatorValue); } },
                 { "possible_values", n => { PossibleValues = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
@@ -196,7 +196,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
             writer.WriteBoolValue("is_hidden", IsHidden);
             writer.WriteBoolValue("is_inverse", IsInverse);
             writer.WriteStringValue("label", Label);
-            writer.WriteObjectValue<global::Soenneker.Slack.OpenApiClient.Models.Options2>("options", Options);
+            writer.WriteObjectValue<global::Soenneker.Slack.OpenApiClient.Models.Options3>("options", Options);
             writer.WriteDoubleValue("ordering", Ordering);
             writer.WriteObjectValue<global::Soenneker.Slack.OpenApiClient.Models.Permissions>("permissions", Permissions);
             writer.WriteCollectionOfPrimitiveValues<string>("possible_values", PossibleValues);

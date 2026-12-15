@@ -19,8 +19,12 @@ namespace Soenneker.Slack.OpenApiClient.Models
         {
             if (parseNode.GetChildNode("bot") is null) { _explicitNullValueBot = default!; _explicitNullProperties?.Remove("bot"); }
             else if (parseNode.GetChildNode("bot") is { } nullNodeBot && nullNodeBot.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Bot = null;
+            if (parseNode.GetChildNode("bot_optional") is null) { _explicitNullValueBotOptional = default!; _explicitNullProperties?.Remove("bot_optional"); }
+            else if (parseNode.GetChildNode("bot_optional") is { } nullNodeBotOptional && nullNodeBotOptional.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) BotOptional = null;
             if (parseNode.GetChildNode("user") is null) { _explicitNullValueUser = default!; _explicitNullProperties?.Remove("user"); }
             else if (parseNode.GetChildNode("user") is { } nullNodeUser && nullNodeUser.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) User = null;
+            if (parseNode.GetChildNode("user_optional") is null) { _explicitNullValueUserOptional = default!; _explicitNullProperties?.Remove("user_optional"); }
+            else if (parseNode.GetChildNode("user_optional") is { } nullNodeUserOptional && nullNodeUserOptional.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) UserOptional = null;
         }
 
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
@@ -35,6 +39,16 @@ namespace Soenneker.Slack.OpenApiClient.Models
         public List<string> Bot { get => _explicitNullValueBot; set { _explicitNullValueBot = value; AdditionalData?.Remove("bot"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("bot"); else _explicitNullProperties?.Remove("bot"); } }
         private List<string> _explicitNullValueBot = default!;
 #endif
+        /// <summary>The bot_optional property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public List<string>? BotOptional { get => _explicitNullValueBotOptional; set { _explicitNullValueBotOptional = value; AdditionalData?.Remove("bot_optional"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("bot_optional"); else _explicitNullProperties?.Remove("bot_optional"); } }
+        private List<string>? _explicitNullValueBotOptional = default!;
+#nullable restore
+#else
+        public List<string> BotOptional { get => _explicitNullValueBotOptional; set { _explicitNullValueBotOptional = value; AdditionalData?.Remove("bot_optional"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("bot_optional"); else _explicitNullProperties?.Remove("bot_optional"); } }
+        private List<string> _explicitNullValueBotOptional = default!;
+#endif
         /// <summary>The user property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -44,6 +58,16 @@ namespace Soenneker.Slack.OpenApiClient.Models
 #else
         public List<string> User { get => _explicitNullValueUser; set { _explicitNullValueUser = value; AdditionalData?.Remove("user"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("user"); else _explicitNullProperties?.Remove("user"); } }
         private List<string> _explicitNullValueUser = default!;
+#endif
+        /// <summary>The user_optional property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public List<string>? UserOptional { get => _explicitNullValueUserOptional; set { _explicitNullValueUserOptional = value; AdditionalData?.Remove("user_optional"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("user_optional"); else _explicitNullProperties?.Remove("user_optional"); } }
+        private List<string>? _explicitNullValueUserOptional = default!;
+#nullable restore
+#else
+        public List<string> UserOptional { get => _explicitNullValueUserOptional; set { _explicitNullValueUserOptional = value; AdditionalData?.Remove("user_optional"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("user_optional"); else _explicitNullProperties?.Remove("user_optional"); } }
+        private List<string> _explicitNullValueUserOptional = default!;
 #endif
         /// <summary>
         /// Instantiates a new <see cref="global::Soenneker.Slack.OpenApiClient.Models.Scopes"/> and sets the default values.
@@ -68,10 +92,12 @@ namespace Soenneker.Slack.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>
+            return new Dictionary<string, Action<IParseNode>>(4)
             {
                 { "bot", n => { Bot = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
+                { "bot_optional", n => { BotOptional = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "user", n => { User = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
+                { "user_optional", n => { UserOptional = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
             };
         }
         /// <summary>
@@ -82,7 +108,9 @@ namespace Soenneker.Slack.OpenApiClient.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteCollectionOfPrimitiveValues<string>("bot", Bot);
+            writer.WriteCollectionOfPrimitiveValues<string>("bot_optional", BotOptional);
             writer.WriteCollectionOfPrimitiveValues<string>("user", User);
+            writer.WriteCollectionOfPrimitiveValues<string>("user_optional", UserOptional);
             if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             writer.WriteAdditionalData(AdditionalData);
         }

@@ -19,6 +19,8 @@ namespace Soenneker.Slack.OpenApiClient.Models
         {
             if (parseNode.GetChildNode("allowed_ip_address_ranges") is null) { _explicitNullValueAllowedIpAddressRanges = default!; _explicitNullProperties?.Remove("allowed_ip_address_ranges"); }
             else if (parseNode.GetChildNode("allowed_ip_address_ranges") is { } nullNodeAllowedIpAddressRanges && nullNodeAllowedIpAddressRanges.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) AllowedIpAddressRanges = null;
+            if (parseNode.GetChildNode("app_level_token_rotation_enabled") is null) { _explicitNullValueAppLevelTokenRotationEnabled = default!; _explicitNullProperties?.Remove("app_level_token_rotation_enabled"); }
+            else if (parseNode.GetChildNode("app_level_token_rotation_enabled") is { } nullNodeAppLevelTokenRotationEnabled && nullNodeAppLevelTokenRotationEnabled.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) AppLevelTokenRotationEnabled = null;
             if (parseNode.GetChildNode("event_subscriptions") is null) { _explicitNullValueEventSubscriptions = default!; _explicitNullProperties?.Remove("event_subscriptions"); }
             else if (parseNode.GetChildNode("event_subscriptions") is { } nullNodeEventSubscriptions && nullNodeEventSubscriptions.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) EventSubscriptions = null;
             if (parseNode.GetChildNode("function_runtime") is null) { _explicitNullValueFunctionRuntime = default!; _explicitNullProperties?.Remove("function_runtime"); }
@@ -27,8 +29,14 @@ namespace Soenneker.Slack.OpenApiClient.Models
             else if (parseNode.GetChildNode("incoming_webhooks") is { } nullNodeIncomingWebhooks && nullNodeIncomingWebhooks.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) IncomingWebhooks = null;
             if (parseNode.GetChildNode("interactivity") is null) { _explicitNullValueInteractivity = default!; _explicitNullProperties?.Remove("interactivity"); }
             else if (parseNode.GetChildNode("interactivity") is { } nullNodeInteractivity && nullNodeInteractivity.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Interactivity = null;
+            if (parseNode.GetChildNode("is_hosted") is null) { _explicitNullValueIsHosted = default!; _explicitNullProperties?.Remove("is_hosted"); }
+            else if (parseNode.GetChildNode("is_hosted") is { } nullNodeIsHosted && nullNodeIsHosted.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) IsHosted = null;
+            if (parseNode.GetChildNode("is_mcp_enabled") is null) { _explicitNullValueIsMcpEnabled = default!; _explicitNullProperties?.Remove("is_mcp_enabled"); }
+            else if (parseNode.GetChildNode("is_mcp_enabled") is { } nullNodeIsMcpEnabled && nullNodeIsMcpEnabled.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) IsMcpEnabled = null;
             if (parseNode.GetChildNode("org_deploy_enabled") is null) { _explicitNullValueOrgDeployEnabled = default!; _explicitNullProperties?.Remove("org_deploy_enabled"); }
             else if (parseNode.GetChildNode("org_deploy_enabled") is { } nullNodeOrgDeployEnabled && nullNodeOrgDeployEnabled.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) OrgDeployEnabled = null;
+            if (parseNode.GetChildNode("siws_links") is null) { _explicitNullValueSiwsLinks = default!; _explicitNullProperties?.Remove("siws_links"); }
+            else if (parseNode.GetChildNode("siws_links") is { } nullNodeSiwsLinks && nullNodeSiwsLinks.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) SiwsLinks = null;
             if (parseNode.GetChildNode("socket_mode_enabled") is null) { _explicitNullValueSocketModeEnabled = default!; _explicitNullProperties?.Remove("socket_mode_enabled"); }
             else if (parseNode.GetChildNode("socket_mode_enabled") is { } nullNodeSocketModeEnabled && nullNodeSocketModeEnabled.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) SocketModeEnabled = null;
             if (parseNode.GetChildNode("token_rotation_enabled") is null) { _explicitNullValueTokenRotationEnabled = default!; _explicitNullProperties?.Remove("token_rotation_enabled"); }
@@ -37,7 +45,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
 
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>An array of strings that contain IP addresses that conform to the[Allowed IP Ranges](https://docs.slack.dev/authentication/best-practices-for-security) feature. Maximum of 50 IP addresses.</summary>
+        /// <summary>An array of strings that contain IP addresses that conform to the[Allowed IP Ranges feature](https://docs.slack.dev/concepts/security#verify). Maximum 50 items.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public List<string>? AllowedIpAddressRanges { get => _explicitNullValueAllowedIpAddressRanges; set { _explicitNullValueAllowedIpAddressRanges = value; AdditionalData?.Remove("allowed_ip_address_ranges"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("allowed_ip_address_ranges"); else _explicitNullProperties?.Remove("allowed_ip_address_ranges"); } }
@@ -47,7 +55,10 @@ namespace Soenneker.Slack.OpenApiClient.Models
         public List<string> AllowedIpAddressRanges { get => _explicitNullValueAllowedIpAddressRanges; set { _explicitNullValueAllowedIpAddressRanges = value; AdditionalData?.Remove("allowed_ip_address_ranges"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("allowed_ip_address_ranges"); else _explicitNullProperties?.Remove("allowed_ip_address_ranges"); } }
         private List<string> _explicitNullValueAllowedIpAddressRanges = default!;
 #endif
-        /// <summary>A subgroup of settings that describe [Events API](https://docs.slack.dev/apis/web-api/using-the-conversations-api) configuration for the app.</summary>
+        /// <summary>A boolean that specifies whether or not app-level token rotation is enabled.</summary>
+        public bool? AppLevelTokenRotationEnabled { get => _explicitNullValueAppLevelTokenRotationEnabled; set { _explicitNullValueAppLevelTokenRotationEnabled = value; AdditionalData?.Remove("app_level_token_rotation_enabled"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("app_level_token_rotation_enabled"); else _explicitNullProperties?.Remove("app_level_token_rotation_enabled"); } }
+        private bool? _explicitNullValueAppLevelTokenRotationEnabled = default!;
+        /// <summary>A subgroup of settings that describe [Events API](https://docs.slack.dev/apis/events-api) configuration for the app.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public global::Soenneker.Slack.OpenApiClient.Models.ManifestEventSubscriptions? EventSubscriptions { get => _explicitNullValueEventSubscriptions; set { _explicitNullValueEventSubscriptions = value; AdditionalData?.Remove("event_subscriptions"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("event_subscriptions"); else _explicitNullProperties?.Remove("event_subscriptions"); } }
@@ -57,7 +68,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
         public global::Soenneker.Slack.OpenApiClient.Models.ManifestEventSubscriptions EventSubscriptions { get => _explicitNullValueEventSubscriptions; set { _explicitNullValueEventSubscriptions = value; AdditionalData?.Remove("event_subscriptions"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("event_subscriptions"); else _explicitNullProperties?.Remove("event_subscriptions"); } }
         private global::Soenneker.Slack.OpenApiClient.Models.ManifestEventSubscriptions _explicitNullValueEventSubscriptions = default!;
 #endif
-        /// <summary>The function_runtime property</summary>
+        /// <summary>A string that indicates the runtime of any `functions` declared in the manifest. Possible values are`remote` for a self-hosted app or `slack` for an [app built with the Deno Slack SDK](https://docs.slack.dev/workflows).</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? FunctionRuntime { get => _explicitNullValueFunctionRuntime; set { _explicitNullValueFunctionRuntime = value; AdditionalData?.Remove("function_runtime"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("function_runtime"); else _explicitNullProperties?.Remove("function_runtime"); } }
@@ -67,7 +78,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
         public string FunctionRuntime { get => _explicitNullValueFunctionRuntime; set { _explicitNullValueFunctionRuntime = value; AdditionalData?.Remove("function_runtime"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("function_runtime"); else _explicitNullProperties?.Remove("function_runtime"); } }
         private string _explicitNullValueFunctionRuntime = default!;
 #endif
-        /// <summary>A subgroup of settings that describe [Incoming Webhooks](https://docs.slack.dev/messaging/sending-messages-using-incoming-webhooks) configuration for the app.</summary>
+        /// <summary>An object with a single boolean property, `incoming_webhooks_enabled`. Manifest validation accepts thisfield, but it has no effect: it doesn&apos;t turn on[incoming webhooks](https://docs.slack.dev/messaging/sending-messages-using-incoming-webhooks#enable_webhooks),and it isn&apos;t included when the manifest is exported. Turn on incoming webhooks in your app settings instead.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public global::Soenneker.Slack.OpenApiClient.Models.ManifestIncomingWebhooks? IncomingWebhooks { get => _explicitNullValueIncomingWebhooks; set { _explicitNullValueIncomingWebhooks = value; AdditionalData?.Remove("incoming_webhooks"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("incoming_webhooks"); else _explicitNullProperties?.Remove("incoming_webhooks"); } }
@@ -77,7 +88,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
         public global::Soenneker.Slack.OpenApiClient.Models.ManifestIncomingWebhooks IncomingWebhooks { get => _explicitNullValueIncomingWebhooks; set { _explicitNullValueIncomingWebhooks = value; AdditionalData?.Remove("incoming_webhooks"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("incoming_webhooks"); else _explicitNullProperties?.Remove("incoming_webhooks"); } }
         private global::Soenneker.Slack.OpenApiClient.Models.ManifestIncomingWebhooks _explicitNullValueIncomingWebhooks = default!;
 #endif
-        /// <summary>A subgroup of settings that describe [https://docs.slack.dev/interactivityinteractivity](https://docs.slack.dev/interactivityinteractivity) configuration for the app.</summary>
+        /// <summary>A subgroup of settings that describe [interactivity](https://docs.slack.dev/interactivity) configuration for the app.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public global::Soenneker.Slack.OpenApiClient.Models.ManifestInteractivity? Interactivity { get => _explicitNullValueInteractivity; set { _explicitNullValueInteractivity = value; AdditionalData?.Remove("interactivity"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("interactivity"); else _explicitNullProperties?.Remove("interactivity"); } }
@@ -87,9 +98,25 @@ namespace Soenneker.Slack.OpenApiClient.Models
         public global::Soenneker.Slack.OpenApiClient.Models.ManifestInteractivity Interactivity { get => _explicitNullValueInteractivity; set { _explicitNullValueInteractivity = value; AdditionalData?.Remove("interactivity"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("interactivity"); else _explicitNullProperties?.Remove("interactivity"); } }
         private global::Soenneker.Slack.OpenApiClient.Models.ManifestInteractivity _explicitNullValueInteractivity = default!;
 #endif
-        /// <summary>A boolean that specifies whether or not [organization-wide deployment](https://docs.slack.dev/enterprise-grid/organization-ready-apps) is enabled.</summary>
+        /// <summary>A boolean that indicates if the app is hosted by Slack.</summary>
+        public bool? IsHosted { get => _explicitNullValueIsHosted; set { _explicitNullValueIsHosted = value; AdditionalData?.Remove("is_hosted"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("is_hosted"); else _explicitNullProperties?.Remove("is_hosted"); } }
+        private bool? _explicitNullValueIsHosted = default!;
+        /// <summary>A boolean that specifies whether or not [MCP](https://docs.slack.dev/ai/slack-mcp-server/developing) is enabled for the app.</summary>
+        public bool? IsMcpEnabled { get => _explicitNullValueIsMcpEnabled; set { _explicitNullValueIsMcpEnabled = value; AdditionalData?.Remove("is_mcp_enabled"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("is_mcp_enabled"); else _explicitNullProperties?.Remove("is_mcp_enabled"); } }
+        private bool? _explicitNullValueIsMcpEnabled = default!;
+        /// <summary>A boolean that specifies whether or not[organization-wide deployment](https://docs.slack.dev/enterprise/organization-ready-apps) is enabled. Must be`true` if the manifest includes `functions`, `workflows`, `datastores`, `types`, `outgoing_domains`, or `events`. Itmust also be `true` if `settings.function_runtime` is `slack`, `settings.is_hosted` is set,`oauth_config.token_management_enabled` is `false`, or `oauth_config.is_enterprise_managed_auth_supported` is `true`.</summary>
         public bool? OrgDeployEnabled { get => _explicitNullValueOrgDeployEnabled; set { _explicitNullValueOrgDeployEnabled = value; AdditionalData?.Remove("org_deploy_enabled"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("org_deploy_enabled"); else _explicitNullProperties?.Remove("org_deploy_enabled"); } }
         private bool? _explicitNullValueOrgDeployEnabled = default!;
+        /// <summary>An object that indicates the use of SIWS Links.</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public global::Soenneker.Slack.OpenApiClient.Models.ManifestSiwsLinks? SiwsLinks { get => _explicitNullValueSiwsLinks; set { _explicitNullValueSiwsLinks = value; AdditionalData?.Remove("siws_links"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("siws_links"); else _explicitNullProperties?.Remove("siws_links"); } }
+        private global::Soenneker.Slack.OpenApiClient.Models.ManifestSiwsLinks? _explicitNullValueSiwsLinks = default!;
+#nullable restore
+#else
+        public global::Soenneker.Slack.OpenApiClient.Models.ManifestSiwsLinks SiwsLinks { get => _explicitNullValueSiwsLinks; set { _explicitNullValueSiwsLinks = value; AdditionalData?.Remove("siws_links"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("siws_links"); else _explicitNullProperties?.Remove("siws_links"); } }
+        private global::Soenneker.Slack.OpenApiClient.Models.ManifestSiwsLinks _explicitNullValueSiwsLinks = default!;
+#endif
         /// <summary>A boolean that specifies whether or not [Socket Mode](https://docs.slack.dev/apis/events-api/using-socket-mode) is enabled.</summary>
         public bool? SocketModeEnabled { get => _explicitNullValueSocketModeEnabled; set { _explicitNullValueSocketModeEnabled = value; AdditionalData?.Remove("socket_mode_enabled"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("socket_mode_enabled"); else _explicitNullProperties?.Remove("socket_mode_enabled"); } }
         private bool? _explicitNullValueSocketModeEnabled = default!;
@@ -119,14 +146,18 @@ namespace Soenneker.Slack.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(8)
+            return new Dictionary<string, Action<IParseNode>>(12)
             {
                 { "allowed_ip_address_ranges", n => { AllowedIpAddressRanges = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
+                { "app_level_token_rotation_enabled", n => { AppLevelTokenRotationEnabled = n.GetBoolValue(); } },
                 { "event_subscriptions", n => { EventSubscriptions = n.GetObjectValue<global::Soenneker.Slack.OpenApiClient.Models.ManifestEventSubscriptions>(global::Soenneker.Slack.OpenApiClient.Models.ManifestEventSubscriptions.CreateFromDiscriminatorValue); } },
                 { "function_runtime", n => { FunctionRuntime = n.GetStringValue(); } },
                 { "incoming_webhooks", n => { IncomingWebhooks = n.GetObjectValue<global::Soenneker.Slack.OpenApiClient.Models.ManifestIncomingWebhooks>(global::Soenneker.Slack.OpenApiClient.Models.ManifestIncomingWebhooks.CreateFromDiscriminatorValue); } },
                 { "interactivity", n => { Interactivity = n.GetObjectValue<global::Soenneker.Slack.OpenApiClient.Models.ManifestInteractivity>(global::Soenneker.Slack.OpenApiClient.Models.ManifestInteractivity.CreateFromDiscriminatorValue); } },
+                { "is_hosted", n => { IsHosted = n.GetBoolValue(); } },
+                { "is_mcp_enabled", n => { IsMcpEnabled = n.GetBoolValue(); } },
                 { "org_deploy_enabled", n => { OrgDeployEnabled = n.GetBoolValue(); } },
+                { "siws_links", n => { SiwsLinks = n.GetObjectValue<global::Soenneker.Slack.OpenApiClient.Models.ManifestSiwsLinks>(global::Soenneker.Slack.OpenApiClient.Models.ManifestSiwsLinks.CreateFromDiscriminatorValue); } },
                 { "socket_mode_enabled", n => { SocketModeEnabled = n.GetBoolValue(); } },
                 { "token_rotation_enabled", n => { TokenRotationEnabled = n.GetBoolValue(); } },
             };
@@ -139,11 +170,15 @@ namespace Soenneker.Slack.OpenApiClient.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteCollectionOfPrimitiveValues<string>("allowed_ip_address_ranges", AllowedIpAddressRanges);
+            writer.WriteBoolValue("app_level_token_rotation_enabled", AppLevelTokenRotationEnabled);
             writer.WriteObjectValue<global::Soenneker.Slack.OpenApiClient.Models.ManifestEventSubscriptions>("event_subscriptions", EventSubscriptions);
             writer.WriteStringValue("function_runtime", FunctionRuntime);
             writer.WriteObjectValue<global::Soenneker.Slack.OpenApiClient.Models.ManifestIncomingWebhooks>("incoming_webhooks", IncomingWebhooks);
             writer.WriteObjectValue<global::Soenneker.Slack.OpenApiClient.Models.ManifestInteractivity>("interactivity", Interactivity);
+            writer.WriteBoolValue("is_hosted", IsHosted);
+            writer.WriteBoolValue("is_mcp_enabled", IsMcpEnabled);
             writer.WriteBoolValue("org_deploy_enabled", OrgDeployEnabled);
+            writer.WriteObjectValue<global::Soenneker.Slack.OpenApiClient.Models.ManifestSiwsLinks>("siws_links", SiwsLinks);
             writer.WriteBoolValue("socket_mode_enabled", SocketModeEnabled);
             writer.WriteBoolValue("token_rotation_enabled", TokenRotationEnabled);
             if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);

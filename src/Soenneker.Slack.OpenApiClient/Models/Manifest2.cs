@@ -17,22 +17,70 @@ namespace Soenneker.Slack.OpenApiClient.Models
 
         public virtual void CaptureExplicitNulls(global::Microsoft.Kiota.Abstractions.Serialization.IParseNode parseNode)
         {
+            if (parseNode.GetChildNode("app_directory") is null) { _explicitNullValueAppDirectory = default!; _explicitNullProperties?.Remove("app_directory"); }
+            else if (parseNode.GetChildNode("app_directory") is { } nullNodeAppDirectory && nullNodeAppDirectory.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) AppDirectory = null;
+            if (parseNode.GetChildNode("compliance") is null) { _explicitNullValueCompliance = default!; _explicitNullProperties?.Remove("compliance"); }
+            else if (parseNode.GetChildNode("compliance") is { } nullNodeCompliance && nullNodeCompliance.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Compliance = null;
+            if (parseNode.GetChildNode("datastores") is null) { _explicitNullValueDatastores = default!; _explicitNullProperties?.Remove("datastores"); }
+            else if (parseNode.GetChildNode("datastores") is { } nullNodeDatastores && nullNodeDatastores.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Datastores = null;
             if (parseNode.GetChildNode("display_information") is null) { _explicitNullValueDisplayInformation = default!; _explicitNullProperties?.Remove("display_information"); }
             else if (parseNode.GetChildNode("display_information") is { } nullNodeDisplayInformation && nullNodeDisplayInformation.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) DisplayInformation = null;
+            if (parseNode.GetChildNode("events") is null) { _explicitNullValueEvents = default!; _explicitNullProperties?.Remove("events"); }
+            else if (parseNode.GetChildNode("events") is { } nullNodeEvents && nullNodeEvents.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Events = null;
+            if (parseNode.GetChildNode("external_auth_providers") is null) { _explicitNullValueExternalAuthProviders = default!; _explicitNullProperties?.Remove("external_auth_providers"); }
+            else if (parseNode.GetChildNode("external_auth_providers") is { } nullNodeExternalAuthProviders && nullNodeExternalAuthProviders.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ExternalAuthProviders = null;
             if (parseNode.GetChildNode("features") is null) { _explicitNullValueFeatures = default!; _explicitNullProperties?.Remove("features"); }
             else if (parseNode.GetChildNode("features") is { } nullNodeFeatures && nullNodeFeatures.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Features = null;
             if (parseNode.GetChildNode("functions") is null) { _explicitNullValueFunctions = default!; _explicitNullProperties?.Remove("functions"); }
             else if (parseNode.GetChildNode("functions") is { } nullNodeFunctions && nullNodeFunctions.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Functions = null;
+            if (parseNode.GetChildNode("mcp_servers") is null) { _explicitNullValueMcpServers = default!; _explicitNullProperties?.Remove("mcp_servers"); }
+            else if (parseNode.GetChildNode("mcp_servers") is { } nullNodeMcpServers && nullNodeMcpServers.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) McpServers = null;
             if (parseNode.GetChildNode("_metadata") is null) { _explicitNullValueMetadata = default!; _explicitNullProperties?.Remove("_metadata"); }
             else if (parseNode.GetChildNode("_metadata") is { } nullNodeMetadata && nullNodeMetadata.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Metadata = null;
             if (parseNode.GetChildNode("oauth_config") is null) { _explicitNullValueOauthConfig = default!; _explicitNullProperties?.Remove("oauth_config"); }
             else if (parseNode.GetChildNode("oauth_config") is { } nullNodeOauthConfig && nullNodeOauthConfig.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) OauthConfig = null;
+            if (parseNode.GetChildNode("outgoing_domains") is null) { _explicitNullValueOutgoingDomains = default!; _explicitNullProperties?.Remove("outgoing_domains"); }
+            else if (parseNode.GetChildNode("outgoing_domains") is { } nullNodeOutgoingDomains && nullNodeOutgoingDomains.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) OutgoingDomains = null;
             if (parseNode.GetChildNode("settings") is null) { _explicitNullValueSettings = default!; _explicitNullProperties?.Remove("settings"); }
             else if (parseNode.GetChildNode("settings") is { } nullNodeSettings && nullNodeSettings.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Settings = null;
+            if (parseNode.GetChildNode("types") is null) { _explicitNullValueTypes = default!; _explicitNullProperties?.Remove("types"); }
+            else if (parseNode.GetChildNode("types") is { } nullNodeTypes && nullNodeTypes.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Types = null;
+            if (parseNode.GetChildNode("workflows") is null) { _explicitNullValueWorkflows = default!; _explicitNullProperties?.Remove("workflows"); }
+            else if (parseNode.GetChildNode("workflows") is { } nullNodeWorkflows && nullNodeWorkflows.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Workflows = null;
         }
 
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
+        /// <summary>The app_directory property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public global::Soenneker.Slack.OpenApiClient.Models.AppDirectory? AppDirectory { get => _explicitNullValueAppDirectory; set { _explicitNullValueAppDirectory = value; AdditionalData?.Remove("app_directory"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("app_directory"); else _explicitNullProperties?.Remove("app_directory"); } }
+        private global::Soenneker.Slack.OpenApiClient.Models.AppDirectory? _explicitNullValueAppDirectory = default!;
+#nullable restore
+#else
+        public global::Soenneker.Slack.OpenApiClient.Models.AppDirectory AppDirectory { get => _explicitNullValueAppDirectory; set { _explicitNullValueAppDirectory = value; AdditionalData?.Remove("app_directory"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("app_directory"); else _explicitNullProperties?.Remove("app_directory"); } }
+        private global::Soenneker.Slack.OpenApiClient.Models.AppDirectory _explicitNullValueAppDirectory = default!;
+#endif
+        /// <summary>The compliance property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public global::Soenneker.Slack.OpenApiClient.Models.Compliance? Compliance { get => _explicitNullValueCompliance; set { _explicitNullValueCompliance = value; AdditionalData?.Remove("compliance"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("compliance"); else _explicitNullProperties?.Remove("compliance"); } }
+        private global::Soenneker.Slack.OpenApiClient.Models.Compliance? _explicitNullValueCompliance = default!;
+#nullable restore
+#else
+        public global::Soenneker.Slack.OpenApiClient.Models.Compliance Compliance { get => _explicitNullValueCompliance; set { _explicitNullValueCompliance = value; AdditionalData?.Remove("compliance"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("compliance"); else _explicitNullProperties?.Remove("compliance"); } }
+        private global::Soenneker.Slack.OpenApiClient.Models.Compliance _explicitNullValueCompliance = default!;
+#endif
+        /// <summary>The datastores property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public global::Soenneker.Slack.OpenApiClient.Models.Manifest2DatastoresProperty? Datastores { get => _explicitNullValueDatastores; set { _explicitNullValueDatastores = value; AdditionalData?.Remove("datastores"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("datastores"); else _explicitNullProperties?.Remove("datastores"); } }
+        private global::Soenneker.Slack.OpenApiClient.Models.Manifest2DatastoresProperty? _explicitNullValueDatastores = default!;
+#nullable restore
+#else
+        public global::Soenneker.Slack.OpenApiClient.Models.Manifest2DatastoresProperty Datastores { get => _explicitNullValueDatastores; set { _explicitNullValueDatastores = value; AdditionalData?.Remove("datastores"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("datastores"); else _explicitNullProperties?.Remove("datastores"); } }
+        private global::Soenneker.Slack.OpenApiClient.Models.Manifest2DatastoresProperty _explicitNullValueDatastores = default!;
+#endif
         /// <summary>The display_information property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -42,6 +90,26 @@ namespace Soenneker.Slack.OpenApiClient.Models
 #else
         public global::Soenneker.Slack.OpenApiClient.Models.DisplayInformation DisplayInformation { get => _explicitNullValueDisplayInformation; set { _explicitNullValueDisplayInformation = value; AdditionalData?.Remove("display_information"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("display_information"); else _explicitNullProperties?.Remove("display_information"); } }
         private global::Soenneker.Slack.OpenApiClient.Models.DisplayInformation _explicitNullValueDisplayInformation = default!;
+#endif
+        /// <summary>The events property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public global::Soenneker.Slack.OpenApiClient.Models.Manifest2EventsProperty? Events { get => _explicitNullValueEvents; set { _explicitNullValueEvents = value; AdditionalData?.Remove("events"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("events"); else _explicitNullProperties?.Remove("events"); } }
+        private global::Soenneker.Slack.OpenApiClient.Models.Manifest2EventsProperty? _explicitNullValueEvents = default!;
+#nullable restore
+#else
+        public global::Soenneker.Slack.OpenApiClient.Models.Manifest2EventsProperty Events { get => _explicitNullValueEvents; set { _explicitNullValueEvents = value; AdditionalData?.Remove("events"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("events"); else _explicitNullProperties?.Remove("events"); } }
+        private global::Soenneker.Slack.OpenApiClient.Models.Manifest2EventsProperty _explicitNullValueEvents = default!;
+#endif
+        /// <summary>The external_auth_providers property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public global::Soenneker.Slack.OpenApiClient.Models.ExternalAuthProviders? ExternalAuthProviders { get => _explicitNullValueExternalAuthProviders; set { _explicitNullValueExternalAuthProviders = value; AdditionalData?.Remove("external_auth_providers"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("external_auth_providers"); else _explicitNullProperties?.Remove("external_auth_providers"); } }
+        private global::Soenneker.Slack.OpenApiClient.Models.ExternalAuthProviders? _explicitNullValueExternalAuthProviders = default!;
+#nullable restore
+#else
+        public global::Soenneker.Slack.OpenApiClient.Models.ExternalAuthProviders ExternalAuthProviders { get => _explicitNullValueExternalAuthProviders; set { _explicitNullValueExternalAuthProviders = value; AdditionalData?.Remove("external_auth_providers"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("external_auth_providers"); else _explicitNullProperties?.Remove("external_auth_providers"); } }
+        private global::Soenneker.Slack.OpenApiClient.Models.ExternalAuthProviders _explicitNullValueExternalAuthProviders = default!;
 #endif
         /// <summary>The features property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -63,6 +131,16 @@ namespace Soenneker.Slack.OpenApiClient.Models
         public global::Soenneker.Slack.OpenApiClient.Models.Manifest2FunctionsProperty Functions { get => _explicitNullValueFunctions; set { _explicitNullValueFunctions = value; AdditionalData?.Remove("functions"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("functions"); else _explicitNullProperties?.Remove("functions"); } }
         private global::Soenneker.Slack.OpenApiClient.Models.Manifest2FunctionsProperty _explicitNullValueFunctions = default!;
 #endif
+        /// <summary>The mcp_servers property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public global::Soenneker.Slack.OpenApiClient.Models.Manifest2McpServersProperty? McpServers { get => _explicitNullValueMcpServers; set { _explicitNullValueMcpServers = value; AdditionalData?.Remove("mcp_servers"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("mcp_servers"); else _explicitNullProperties?.Remove("mcp_servers"); } }
+        private global::Soenneker.Slack.OpenApiClient.Models.Manifest2McpServersProperty? _explicitNullValueMcpServers = default!;
+#nullable restore
+#else
+        public global::Soenneker.Slack.OpenApiClient.Models.Manifest2McpServersProperty McpServers { get => _explicitNullValueMcpServers; set { _explicitNullValueMcpServers = value; AdditionalData?.Remove("mcp_servers"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("mcp_servers"); else _explicitNullProperties?.Remove("mcp_servers"); } }
+        private global::Soenneker.Slack.OpenApiClient.Models.Manifest2McpServersProperty _explicitNullValueMcpServers = default!;
+#endif
         /// <summary>The metadata property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -83,6 +161,16 @@ namespace Soenneker.Slack.OpenApiClient.Models
         public global::Soenneker.Slack.OpenApiClient.Models.OAuthConfig OauthConfig { get => _explicitNullValueOauthConfig; set { _explicitNullValueOauthConfig = value; AdditionalData?.Remove("oauth_config"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("oauth_config"); else _explicitNullProperties?.Remove("oauth_config"); } }
         private global::Soenneker.Slack.OpenApiClient.Models.OAuthConfig _explicitNullValueOauthConfig = default!;
 #endif
+        /// <summary>The outgoing_domains property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public List<string>? OutgoingDomains { get => _explicitNullValueOutgoingDomains; set { _explicitNullValueOutgoingDomains = value; AdditionalData?.Remove("outgoing_domains"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("outgoing_domains"); else _explicitNullProperties?.Remove("outgoing_domains"); } }
+        private List<string>? _explicitNullValueOutgoingDomains = default!;
+#nullable restore
+#else
+        public List<string> OutgoingDomains { get => _explicitNullValueOutgoingDomains; set { _explicitNullValueOutgoingDomains = value; AdditionalData?.Remove("outgoing_domains"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("outgoing_domains"); else _explicitNullProperties?.Remove("outgoing_domains"); } }
+        private List<string> _explicitNullValueOutgoingDomains = default!;
+#endif
         /// <summary>The settings property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -92,6 +180,26 @@ namespace Soenneker.Slack.OpenApiClient.Models
 #else
         public global::Soenneker.Slack.OpenApiClient.Models.Settings Settings { get => _explicitNullValueSettings; set { _explicitNullValueSettings = value; AdditionalData?.Remove("settings"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("settings"); else _explicitNullProperties?.Remove("settings"); } }
         private global::Soenneker.Slack.OpenApiClient.Models.Settings _explicitNullValueSettings = default!;
+#endif
+        /// <summary>The types property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public global::Soenneker.Slack.OpenApiClient.Models.Manifest2TypesProperty? Types { get => _explicitNullValueTypes; set { _explicitNullValueTypes = value; AdditionalData?.Remove("types"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("types"); else _explicitNullProperties?.Remove("types"); } }
+        private global::Soenneker.Slack.OpenApiClient.Models.Manifest2TypesProperty? _explicitNullValueTypes = default!;
+#nullable restore
+#else
+        public global::Soenneker.Slack.OpenApiClient.Models.Manifest2TypesProperty Types { get => _explicitNullValueTypes; set { _explicitNullValueTypes = value; AdditionalData?.Remove("types"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("types"); else _explicitNullProperties?.Remove("types"); } }
+        private global::Soenneker.Slack.OpenApiClient.Models.Manifest2TypesProperty _explicitNullValueTypes = default!;
+#endif
+        /// <summary>The workflows property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public global::Soenneker.Slack.OpenApiClient.Models.Manifest2WorkflowsProperty? Workflows { get => _explicitNullValueWorkflows; set { _explicitNullValueWorkflows = value; AdditionalData?.Remove("workflows"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("workflows"); else _explicitNullProperties?.Remove("workflows"); } }
+        private global::Soenneker.Slack.OpenApiClient.Models.Manifest2WorkflowsProperty? _explicitNullValueWorkflows = default!;
+#nullable restore
+#else
+        public global::Soenneker.Slack.OpenApiClient.Models.Manifest2WorkflowsProperty Workflows { get => _explicitNullValueWorkflows; set { _explicitNullValueWorkflows = value; AdditionalData?.Remove("workflows"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("workflows"); else _explicitNullProperties?.Remove("workflows"); } }
+        private global::Soenneker.Slack.OpenApiClient.Models.Manifest2WorkflowsProperty _explicitNullValueWorkflows = default!;
 #endif
         /// <summary>
         /// Instantiates a new <see cref="global::Soenneker.Slack.OpenApiClient.Models.Manifest2"/> and sets the default values.
@@ -116,14 +224,23 @@ namespace Soenneker.Slack.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(6)
+            return new Dictionary<string, Action<IParseNode>>(15)
             {
+                { "app_directory", n => { AppDirectory = n.GetObjectValue<global::Soenneker.Slack.OpenApiClient.Models.AppDirectory>(global::Soenneker.Slack.OpenApiClient.Models.AppDirectory.CreateFromDiscriminatorValue); } },
+                { "compliance", n => { Compliance = n.GetObjectValue<global::Soenneker.Slack.OpenApiClient.Models.Compliance>(global::Soenneker.Slack.OpenApiClient.Models.Compliance.CreateFromDiscriminatorValue); } },
+                { "datastores", n => { Datastores = n.GetObjectValue<global::Soenneker.Slack.OpenApiClient.Models.Manifest2DatastoresProperty>(global::Soenneker.Slack.OpenApiClient.Models.Manifest2DatastoresProperty.CreateFromDiscriminatorValue); } },
                 { "display_information", n => { DisplayInformation = n.GetObjectValue<global::Soenneker.Slack.OpenApiClient.Models.DisplayInformation>(global::Soenneker.Slack.OpenApiClient.Models.DisplayInformation.CreateFromDiscriminatorValue); } },
+                { "events", n => { Events = n.GetObjectValue<global::Soenneker.Slack.OpenApiClient.Models.Manifest2EventsProperty>(global::Soenneker.Slack.OpenApiClient.Models.Manifest2EventsProperty.CreateFromDiscriminatorValue); } },
+                { "external_auth_providers", n => { ExternalAuthProviders = n.GetObjectValue<global::Soenneker.Slack.OpenApiClient.Models.ExternalAuthProviders>(global::Soenneker.Slack.OpenApiClient.Models.ExternalAuthProviders.CreateFromDiscriminatorValue); } },
                 { "features", n => { Features = n.GetObjectValue<global::Soenneker.Slack.OpenApiClient.Models.Features>(global::Soenneker.Slack.OpenApiClient.Models.Features.CreateFromDiscriminatorValue); } },
                 { "functions", n => { Functions = n.GetObjectValue<global::Soenneker.Slack.OpenApiClient.Models.Manifest2FunctionsProperty>(global::Soenneker.Slack.OpenApiClient.Models.Manifest2FunctionsProperty.CreateFromDiscriminatorValue); } },
+                { "mcp_servers", n => { McpServers = n.GetObjectValue<global::Soenneker.Slack.OpenApiClient.Models.Manifest2McpServersProperty>(global::Soenneker.Slack.OpenApiClient.Models.Manifest2McpServersProperty.CreateFromDiscriminatorValue); } },
                 { "_metadata", n => { Metadata = n.GetObjectValue<global::Soenneker.Slack.OpenApiClient.Models.Metadata>(global::Soenneker.Slack.OpenApiClient.Models.Metadata.CreateFromDiscriminatorValue); } },
                 { "oauth_config", n => { OauthConfig = n.GetObjectValue<global::Soenneker.Slack.OpenApiClient.Models.OAuthConfig>(global::Soenneker.Slack.OpenApiClient.Models.OAuthConfig.CreateFromDiscriminatorValue); } },
+                { "outgoing_domains", n => { OutgoingDomains = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "settings", n => { Settings = n.GetObjectValue<global::Soenneker.Slack.OpenApiClient.Models.Settings>(global::Soenneker.Slack.OpenApiClient.Models.Settings.CreateFromDiscriminatorValue); } },
+                { "types", n => { Types = n.GetObjectValue<global::Soenneker.Slack.OpenApiClient.Models.Manifest2TypesProperty>(global::Soenneker.Slack.OpenApiClient.Models.Manifest2TypesProperty.CreateFromDiscriminatorValue); } },
+                { "workflows", n => { Workflows = n.GetObjectValue<global::Soenneker.Slack.OpenApiClient.Models.Manifest2WorkflowsProperty>(global::Soenneker.Slack.OpenApiClient.Models.Manifest2WorkflowsProperty.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -133,12 +250,21 @@ namespace Soenneker.Slack.OpenApiClient.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
+            writer.WriteObjectValue<global::Soenneker.Slack.OpenApiClient.Models.AppDirectory>("app_directory", AppDirectory);
+            writer.WriteObjectValue<global::Soenneker.Slack.OpenApiClient.Models.Compliance>("compliance", Compliance);
+            writer.WriteObjectValue<global::Soenneker.Slack.OpenApiClient.Models.Manifest2DatastoresProperty>("datastores", Datastores);
             writer.WriteObjectValue<global::Soenneker.Slack.OpenApiClient.Models.DisplayInformation>("display_information", DisplayInformation);
+            writer.WriteObjectValue<global::Soenneker.Slack.OpenApiClient.Models.Manifest2EventsProperty>("events", Events);
+            writer.WriteObjectValue<global::Soenneker.Slack.OpenApiClient.Models.ExternalAuthProviders>("external_auth_providers", ExternalAuthProviders);
             writer.WriteObjectValue<global::Soenneker.Slack.OpenApiClient.Models.Features>("features", Features);
             writer.WriteObjectValue<global::Soenneker.Slack.OpenApiClient.Models.Manifest2FunctionsProperty>("functions", Functions);
+            writer.WriteObjectValue<global::Soenneker.Slack.OpenApiClient.Models.Manifest2McpServersProperty>("mcp_servers", McpServers);
             writer.WriteObjectValue<global::Soenneker.Slack.OpenApiClient.Models.Metadata>("_metadata", Metadata);
             writer.WriteObjectValue<global::Soenneker.Slack.OpenApiClient.Models.OAuthConfig>("oauth_config", OauthConfig);
+            writer.WriteCollectionOfPrimitiveValues<string>("outgoing_domains", OutgoingDomains);
             writer.WriteObjectValue<global::Soenneker.Slack.OpenApiClient.Models.Settings>("settings", Settings);
+            writer.WriteObjectValue<global::Soenneker.Slack.OpenApiClient.Models.Manifest2TypesProperty>("types", Types);
+            writer.WriteObjectValue<global::Soenneker.Slack.OpenApiClient.Models.Manifest2WorkflowsProperty>("workflows", Workflows);
             if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             writer.WriteAdditionalData(AdditionalData);
         }

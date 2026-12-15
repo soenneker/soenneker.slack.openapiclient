@@ -86,12 +86,12 @@ namespace Soenneker.Slack.OpenApiClient.Models
         /// <summary>The choices property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Soenneker.Slack.OpenApiClient.Models.Choice>? Choices { get => _explicitNullValueChoices; set { _explicitNullValueChoices = value; AdditionalData?.Remove("choices"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("choices"); else _explicitNullProperties?.Remove("choices"); } }
-        private List<global::Soenneker.Slack.OpenApiClient.Models.Choice>? _explicitNullValueChoices = default!;
+        public List<global::Soenneker.Slack.OpenApiClient.Models.Choice2>? Choices { get => _explicitNullValueChoices; set { _explicitNullValueChoices = value; AdditionalData?.Remove("choices"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("choices"); else _explicitNullProperties?.Remove("choices"); } }
+        private List<global::Soenneker.Slack.OpenApiClient.Models.Choice2>? _explicitNullValueChoices = default!;
 #nullable restore
 #else
-        public List<global::Soenneker.Slack.OpenApiClient.Models.Choice> Choices { get => _explicitNullValueChoices; set { _explicitNullValueChoices = value; AdditionalData?.Remove("choices"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("choices"); else _explicitNullProperties?.Remove("choices"); } }
-        private List<global::Soenneker.Slack.OpenApiClient.Models.Choice> _explicitNullValueChoices = default!;
+        public List<global::Soenneker.Slack.OpenApiClient.Models.Choice2> Choices { get => _explicitNullValueChoices; set { _explicitNullValueChoices = value; AdditionalData?.Remove("choices"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("choices"); else _explicitNullProperties?.Remove("choices"); } }
+        private List<global::Soenneker.Slack.OpenApiClient.Models.Choice2> _explicitNullValueChoices = default!;
 #endif
         /// <summary>The currency property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -258,7 +258,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
             {
                 { "canvas_id", n => { CanvasId = n.GetStringValue(); } },
                 { "canvas_placeholder_mapping", n => { CanvasPlaceholderMapping = n.GetCollectionOfObjectValues<global::Soenneker.Slack.OpenApiClient.Models.CanvasPlaceholderMapping>(global::Soenneker.Slack.OpenApiClient.Models.CanvasPlaceholderMapping.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "choices", n => { Choices = n.GetCollectionOfObjectValues<global::Soenneker.Slack.OpenApiClient.Models.Choice>(global::Soenneker.Slack.OpenApiClient.Models.Choice.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "choices", n => { Choices = n.GetCollectionOfObjectValues<global::Soenneker.Slack.OpenApiClient.Models.Choice2>(global::Soenneker.Slack.OpenApiClient.Models.Choice2.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "currency", n => { Currency = n.GetStringValue(); } },
                 { "currency_format", n => { CurrencyFormat = n.GetStringValue(); } },
                 { "date_format", n => { DateFormat = n.GetStringValue(); } },
@@ -288,7 +288,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteStringValue("canvas_id", CanvasId);
             writer.WriteCollectionOfObjectValues<global::Soenneker.Slack.OpenApiClient.Models.CanvasPlaceholderMapping>("canvas_placeholder_mapping", CanvasPlaceholderMapping);
-            writer.WriteCollectionOfObjectValues<global::Soenneker.Slack.OpenApiClient.Models.Choice>("choices", Choices);
+            writer.WriteCollectionOfObjectValues<global::Soenneker.Slack.OpenApiClient.Models.Choice2>("choices", Choices);
             writer.WriteStringValue("currency", Currency);
             writer.WriteStringValue("currency_format", CurrencyFormat);
             writer.WriteStringValue("date_format", DateFormat);

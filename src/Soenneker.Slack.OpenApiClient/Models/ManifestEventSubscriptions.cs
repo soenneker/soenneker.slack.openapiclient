@@ -29,7 +29,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
 
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>An array of strings matching the event types you want to the app to subscribe to.A maximum of 100 event types can be used.[Event types](https://docs.slack.dev/reference/events).</summary>
+        /// <summary>An array of strings matching the event types you want the app to subscribe to.A maximum of 100 event types can be used.[Event types](https://docs.slack.dev/reference/events).</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public List<global::Soenneker.Slack.OpenApiClient.Models.ManifestEvent?>? BotEvents { get => _explicitNullValueBotEvents; set { _explicitNullValueBotEvents = value; AdditionalData?.Remove("bot_events"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("bot_events"); else _explicitNullProperties?.Remove("bot_events"); } }
@@ -39,7 +39,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
         public List<global::Soenneker.Slack.OpenApiClient.Models.ManifestEvent?> BotEvents { get => _explicitNullValueBotEvents; set { _explicitNullValueBotEvents = value; AdditionalData?.Remove("bot_events"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("bot_events"); else _explicitNullProperties?.Remove("bot_events"); } }
         private List<global::Soenneker.Slack.OpenApiClient.Models.ManifestEvent?> _explicitNullValueBotEvents = default!;
 #endif
-        /// <summary>An array describing [message metadata](https://docs.slack.dev/messaging/message-metadata) eventtypes the app subscribes to. Between 1 and 20 subscriptions can be included in this array.</summary>
+        /// <summary>An array of objects that contain two required properties: a string `app_id` and a string`event_type`. A maximum of 20 subscriptions can be included in this array, and each `event_type` has a maximumlength of 50 characters.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public List<global::Soenneker.Slack.OpenApiClient.Models.ManifestMetadataSubscription>? MetadataSubscriptions { get => _explicitNullValueMetadataSubscriptions; set { _explicitNullValueMetadataSubscriptions = value; AdditionalData?.Remove("metadata_subscriptions"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("metadata_subscriptions"); else _explicitNullProperties?.Remove("metadata_subscriptions"); } }
@@ -49,7 +49,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
         public List<global::Soenneker.Slack.OpenApiClient.Models.ManifestMetadataSubscription> MetadataSubscriptions { get => _explicitNullValueMetadataSubscriptions; set { _explicitNullValueMetadataSubscriptions = value; AdditionalData?.Remove("metadata_subscriptions"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("metadata_subscriptions"); else _explicitNullProperties?.Remove("metadata_subscriptions"); } }
         private List<global::Soenneker.Slack.OpenApiClient.Models.ManifestMetadataSubscription> _explicitNullValueMetadataSubscriptions = default!;
 #endif
-        /// <summary>A string containing the full `https` URL that acts as the[Events API request URL](https://docs.slack.dev/apis/events-api/using-http-request-urls).If set, you&apos;ll need to manually verify the Request URL in the App Manifest section of App Management.</summary>
+        /// <summary>A string containing the full `https` URL that acts as the[Events API request URL](https://docs.slack.dev/apis/events-api/using-http-request-urls#request-urls).If set, you&apos;ll need to manually verify the Request URL in the **App Manifest** section of your app&apos;s settings.Maximum length is 3500 characters.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? RequestUrl { get => _explicitNullValueRequestUrl; set { _explicitNullValueRequestUrl = value; AdditionalData?.Remove("request_url"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("request_url"); else _explicitNullProperties?.Remove("request_url"); } }
@@ -59,7 +59,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
         public string RequestUrl { get => _explicitNullValueRequestUrl; set { _explicitNullValueRequestUrl = value; AdditionalData?.Remove("request_url"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("request_url"); else _explicitNullProperties?.Remove("request_url"); } }
         private string _explicitNullValueRequestUrl = default!;
 #endif
-        /// <summary>An array of strings matching the event types you want to the app to subscribe to onbehalf of authorized users. A maximum of 100 event types can be used.[Event types](https://docs.slack.dev/reference/events).</summary>
+        /// <summary>An array of strings matching the event types you want the app to subscribe to onbehalf of authorized users. A maximum of 100 event types can be used.[Event types](https://docs.slack.dev/reference/events).</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public List<global::Soenneker.Slack.OpenApiClient.Models.ManifestEvent?>? UserEvents { get => _explicitNullValueUserEvents; set { _explicitNullValueUserEvents = value; AdditionalData?.Remove("user_events"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("user_events"); else _explicitNullProperties?.Remove("user_events"); } }

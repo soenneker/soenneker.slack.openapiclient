@@ -12,13 +12,29 @@ namespace Soenneker.Slack.OpenApiClient.Models
         #pragma warning disable CS1591
         Message,
         #pragma warning restore CS1591
+        [EnumMember(Value = "agent_session_stopped")]
+        #pragma warning disable CS1591
+        AgentSessionStopped,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "agent_session_title_changed")]
+        #pragma warning disable CS1591
+        AgentSessionTitleChanged,
+        #pragma warning restore CS1591
         [EnumMember(Value = "app_context_changed")]
         #pragma warning disable CS1591
         AppContextChanged,
         #pragma warning restore CS1591
+        [EnumMember(Value = "app_deleted")]
+        #pragma warning disable CS1591
+        AppDeleted,
+        #pragma warning restore CS1591
         [EnumMember(Value = "app_home_opened")]
         #pragma warning disable CS1591
         AppHomeOpened,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "app_installed")]
+        #pragma warning disable CS1591
+        AppInstalled,
         #pragma warning restore CS1591
         [EnumMember(Value = "app_mention")]
         #pragma warning disable CS1591
@@ -35,6 +51,10 @@ namespace Soenneker.Slack.OpenApiClient.Models
         [EnumMember(Value = "app_uninstalled")]
         #pragma warning disable CS1591
         AppUninstalled,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "app_uninstalled_team")]
+        #pragma warning disable CS1591
+        AppUninstalledTeam,
         #pragma warning restore CS1591
         [EnumMember(Value = "assistant_thread_context_changed")]
         #pragma warning disable CS1591
@@ -104,6 +124,10 @@ namespace Soenneker.Slack.OpenApiClient.Models
         #pragma warning disable CS1591
         EmojiChanged,
         #pragma warning restore CS1591
+        [EnumMember(Value = "entity_comments_requested")]
+        #pragma warning disable CS1591
+        EntityCommentsRequested,
+        #pragma warning restore CS1591
         [EnumMember(Value = "entity_details_requested")]
         #pragma warning disable CS1591
         EntityDetailsRequested,
@@ -143,6 +167,10 @@ namespace Soenneker.Slack.OpenApiClient.Models
         [EnumMember(Value = "file_unshared")]
         #pragma warning disable CS1591
         FileUnshared,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "function_executed")]
+        #pragma warning disable CS1591
+        FunctionExecuted,
         #pragma warning restore CS1591
         [EnumMember(Value = "grid_migration_finished")]
         #pragma warning disable CS1591
@@ -236,6 +264,10 @@ namespace Soenneker.Slack.OpenApiClient.Models
         #pragma warning disable CS1591
         MessageMpim,
         #pragma warning restore CS1591
+        [EnumMember(Value = "message.session")]
+        #pragma warning disable CS1591
+        MessageSession,
+        #pragma warning restore CS1591
         [EnumMember(Value = "message_metadata_deleted")]
         #pragma warning disable CS1591
         MessageMetadataDeleted,
@@ -295,6 +327,10 @@ namespace Soenneker.Slack.OpenApiClient.Models
         [EnumMember(Value = "shared_channel_invite_received")]
         #pragma warning disable CS1591
         SharedChannelInviteReceived,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "shared_channel_invite_requested")]
+        #pragma warning disable CS1591
+        SharedChannelInviteRequested,
         #pragma warning restore CS1591
         [EnumMember(Value = "star_added")]
         #pragma warning disable CS1591
@@ -363,6 +399,10 @@ namespace Soenneker.Slack.OpenApiClient.Models
         [EnumMember(Value = "user_connection_status_requested")]
         #pragma warning disable CS1591
         UserConnectionStatusRequested,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "user_guest_status_changed")]
+        #pragma warning disable CS1591
+        UserGuestStatusChanged,
         #pragma warning restore CS1591
         [EnumMember(Value = "user_huddle_changed")]
         #pragma warning disable CS1591

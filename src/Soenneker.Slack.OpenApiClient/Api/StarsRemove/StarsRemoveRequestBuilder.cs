@@ -34,7 +34,7 @@ namespace Soenneker.Slack.OpenApiClient.Api.StarsRemove
         {
         }
         /// <summary>
-        /// **DEPRECATED:** Stars can still be removed but they can no longer be viewed or interacted with by end-users.
+        /// **DEPRECATED:** Stars can still be removed but they can no longer be viewed or interacted with by end-users. Use `todos.update` to mark a to-do completed instead.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Slack.OpenApiClient.Models.StarsRemoveResponse"/></returns>
         /// <param name="body">The request body</param>
@@ -55,7 +55,7 @@ namespace Soenneker.Slack.OpenApiClient.Api.StarsRemove
             return await RequestAdapter.SendAsync<global::Soenneker.Slack.OpenApiClient.Models.StarsRemoveResponse>(requestInfo, global::Soenneker.Slack.OpenApiClient.Models.StarsRemoveResponse.CreateFromDiscriminatorValue, new global::System.Collections.Generic.Dictionary<string, global::Microsoft.Kiota.Abstractions.Serialization.ParsableFactory<global::Microsoft.Kiota.Abstractions.Serialization.IParsable>> { { "4XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue }, { "5XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue } }, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// **DEPRECATED:** Stars can still be removed but they can no longer be viewed or interacted with by end-users.
+        /// **DEPRECATED:** Stars can still be removed but they can no longer be viewed or interacted with by end-users. Use `todos.update` to mark a to-do completed instead.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>

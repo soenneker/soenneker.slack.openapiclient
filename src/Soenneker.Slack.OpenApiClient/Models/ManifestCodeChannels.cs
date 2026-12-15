@@ -21,6 +21,8 @@ namespace Soenneker.Slack.OpenApiClient.Models
             else if (parseNode.GetChildNode("enabled") is { } nullNodeEnabled && nullNodeEnabled.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Enabled = null;
             if (parseNode.GetChildNode("slash_command_url") is null) { _explicitNullValueSlashCommandUrl = default!; _explicitNullProperties?.Remove("slash_command_url"); }
             else if (parseNode.GetChildNode("slash_command_url") is { } nullNodeSlashCommandUrl && nullNodeSlashCommandUrl.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) SlashCommandUrl = null;
+            if (parseNode.GetChildNode("suppress_mention_ephemeral") is null) { _explicitNullValueSuppressMentionEphemeral = default!; _explicitNullProperties?.Remove("suppress_mention_ephemeral"); }
+            else if (parseNode.GetChildNode("suppress_mention_ephemeral") is { } nullNodeSuppressMentionEphemeral && nullNodeSuppressMentionEphemeral.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) SuppressMentionEphemeral = null;
         }
 
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
@@ -38,6 +40,9 @@ namespace Soenneker.Slack.OpenApiClient.Models
         public string SlashCommandUrl { get => _explicitNullValueSlashCommandUrl; set { _explicitNullValueSlashCommandUrl = value; AdditionalData?.Remove("slash_command_url"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("slash_command_url"); else _explicitNullProperties?.Remove("slash_command_url"); } }
         private string _explicitNullValueSlashCommandUrl = default!;
 #endif
+        /// <summary>A boolean that specifies whether or not Slack skips showing the user an ephemeral prompt when theymention your app. When `true`, your app receives `app_mention` events directly and decides whether to reply inplace or create a code channel. Defaults to `true`.</summary>
+        public bool? SuppressMentionEphemeral { get => _explicitNullValueSuppressMentionEphemeral; set { _explicitNullValueSuppressMentionEphemeral = value; AdditionalData?.Remove("suppress_mention_ephemeral"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("suppress_mention_ephemeral"); else _explicitNullProperties?.Remove("suppress_mention_ephemeral"); } }
+        private bool? _explicitNullValueSuppressMentionEphemeral = default!;
         /// <summary>
         /// Instantiates a new <see cref="global::Soenneker.Slack.OpenApiClient.Models.ManifestCodeChannels"/> and sets the default values.
         /// </summary>
@@ -65,6 +70,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
             {
                 { "enabled", n => { Enabled = n.GetBoolValue(); } },
                 { "slash_command_url", n => { SlashCommandUrl = n.GetStringValue(); } },
+                { "suppress_mention_ephemeral", n => { SuppressMentionEphemeral = n.GetBoolValue(); } },
             };
         }
         /// <summary>
@@ -76,6 +82,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteBoolValue("enabled", Enabled);
             writer.WriteStringValue("slash_command_url", SlashCommandUrl);
+            writer.WriteBoolValue("suppress_mention_ephemeral", SuppressMentionEphemeral);
             if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             writer.WriteAdditionalData(AdditionalData);
         }

@@ -19,6 +19,8 @@ namespace Soenneker.Slack.OpenApiClient.Models
         {
             if (parseNode.GetChildNode("context_bar_items") is null) { _explicitNullValueContextBarItems = default!; _explicitNullProperties?.Remove("context_bar_items"); }
             else if (parseNode.GetChildNode("context_bar_items") is { } nullNodeContextBarItems && nullNodeContextBarItems.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ContextBarItems = null;
+            if (parseNode.GetChildNode("pr_status") is null) { _explicitNullValuePrStatus = default!; _explicitNullProperties?.Remove("pr_status"); }
+            else if (parseNode.GetChildNode("pr_status") is { } nullNodePrStatus && nullNodePrStatus.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) PrStatus = null;
         }
 
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
@@ -32,6 +34,16 @@ namespace Soenneker.Slack.OpenApiClient.Models
 #else
         public List<global::Soenneker.Slack.OpenApiClient.Models.ContextBarItem> ContextBarItems { get => _explicitNullValueContextBarItems; set { _explicitNullValueContextBarItems = value; AdditionalData?.Remove("context_bar_items"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("context_bar_items"); else _explicitNullProperties?.Remove("context_bar_items"); } }
         private List<global::Soenneker.Slack.OpenApiClient.Models.ContextBarItem> _explicitNullValueContextBarItems = default!;
+#endif
+        /// <summary>The pr_status property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? PrStatus { get => _explicitNullValuePrStatus; set { _explicitNullValuePrStatus = value; AdditionalData?.Remove("pr_status"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("pr_status"); else _explicitNullProperties?.Remove("pr_status"); } }
+        private string? _explicitNullValuePrStatus = default!;
+#nullable restore
+#else
+        public string PrStatus { get => _explicitNullValuePrStatus; set { _explicitNullValuePrStatus = value; AdditionalData?.Remove("pr_status"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("pr_status"); else _explicitNullProperties?.Remove("pr_status"); } }
+        private string _explicitNullValuePrStatus = default!;
 #endif
         /// <summary>
         /// Instantiates a new <see cref="global::Soenneker.Slack.OpenApiClient.Models.CodeChannel"/> and sets the default values.
@@ -59,6 +71,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
             return new Dictionary<string, Action<IParseNode>>
             {
                 { "context_bar_items", n => { ContextBarItems = n.GetCollectionOfObjectValues<global::Soenneker.Slack.OpenApiClient.Models.ContextBarItem>(global::Soenneker.Slack.OpenApiClient.Models.ContextBarItem.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "pr_status", n => { PrStatus = n.GetStringValue(); } },
             };
         }
         /// <summary>
@@ -69,6 +82,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteCollectionOfObjectValues<global::Soenneker.Slack.OpenApiClient.Models.ContextBarItem>("context_bar_items", ContextBarItems);
+            writer.WriteStringValue("pr_status", PrStatus);
             if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             writer.WriteAdditionalData(AdditionalData);
         }

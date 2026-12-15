@@ -3,7 +3,7 @@ using System.Runtime.Serialization;
 using System;
 namespace Soenneker.Slack.OpenApiClient.Models
 {
-    /// <summary>The type of block. For an auth provider block, `type` is always `auth_provider`.</summary>
+    /// <summary>The type of block. For an auth-provider block, `type` is always `auth_provider`.</summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public enum AuthProviderType
     {
