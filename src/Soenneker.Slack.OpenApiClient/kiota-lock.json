@@ -2,7 +2,7 @@
   "descriptionHash": "1D339B3B3D1C9E0B762C97EEB9570CB4AB4DF72F7638CBAAF7C1110C18A4D97CF95352598591F42CE3B0ED4A28F708887499B26AC4E296344438F34E95292E9C",
   "descriptionLocation": "../../openapi.fixed.json",
   "lockFileVersion": "1.0.0",
-  "kiotaVersion": "1.39.0",
+  "kiotaVersion": "1.40.0",
   "clientClassName": "SlackOpenApiClient",
   "typeAccessModifier": "Public",
   "clientNamespaceName": "Soenneker.Slack.OpenApiClient",
