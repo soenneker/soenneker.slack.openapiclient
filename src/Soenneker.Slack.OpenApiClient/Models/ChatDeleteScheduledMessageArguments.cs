@@ -42,7 +42,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
         public string Channel { get => _explicitNullValueChannel; set { _explicitNullValueChannel = value; AdditionalData?.Remove("channel"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("channel"); else _explicitNullProperties?.Remove("channel"); } }
         private string _explicitNullValueChannel = default!;
 #endif
-        /// <summary>The `scheduled_message_id` returned from call to [`chat.scheduleMessage`](https://docs.slack.dev/reference/methods/chat.scheduleMessage).</summary>
+        /// <summary>`scheduled_message_id` returned from call to chat.scheduleMessage</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? ScheduledMessageId { get => _explicitNullValueScheduledMessageId; set { _explicitNullValueScheduledMessageId = value; AdditionalData?.Remove("scheduled_message_id"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("scheduled_message_id"); else _explicitNullProperties?.Remove("scheduled_message_id"); } }

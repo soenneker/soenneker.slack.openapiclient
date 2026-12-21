@@ -8,13 +8,13 @@ namespace Soenneker.Slack.OpenApiClient.Models
     public enum SharedChannelInviteRequestedEventChannelType
     #pragma warning restore CS1591
     {
-        [EnumMember(Value = "private")]
-        #pragma warning disable CS1591
-        PrivateValue,
-        #pragma warning restore CS1591
         [EnumMember(Value = "public")]
         #pragma warning disable CS1591
         PublicValue,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "private")]
+        #pragma warning disable CS1591
+        PrivateValue,
         #pragma warning restore CS1591
     }
 }

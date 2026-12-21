@@ -17,10 +17,6 @@ namespace Soenneker.Slack.OpenApiClient.Models
 
         public virtual void CaptureExplicitNulls(global::Microsoft.Kiota.Abstractions.Serialization.IParseNode parseNode)
         {
-            if (parseNode.GetChildNode("connections") is null) { _explicitNullValueConnections = default!; _explicitNullProperties?.Remove("connections"); }
-            else if (parseNode.GetChildNode("connections") is { } nullNodeConnections && nullNodeConnections.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Connections = null;
-            if (parseNode.GetChildNode("date_created") is null) { _explicitNullValueDateCreated = default!; _explicitNullProperties?.Remove("date_created"); }
-            else if (parseNode.GetChildNode("date_created") is { } nullNodeDateCreated && nullNodeDateCreated.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) DateCreated = null;
             if (parseNode.GetChildNode("id") is null) { _explicitNullValueId = default!; _explicitNullProperties?.Remove("id"); }
             else if (parseNode.GetChildNode("id") is { } nullNodeId && nullNodeId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Id = null;
             if (parseNode.GetChildNode("is_im") is null) { _explicitNullValueIsIm = default!; _explicitNullProperties?.Remove("is_im"); }
@@ -29,27 +25,10 @@ namespace Soenneker.Slack.OpenApiClient.Models
             else if (parseNode.GetChildNode("is_private") is { } nullNodeIsPrivate && nullNodeIsPrivate.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) IsPrivate = null;
             if (parseNode.GetChildNode("name") is null) { _explicitNullValueName = default!; _explicitNullProperties?.Remove("name"); }
             else if (parseNode.GetChildNode("name") is { } nullNodeName && nullNodeName.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Name = null;
-            if (parseNode.GetChildNode("pending_connections") is null) { _explicitNullValuePendingConnections = default!; _explicitNullProperties?.Remove("pending_connections"); }
-            else if (parseNode.GetChildNode("pending_connections") is { } nullNodePendingConnections && nullNodePendingConnections.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) PendingConnections = null;
-            if (parseNode.GetChildNode("previous_connections") is null) { _explicitNullValuePreviousConnections = default!; _explicitNullProperties?.Remove("previous_connections"); }
-            else if (parseNode.GetChildNode("previous_connections") is { } nullNodePreviousConnections && nullNodePreviousConnections.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) PreviousConnections = null;
         }
 
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>The connections property</summary>
-#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
-#nullable enable
-        public List<global::Soenneker.Slack.OpenApiClient.Models.Connection>? Connections { get => _explicitNullValueConnections; set { _explicitNullValueConnections = value; AdditionalData?.Remove("connections"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("connections"); else _explicitNullProperties?.Remove("connections"); } }
-        private List<global::Soenneker.Slack.OpenApiClient.Models.Connection>? _explicitNullValueConnections = default!;
-#nullable restore
-#else
-        public List<global::Soenneker.Slack.OpenApiClient.Models.Connection> Connections { get => _explicitNullValueConnections; set { _explicitNullValueConnections = value; AdditionalData?.Remove("connections"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("connections"); else _explicitNullProperties?.Remove("connections"); } }
-        private List<global::Soenneker.Slack.OpenApiClient.Models.Connection> _explicitNullValueConnections = default!;
-#endif
-        /// <summary>The date_created property</summary>
-        public double? DateCreated { get => _explicitNullValueDateCreated; set { _explicitNullValueDateCreated = value; AdditionalData?.Remove("date_created"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("date_created"); else _explicitNullProperties?.Remove("date_created"); } }
-        private double? _explicitNullValueDateCreated = default!;
         /// <summary>The id property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -76,26 +55,6 @@ namespace Soenneker.Slack.OpenApiClient.Models
         public string Name { get => _explicitNullValueName; set { _explicitNullValueName = value; AdditionalData?.Remove("name"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("name"); else _explicitNullProperties?.Remove("name"); } }
         private string _explicitNullValueName = default!;
 #endif
-        /// <summary>The pending_connections property</summary>
-#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
-#nullable enable
-        public List<global::Soenneker.Slack.OpenApiClient.Models.Connection>? PendingConnections { get => _explicitNullValuePendingConnections; set { _explicitNullValuePendingConnections = value; AdditionalData?.Remove("pending_connections"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("pending_connections"); else _explicitNullProperties?.Remove("pending_connections"); } }
-        private List<global::Soenneker.Slack.OpenApiClient.Models.Connection>? _explicitNullValuePendingConnections = default!;
-#nullable restore
-#else
-        public List<global::Soenneker.Slack.OpenApiClient.Models.Connection> PendingConnections { get => _explicitNullValuePendingConnections; set { _explicitNullValuePendingConnections = value; AdditionalData?.Remove("pending_connections"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("pending_connections"); else _explicitNullProperties?.Remove("pending_connections"); } }
-        private List<global::Soenneker.Slack.OpenApiClient.Models.Connection> _explicitNullValuePendingConnections = default!;
-#endif
-        /// <summary>The previous_connections property</summary>
-#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
-#nullable enable
-        public List<global::Soenneker.Slack.OpenApiClient.Models.Connection>? PreviousConnections { get => _explicitNullValuePreviousConnections; set { _explicitNullValuePreviousConnections = value; AdditionalData?.Remove("previous_connections"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("previous_connections"); else _explicitNullProperties?.Remove("previous_connections"); } }
-        private List<global::Soenneker.Slack.OpenApiClient.Models.Connection>? _explicitNullValuePreviousConnections = default!;
-#nullable restore
-#else
-        public List<global::Soenneker.Slack.OpenApiClient.Models.Connection> PreviousConnections { get => _explicitNullValuePreviousConnections; set { _explicitNullValuePreviousConnections = value; AdditionalData?.Remove("previous_connections"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("previous_connections"); else _explicitNullProperties?.Remove("previous_connections"); } }
-        private List<global::Soenneker.Slack.OpenApiClient.Models.Connection> _explicitNullValuePreviousConnections = default!;
-#endif
         /// <summary>
         /// Instantiates a new <see cref="global::Soenneker.Slack.OpenApiClient.Models.Channel12"/> and sets the default values.
         /// </summary>
@@ -119,16 +78,12 @@ namespace Soenneker.Slack.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(8)
+            return new Dictionary<string, Action<IParseNode>>(4)
             {
-                { "connections", n => { Connections = n.GetCollectionOfObjectValues<global::Soenneker.Slack.OpenApiClient.Models.Connection>(global::Soenneker.Slack.OpenApiClient.Models.Connection.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "date_created", n => { DateCreated = n.GetDoubleValue(); } },
                 { "id", n => { Id = n.GetStringValue(); } },
                 { "is_im", n => { IsIm = n.GetBoolValue(); } },
                 { "is_private", n => { IsPrivate = n.GetBoolValue(); } },
                 { "name", n => { Name = n.GetStringValue(); } },
-                { "pending_connections", n => { PendingConnections = n.GetCollectionOfObjectValues<global::Soenneker.Slack.OpenApiClient.Models.Connection>(global::Soenneker.Slack.OpenApiClient.Models.Connection.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "previous_connections", n => { PreviousConnections = n.GetCollectionOfObjectValues<global::Soenneker.Slack.OpenApiClient.Models.Connection>(global::Soenneker.Slack.OpenApiClient.Models.Connection.CreateFromDiscriminatorValue)?.AsList(); } },
             };
         }
         /// <summary>
@@ -138,14 +93,10 @@ namespace Soenneker.Slack.OpenApiClient.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteCollectionOfObjectValues<global::Soenneker.Slack.OpenApiClient.Models.Connection>("connections", Connections);
-            writer.WriteDoubleValue("date_created", DateCreated);
             writer.WriteStringValue("id", Id);
             writer.WriteBoolValue("is_im", IsIm);
             writer.WriteBoolValue("is_private", IsPrivate);
             writer.WriteStringValue("name", Name);
-            writer.WriteCollectionOfObjectValues<global::Soenneker.Slack.OpenApiClient.Models.Connection>("pending_connections", PendingConnections);
-            writer.WriteCollectionOfObjectValues<global::Soenneker.Slack.OpenApiClient.Models.Connection>("previous_connections", PreviousConnections);
             if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             writer.WriteAdditionalData(AdditionalData);
         }

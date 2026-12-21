@@ -8,7 +8,7 @@ using System;
 namespace Soenneker.Slack.OpenApiClient.Models
 {
     /// <summary>
-    /// Composed type wrapper for classes <see cref="global::Soenneker.Slack.OpenApiClient.Models.AdminAppsApproveArgumentsAnyOf1"/>, <see cref="global::Soenneker.Slack.OpenApiClient.Models.AdminAppsApproveArgumentsAnyOf2"/>, <see cref="global::Soenneker.Slack.OpenApiClient.Models.AdminAppsApproveArgumentsAnyOf3"/>, <see cref="global::Soenneker.Slack.OpenApiClient.Models.AdminAppsApproveArgumentsAnyOf4"/>
+    /// Composed type wrapper for classes <see cref="global::Soenneker.Slack.OpenApiClient.Models.AdminAppsApproveArgumentsMember1"/>, <see cref="global::Soenneker.Slack.OpenApiClient.Models.AdminAppsApproveArgumentsMember2"/>, <see cref="global::Soenneker.Slack.OpenApiClient.Models.AdminAppsApproveArgumentsMember3"/>, <see cref="global::Soenneker.Slack.OpenApiClient.Models.AdminAppsApproveArgumentsMember4"/>
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public partial class AdminAppsApproveArguments : IComposedTypeWrapper, IParsable
@@ -18,37 +18,37 @@ namespace Soenneker.Slack.OpenApiClient.Models
         public global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode UnrecognizedValue { get; set; } = null!;
         public global::System.Collections.Generic.IDictionary<string, object> AdditionalData { get; set; } = new global::System.Collections.Generic.Dictionary<string, object>();
 
-        /// <summary>Composed type representation for type <see cref="global::Soenneker.Slack.OpenApiClient.Models.AdminAppsApproveArgumentsAnyOf1"/></summary>
+        /// <summary>Composed type representation for type <see cref="global::Soenneker.Slack.OpenApiClient.Models.AdminAppsApproveArgumentsMember1"/></summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Soenneker.Slack.OpenApiClient.Models.AdminAppsApproveArgumentsAnyOf1? AdminAppsApproveArgumentsAnyOf1 { get; set; }
+        public global::Soenneker.Slack.OpenApiClient.Models.AdminAppsApproveArgumentsMember1? AdminAppsApproveArgumentsMember1 { get; set; }
 #nullable restore
 #else
-        public global::Soenneker.Slack.OpenApiClient.Models.AdminAppsApproveArgumentsAnyOf1 AdminAppsApproveArgumentsAnyOf1 { get; set; }
+        public global::Soenneker.Slack.OpenApiClient.Models.AdminAppsApproveArgumentsMember1 AdminAppsApproveArgumentsMember1 { get; set; }
 #endif
-        /// <summary>Composed type representation for type <see cref="global::Soenneker.Slack.OpenApiClient.Models.AdminAppsApproveArgumentsAnyOf2"/></summary>
+        /// <summary>Composed type representation for type <see cref="global::Soenneker.Slack.OpenApiClient.Models.AdminAppsApproveArgumentsMember2"/></summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Soenneker.Slack.OpenApiClient.Models.AdminAppsApproveArgumentsAnyOf2? AdminAppsApproveArgumentsAnyOf2 { get; set; }
+        public global::Soenneker.Slack.OpenApiClient.Models.AdminAppsApproveArgumentsMember2? AdminAppsApproveArgumentsMember2 { get; set; }
 #nullable restore
 #else
-        public global::Soenneker.Slack.OpenApiClient.Models.AdminAppsApproveArgumentsAnyOf2 AdminAppsApproveArgumentsAnyOf2 { get; set; }
+        public global::Soenneker.Slack.OpenApiClient.Models.AdminAppsApproveArgumentsMember2 AdminAppsApproveArgumentsMember2 { get; set; }
 #endif
-        /// <summary>Composed type representation for type <see cref="global::Soenneker.Slack.OpenApiClient.Models.AdminAppsApproveArgumentsAnyOf3"/></summary>
+        /// <summary>Composed type representation for type <see cref="global::Soenneker.Slack.OpenApiClient.Models.AdminAppsApproveArgumentsMember3"/></summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Soenneker.Slack.OpenApiClient.Models.AdminAppsApproveArgumentsAnyOf3? AdminAppsApproveArgumentsAnyOf3 { get; set; }
+        public global::Soenneker.Slack.OpenApiClient.Models.AdminAppsApproveArgumentsMember3? AdminAppsApproveArgumentsMember3 { get; set; }
 #nullable restore
 #else
-        public global::Soenneker.Slack.OpenApiClient.Models.AdminAppsApproveArgumentsAnyOf3 AdminAppsApproveArgumentsAnyOf3 { get; set; }
+        public global::Soenneker.Slack.OpenApiClient.Models.AdminAppsApproveArgumentsMember3 AdminAppsApproveArgumentsMember3 { get; set; }
 #endif
-        /// <summary>Composed type representation for type <see cref="global::Soenneker.Slack.OpenApiClient.Models.AdminAppsApproveArgumentsAnyOf4"/></summary>
+        /// <summary>Composed type representation for type <see cref="global::Soenneker.Slack.OpenApiClient.Models.AdminAppsApproveArgumentsMember4"/></summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Soenneker.Slack.OpenApiClient.Models.AdminAppsApproveArgumentsAnyOf4? AdminAppsApproveArgumentsAnyOf4 { get; set; }
+        public global::Soenneker.Slack.OpenApiClient.Models.AdminAppsApproveArgumentsMember4? AdminAppsApproveArgumentsMember4 { get; set; }
 #nullable restore
 #else
-        public global::Soenneker.Slack.OpenApiClient.Models.AdminAppsApproveArgumentsAnyOf4 AdminAppsApproveArgumentsAnyOf4 { get; set; }
+        public global::Soenneker.Slack.OpenApiClient.Models.AdminAppsApproveArgumentsMember4 AdminAppsApproveArgumentsMember4 { get; set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
@@ -65,22 +65,21 @@ namespace Soenneker.Slack.OpenApiClient.Models
             
             
             var unionPayload = parseNode.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue);
-            var unionBranchMatches = unionPayload is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject ? new bool?[] { global::Soenneker.OpenApi.Generated.OpenApiUnionMatchers.MatchSchema1361(unionPayload), global::Soenneker.OpenApi.Generated.OpenApiUnionMatchers.MatchSchema1365(unionPayload), global::Soenneker.OpenApi.Generated.OpenApiUnionMatchers.MatchSchema1369(unionPayload), global::Soenneker.OpenApi.Generated.OpenApiUnionMatchers.MatchSchema1373(unionPayload) } : null;
-            bool? matchesUnionBranch0 = unionPayload is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject ? unionBranchMatches![0] : (bool?)false;
-            bool? matchesUnionBranch1 = unionPayload is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject ? unionBranchMatches![1] : (bool?)false;
-            bool? matchesUnionBranch2 = unionPayload is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject ? unionBranchMatches![2] : (bool?)false;
-            bool? matchesUnionBranch3 = unionPayload is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject ? unionBranchMatches![3] : (bool?)false;
+            bool? matchesUnionBranch0 = unionPayload is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject ? (bool?)null : (bool?)false;
+            bool? matchesUnionBranch1 = unionPayload is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject ? (bool?)null : (bool?)false;
+            bool? matchesUnionBranch2 = unionPayload is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject ? (bool?)null : (bool?)false;
+            bool? matchesUnionBranch3 = unionPayload is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject ? (bool?)null : (bool?)false;
             int matchingUnionBranches = 0;
             if (matchesUnionBranch0 != false) matchingUnionBranches++;
             if (matchesUnionBranch1 != false) matchingUnionBranches++;
             if (matchesUnionBranch2 != false) matchingUnionBranches++;
             if (matchesUnionBranch3 != false) matchingUnionBranches++;
-            bool noSelectedUnionBranch = result.AdminAppsApproveArgumentsAnyOf1 == null && result.AdminAppsApproveArgumentsAnyOf2 == null && result.AdminAppsApproveArgumentsAnyOf3 == null && result.AdminAppsApproveArgumentsAnyOf4 == null;
-            if (noSelectedUnionBranch && matchesUnionBranch0 == true && matchingUnionBranches == 1) result.AdminAppsApproveArgumentsAnyOf1 = global::Soenneker.OpenApi.Generated.OpenApiNullTracking.Capture(new global::Soenneker.Slack.OpenApiClient.Models.AdminAppsApproveArgumentsAnyOf1(), parseNode);
-            if (noSelectedUnionBranch && matchesUnionBranch1 == true && matchingUnionBranches == 1) result.AdminAppsApproveArgumentsAnyOf2 = global::Soenneker.OpenApi.Generated.OpenApiNullTracking.Capture(new global::Soenneker.Slack.OpenApiClient.Models.AdminAppsApproveArgumentsAnyOf2(), parseNode);
-            if (noSelectedUnionBranch && matchesUnionBranch2 == true && matchingUnionBranches == 1) result.AdminAppsApproveArgumentsAnyOf3 = global::Soenneker.OpenApi.Generated.OpenApiNullTracking.Capture(new global::Soenneker.Slack.OpenApiClient.Models.AdminAppsApproveArgumentsAnyOf3(), parseNode);
-            if (noSelectedUnionBranch && matchesUnionBranch3 == true && matchingUnionBranches == 1) result.AdminAppsApproveArgumentsAnyOf4 = global::Soenneker.OpenApi.Generated.OpenApiNullTracking.Capture(new global::Soenneker.Slack.OpenApiClient.Models.AdminAppsApproveArgumentsAnyOf4(), parseNode);
-            if (result.AdminAppsApproveArgumentsAnyOf1 == null && result.AdminAppsApproveArgumentsAnyOf2 == null && result.AdminAppsApproveArgumentsAnyOf3 == null && result.AdminAppsApproveArgumentsAnyOf4 == null) result.UnrecognizedValue = unionPayload;
+            bool noSelectedUnionBranch = result.AdminAppsApproveArgumentsMember1 == null && result.AdminAppsApproveArgumentsMember2 == null && result.AdminAppsApproveArgumentsMember3 == null && result.AdminAppsApproveArgumentsMember4 == null;
+            if (noSelectedUnionBranch && matchesUnionBranch0 == true && matchingUnionBranches == 1) result.AdminAppsApproveArgumentsMember1 = global::Soenneker.OpenApi.Generated.OpenApiNullTracking.Capture(new global::Soenneker.Slack.OpenApiClient.Models.AdminAppsApproveArgumentsMember1(), parseNode);
+            if (noSelectedUnionBranch && matchesUnionBranch1 == true && matchingUnionBranches == 1) result.AdminAppsApproveArgumentsMember2 = global::Soenneker.OpenApi.Generated.OpenApiNullTracking.Capture(new global::Soenneker.Slack.OpenApiClient.Models.AdminAppsApproveArgumentsMember2(), parseNode);
+            if (noSelectedUnionBranch && matchesUnionBranch2 == true && matchingUnionBranches == 1) result.AdminAppsApproveArgumentsMember3 = global::Soenneker.OpenApi.Generated.OpenApiNullTracking.Capture(new global::Soenneker.Slack.OpenApiClient.Models.AdminAppsApproveArgumentsMember3(), parseNode);
+            if (noSelectedUnionBranch && matchesUnionBranch3 == true && matchingUnionBranches == 1) result.AdminAppsApproveArgumentsMember4 = global::Soenneker.OpenApi.Generated.OpenApiNullTracking.Capture(new global::Soenneker.Slack.OpenApiClient.Models.AdminAppsApproveArgumentsMember4(), parseNode);
+            if (result.AdminAppsApproveArgumentsMember1 == null && result.AdminAppsApproveArgumentsMember2 == null && result.AdminAppsApproveArgumentsMember3 == null && result.AdminAppsApproveArgumentsMember4 == null) result.UnrecognizedValue = unionPayload;
 return result;
         }
         /// <summary>
@@ -91,9 +90,9 @@ return result;
         {
             if (UnrecognizedValue is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject rawFields) { var fields = new global::System.Collections.Generic.Dictionary<string, global::System.Action<IParseNode>>(); foreach (var entry in rawFields.GetValue()) fields[entry.Key] = _ => { }; return fields; }
 
-            if(AdminAppsApproveArgumentsAnyOf1 != null || AdminAppsApproveArgumentsAnyOf2 != null || AdminAppsApproveArgumentsAnyOf3 != null || AdminAppsApproveArgumentsAnyOf4 != null)
+            if(AdminAppsApproveArgumentsMember1 != null || AdminAppsApproveArgumentsMember2 != null || AdminAppsApproveArgumentsMember3 != null || AdminAppsApproveArgumentsMember4 != null)
             {
-                return ParseNodeHelper.MergeDeserializersForIntersectionWrapper(AdminAppsApproveArgumentsAnyOf1, AdminAppsApproveArgumentsAnyOf2, AdminAppsApproveArgumentsAnyOf3, AdminAppsApproveArgumentsAnyOf4);
+                return ParseNodeHelper.MergeDeserializersForIntersectionWrapper(AdminAppsApproveArgumentsMember1, AdminAppsApproveArgumentsMember2, AdminAppsApproveArgumentsMember3, AdminAppsApproveArgumentsMember4);
             }
             return new Dictionary<string, Action<IParseNode>>();
         }
@@ -104,19 +103,19 @@ return result;
         public virtual void Serialize(ISerializationWriter writer)
         {
             if (global::System.Object.ReferenceEquals(writer, null)) throw new global::System.ArgumentNullException(nameof(writer));
-            if (AdminAppsApproveArgumentsAnyOf1 == null && AdminAppsApproveArgumentsAnyOf2 == null && AdminAppsApproveArgumentsAnyOf3 == null && AdminAppsApproveArgumentsAnyOf4 == null) { if (UnrecognizedValue is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject rawObject) writer.WriteObjectValue(null, new global::Soenneker.OpenApi.Generated.OpenApiUnionAdditionalData(AdditionalData, rawObject)); else if (UnrecognizedValue != null) writer.WriteObjectValue(null, UnrecognizedValue); else if (AdditionalData.Count > 0) writer.WriteObjectValue(null, new global::Soenneker.OpenApi.Generated.OpenApiUnionAdditionalData(AdditionalData)); else writer.WriteNullValue(null); return; }
+            if (AdminAppsApproveArgumentsMember1 == null && AdminAppsApproveArgumentsMember2 == null && AdminAppsApproveArgumentsMember3 == null && AdminAppsApproveArgumentsMember4 == null) { if (UnrecognizedValue is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject rawObject) writer.WriteObjectValue(null, new global::Soenneker.OpenApi.Generated.OpenApiUnionAdditionalData(AdditionalData, rawObject)); else if (UnrecognizedValue != null) writer.WriteObjectValue(null, UnrecognizedValue); else if (AdditionalData.Count > 0) writer.WriteObjectValue(null, new global::Soenneker.OpenApi.Generated.OpenApiUnionAdditionalData(AdditionalData)); else writer.WriteNullValue(null); return; }
             int selectedUnionBranches = 0;
-            if (AdminAppsApproveArgumentsAnyOf1 != null) selectedUnionBranches++;
-            if (AdminAppsApproveArgumentsAnyOf2 != null) selectedUnionBranches++;
-            if (AdminAppsApproveArgumentsAnyOf3 != null) selectedUnionBranches++;
-            if (AdminAppsApproveArgumentsAnyOf4 != null) selectedUnionBranches++;
-            if (AdminAppsApproveArgumentsAnyOf1 != null && selectedUnionBranches == 1) { if (AdminAppsApproveArgumentsAnyOf1 is global::Microsoft.Kiota.Abstractions.Serialization.IAdditionalDataHolder selectedData) foreach (var entry in AdditionalData) selectedData.AdditionalData[entry.Key] = entry.Value; writer.WriteObjectValue(null, AdminAppsApproveArgumentsAnyOf1); return; }
-            if (AdminAppsApproveArgumentsAnyOf2 != null && selectedUnionBranches == 1) { if (AdminAppsApproveArgumentsAnyOf2 is global::Microsoft.Kiota.Abstractions.Serialization.IAdditionalDataHolder selectedData) foreach (var entry in AdditionalData) selectedData.AdditionalData[entry.Key] = entry.Value; writer.WriteObjectValue(null, AdminAppsApproveArgumentsAnyOf2); return; }
-            if (AdminAppsApproveArgumentsAnyOf3 != null && selectedUnionBranches == 1) { if (AdminAppsApproveArgumentsAnyOf3 is global::Microsoft.Kiota.Abstractions.Serialization.IAdditionalDataHolder selectedData) foreach (var entry in AdditionalData) selectedData.AdditionalData[entry.Key] = entry.Value; writer.WriteObjectValue(null, AdminAppsApproveArgumentsAnyOf3); return; }
-            if (AdminAppsApproveArgumentsAnyOf4 != null && selectedUnionBranches == 1) { if (AdminAppsApproveArgumentsAnyOf4 is global::Microsoft.Kiota.Abstractions.Serialization.IAdditionalDataHolder selectedData) foreach (var entry in AdditionalData) selectedData.AdditionalData[entry.Key] = entry.Value; writer.WriteObjectValue(null, AdminAppsApproveArgumentsAnyOf4); return; }
+            if (AdminAppsApproveArgumentsMember1 != null) selectedUnionBranches++;
+            if (AdminAppsApproveArgumentsMember2 != null) selectedUnionBranches++;
+            if (AdminAppsApproveArgumentsMember3 != null) selectedUnionBranches++;
+            if (AdminAppsApproveArgumentsMember4 != null) selectedUnionBranches++;
+            if (AdminAppsApproveArgumentsMember1 != null && selectedUnionBranches == 1) { if (AdminAppsApproveArgumentsMember1 is global::Microsoft.Kiota.Abstractions.Serialization.IAdditionalDataHolder selectedData) foreach (var entry in AdditionalData) selectedData.AdditionalData[entry.Key] = entry.Value; writer.WriteObjectValue(null, AdminAppsApproveArgumentsMember1); return; }
+            if (AdminAppsApproveArgumentsMember2 != null && selectedUnionBranches == 1) { if (AdminAppsApproveArgumentsMember2 is global::Microsoft.Kiota.Abstractions.Serialization.IAdditionalDataHolder selectedData) foreach (var entry in AdditionalData) selectedData.AdditionalData[entry.Key] = entry.Value; writer.WriteObjectValue(null, AdminAppsApproveArgumentsMember2); return; }
+            if (AdminAppsApproveArgumentsMember3 != null && selectedUnionBranches == 1) { if (AdminAppsApproveArgumentsMember3 is global::Microsoft.Kiota.Abstractions.Serialization.IAdditionalDataHolder selectedData) foreach (var entry in AdditionalData) selectedData.AdditionalData[entry.Key] = entry.Value; writer.WriteObjectValue(null, AdminAppsApproveArgumentsMember3); return; }
+            if (AdminAppsApproveArgumentsMember4 != null && selectedUnionBranches == 1) { if (AdminAppsApproveArgumentsMember4 is global::Microsoft.Kiota.Abstractions.Serialization.IAdditionalDataHolder selectedData) foreach (var entry in AdditionalData) selectedData.AdditionalData[entry.Key] = entry.Value; writer.WriteObjectValue(null, AdminAppsApproveArgumentsMember4); return; }
 
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteObjectValue<global::Soenneker.Slack.OpenApiClient.Models.AdminAppsApproveArgumentsAnyOf1>(null, AdminAppsApproveArgumentsAnyOf1, AdminAppsApproveArgumentsAnyOf2, AdminAppsApproveArgumentsAnyOf3, AdminAppsApproveArgumentsAnyOf4);
+            writer.WriteObjectValue<global::Soenneker.Slack.OpenApiClient.Models.AdminAppsApproveArgumentsMember1>(null, AdminAppsApproveArgumentsMember1, AdminAppsApproveArgumentsMember2, AdminAppsApproveArgumentsMember3, AdminAppsApproveArgumentsMember4);
         }
     }
 }

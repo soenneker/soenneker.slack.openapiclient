@@ -8,7 +8,7 @@ using System;
 namespace Soenneker.Slack.OpenApiClient.Models
 {
     /// <summary>
-    /// Object representing message metadata, entity and/or event data to attach to a Slack message.Provide &apos;entities&apos; to set work object entity metadata.Provide &apos;event_type&apos; and &apos;event_payload&apos; to set event metadata.
+    /// JSON object with event_type and event_payload fields. You can also provide Work Object entitymetadata using this parameter. Metadata you post to Slack is accessible to any app or user who is a member of thatworkspace.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public partial class ChatPostMessageMetadataMetadata : IAdditionalDataHolder, IParsable

@@ -19,12 +19,12 @@ namespace Soenneker.Slack.OpenApiClient.Models
         {
             if (parseNode.GetChildNode("code") is null) { _explicitNullValueCode = default!; _explicitNullProperties?.Remove("code"); }
             else if (parseNode.GetChildNode("code") is { } nullNodeCode && nullNodeCode.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Code = null;
-            if (parseNode.GetChildNode("constraint") is null) { _explicitNullValueConstraint = default!; _explicitNullProperties?.Remove("constraint"); }
-            else if (parseNode.GetChildNode("constraint") is { } nullNodeConstraint && nullNodeConstraint.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Constraint = null;
             if (parseNode.GetChildNode("message") is null) { _explicitNullValueMessage = default!; _explicitNullProperties?.Remove("message"); }
             else if (parseNode.GetChildNode("message") is { } nullNodeMessage && nullNodeMessage.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Message = null;
             if (parseNode.GetChildNode("pointer") is null) { _explicitNullValuePointer = default!; _explicitNullProperties?.Remove("pointer"); }
             else if (parseNode.GetChildNode("pointer") is { } nullNodePointer && nullNodePointer.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Pointer = null;
+            if (parseNode.GetChildNode("related_component") is null) { _explicitNullValueRelatedComponent = default!; _explicitNullProperties?.Remove("related_component"); }
+            else if (parseNode.GetChildNode("related_component") is { } nullNodeRelatedComponent && nullNodeRelatedComponent.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) RelatedComponent = null;
         }
 
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
@@ -38,16 +38,6 @@ namespace Soenneker.Slack.OpenApiClient.Models
 #else
         public string Code { get => _explicitNullValueCode; set { _explicitNullValueCode = value; AdditionalData?.Remove("code"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("code"); else _explicitNullProperties?.Remove("code"); } }
         private string _explicitNullValueCode = default!;
-#endif
-        /// <summary>The constraint property</summary>
-#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
-#nullable enable
-        public global::Soenneker.Slack.OpenApiClient.Models.Constraint? Constraint { get => _explicitNullValueConstraint; set { _explicitNullValueConstraint = value; AdditionalData?.Remove("constraint"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("constraint"); else _explicitNullProperties?.Remove("constraint"); } }
-        private global::Soenneker.Slack.OpenApiClient.Models.Constraint? _explicitNullValueConstraint = default!;
-#nullable restore
-#else
-        public global::Soenneker.Slack.OpenApiClient.Models.Constraint Constraint { get => _explicitNullValueConstraint; set { _explicitNullValueConstraint = value; AdditionalData?.Remove("constraint"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("constraint"); else _explicitNullProperties?.Remove("constraint"); } }
-        private global::Soenneker.Slack.OpenApiClient.Models.Constraint _explicitNullValueConstraint = default!;
 #endif
         /// <summary>The message property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -68,6 +58,16 @@ namespace Soenneker.Slack.OpenApiClient.Models
 #else
         public string Pointer { get => _explicitNullValuePointer; set { _explicitNullValuePointer = value; AdditionalData?.Remove("pointer"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("pointer"); else _explicitNullProperties?.Remove("pointer"); } }
         private string _explicitNullValuePointer = default!;
+#endif
+        /// <summary>The related_component property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? RelatedComponent { get => _explicitNullValueRelatedComponent; set { _explicitNullValueRelatedComponent = value; AdditionalData?.Remove("related_component"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("related_component"); else _explicitNullProperties?.Remove("related_component"); } }
+        private string? _explicitNullValueRelatedComponent = default!;
+#nullable restore
+#else
+        public string RelatedComponent { get => _explicitNullValueRelatedComponent; set { _explicitNullValueRelatedComponent = value; AdditionalData?.Remove("related_component"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("related_component"); else _explicitNullProperties?.Remove("related_component"); } }
+        private string _explicitNullValueRelatedComponent = default!;
 #endif
         /// <summary>
         /// Instantiates a new <see cref="global::Soenneker.Slack.OpenApiClient.Models.Error3"/> and sets the default values.
@@ -95,9 +95,9 @@ namespace Soenneker.Slack.OpenApiClient.Models
             return new Dictionary<string, Action<IParseNode>>(4)
             {
                 { "code", n => { Code = n.GetStringValue(); } },
-                { "constraint", n => { Constraint = n.GetObjectValue<global::Soenneker.Slack.OpenApiClient.Models.Constraint>(global::Soenneker.Slack.OpenApiClient.Models.Constraint.CreateFromDiscriminatorValue); } },
                 { "message", n => { Message = n.GetStringValue(); } },
                 { "pointer", n => { Pointer = n.GetStringValue(); } },
+                { "related_component", n => { RelatedComponent = n.GetStringValue(); } },
             };
         }
         /// <summary>
@@ -108,9 +108,9 @@ namespace Soenneker.Slack.OpenApiClient.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteStringValue("code", Code);
-            writer.WriteObjectValue<global::Soenneker.Slack.OpenApiClient.Models.Constraint>("constraint", Constraint);
             writer.WriteStringValue("message", Message);
             writer.WriteStringValue("pointer", Pointer);
+            writer.WriteStringValue("related_component", RelatedComponent);
             if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             writer.WriteAdditionalData(AdditionalData);
         }

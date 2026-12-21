@@ -65,7 +65,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
         public string Ts { get => _explicitNullValueTs; set { _explicitNullValueTs = value; AdditionalData?.Remove("ts"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("ts"); else _explicitNullProperties?.Remove("ts"); } }
         private string _explicitNullValueTs = default!;
 #endif
-        /// <summary>Provide a JSON based array of structured blocks presented as URL-encoded string to send as anephemeral message to the user as invitation to authenticate further and enable full unfurling behavior.</summary>
+        /// <summary>Provide a JSON based array of structured blocks to send as an ephemeral message to the user asinvitation to authenticate further and enable full unfurling behavior</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public List<global::Soenneker.Slack.OpenApiClient.Models.ChatUnfurlArgumentsAllOf1UserAuthBlocksItem>? UserAuthBlocks { get => _explicitNullValueUserAuthBlocks; set { _explicitNullValueUserAuthBlocks = value; AdditionalData?.Remove("user_auth_blocks"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("user_auth_blocks"); else _explicitNullProperties?.Remove("user_auth_blocks"); } }
@@ -75,7 +75,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
         public List<global::Soenneker.Slack.OpenApiClient.Models.ChatUnfurlArgumentsAllOf1UserAuthBlocksItem> UserAuthBlocks { get => _explicitNullValueUserAuthBlocks; set { _explicitNullValueUserAuthBlocks = value; AdditionalData?.Remove("user_auth_blocks"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("user_auth_blocks"); else _explicitNullProperties?.Remove("user_auth_blocks"); } }
         private List<global::Soenneker.Slack.OpenApiClient.Models.ChatUnfurlArgumentsAllOf1UserAuthBlocksItem> _explicitNullValueUserAuthBlocks = default!;
 #endif
-        /// <summary>Provide a simply-formatted string to send as an ephemeral message to the user as invitation toauthenticate further and enable full unfurling behavior. Provides two buttons, Not now or Never ask me again.</summary>
+        /// <summary>Provide a simply-formatted string to send as an ephemeral message to the user as invitation toauthenticate further and enable full unfurling behavior. Provides two buttons, `Not now` or `Never ask me again`.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? UserAuthMessage { get => _explicitNullValueUserAuthMessage; set { _explicitNullValueUserAuthMessage = value; AdditionalData?.Remove("user_auth_message"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("user_auth_message"); else _explicitNullProperties?.Remove("user_auth_message"); } }

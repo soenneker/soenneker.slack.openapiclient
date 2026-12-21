@@ -7,13 +7,13 @@ namespace Soenneker.Slack.OpenApiClient.Models
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public enum ManifestShortcutType
     {
-        [EnumMember(Value = "global")]
-        #pragma warning disable CS1591
-        Global,
-        #pragma warning restore CS1591
         [EnumMember(Value = "message")]
         #pragma warning disable CS1591
         Message,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "global")]
+        #pragma warning disable CS1591
+        Global,
         #pragma warning restore CS1591
     }
 }

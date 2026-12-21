@@ -39,6 +39,8 @@ namespace Soenneker.Slack.OpenApiClient.Models
             else if (parseNode.GetChildNode("is_mcp_enabled") is { } nullNodeIsMcpEnabled && nullNodeIsMcpEnabled.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) IsMcpEnabled = null;
             if (parseNode.GetChildNode("long_description") is null) { _explicitNullValueLongDescription = default!; _explicitNullProperties?.Remove("long_description"); }
             else if (parseNode.GetChildNode("long_description") is { } nullNodeLongDescription && nullNodeLongDescription.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) LongDescription = null;
+            if (parseNode.GetChildNode("managed_app_settings") is null) { _explicitNullValueManagedAppSettings = default!; _explicitNullProperties?.Remove("managed_app_settings"); }
+            else if (parseNode.GetChildNode("managed_app_settings") is { } nullNodeManagedAppSettings && nullNodeManagedAppSettings.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ManagedAppSettings = null;
             if (parseNode.GetChildNode("org_deploy_enabled") is null) { _explicitNullValueOrgDeployEnabled = default!; _explicitNullProperties?.Remove("org_deploy_enabled"); }
             else if (parseNode.GetChildNode("org_deploy_enabled") is { } nullNodeOrgDeployEnabled && nullNodeOrgDeployEnabled.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) OrgDeployEnabled = null;
             if (parseNode.GetChildNode("siws_links") is null) { _explicitNullValueSiwsLinks = default!; _explicitNullProperties?.Remove("siws_links"); }
@@ -140,6 +142,16 @@ namespace Soenneker.Slack.OpenApiClient.Models
         public string LongDescription { get => _explicitNullValueLongDescription; set { _explicitNullValueLongDescription = value; AdditionalData?.Remove("long_description"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("long_description"); else _explicitNullProperties?.Remove("long_description"); } }
         private string _explicitNullValueLongDescription = default!;
 #endif
+        /// <summary>The managed_app_settings property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public global::Soenneker.Slack.OpenApiClient.Models.ManagedAppSettings? ManagedAppSettings { get => _explicitNullValueManagedAppSettings; set { _explicitNullValueManagedAppSettings = value; AdditionalData?.Remove("managed_app_settings"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("managed_app_settings"); else _explicitNullProperties?.Remove("managed_app_settings"); } }
+        private global::Soenneker.Slack.OpenApiClient.Models.ManagedAppSettings? _explicitNullValueManagedAppSettings = default!;
+#nullable restore
+#else
+        public global::Soenneker.Slack.OpenApiClient.Models.ManagedAppSettings ManagedAppSettings { get => _explicitNullValueManagedAppSettings; set { _explicitNullValueManagedAppSettings = value; AdditionalData?.Remove("managed_app_settings"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("managed_app_settings"); else _explicitNullProperties?.Remove("managed_app_settings"); } }
+        private global::Soenneker.Slack.OpenApiClient.Models.ManagedAppSettings _explicitNullValueManagedAppSettings = default!;
+#endif
         /// <summary>The org_deploy_enabled property</summary>
         public bool? OrgDeployEnabled { get => _explicitNullValueOrgDeployEnabled; set { _explicitNullValueOrgDeployEnabled = value; AdditionalData?.Remove("org_deploy_enabled"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("org_deploy_enabled"); else _explicitNullProperties?.Remove("org_deploy_enabled"); } }
         private bool? _explicitNullValueOrgDeployEnabled = default!;
@@ -182,7 +194,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(15)
+            return new Dictionary<string, Action<IParseNode>>(16)
             {
                 { "allowed_ip_address_ranges", n => { AllowedIpAddressRanges = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "app_level_token_rotation_enabled", n => { AppLevelTokenRotationEnabled = n.GetBoolValue(); } },
@@ -195,6 +207,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
                 { "is_hosted", n => { IsHosted = n.GetBoolValue(); } },
                 { "is_mcp_enabled", n => { IsMcpEnabled = n.GetBoolValue(); } },
                 { "long_description", n => { LongDescription = n.GetStringValue(); } },
+                { "managed_app_settings", n => { ManagedAppSettings = n.GetObjectValue<global::Soenneker.Slack.OpenApiClient.Models.ManagedAppSettings>(global::Soenneker.Slack.OpenApiClient.Models.ManagedAppSettings.CreateFromDiscriminatorValue); } },
                 { "org_deploy_enabled", n => { OrgDeployEnabled = n.GetBoolValue(); } },
                 { "siws_links", n => { SiwsLinks = n.GetObjectValue<global::Soenneker.Slack.OpenApiClient.Models.SiwsLinks>(global::Soenneker.Slack.OpenApiClient.Models.SiwsLinks.CreateFromDiscriminatorValue); } },
                 { "socket_mode_enabled", n => { SocketModeEnabled = n.GetBoolValue(); } },
@@ -219,6 +232,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
             writer.WriteBoolValue("is_hosted", IsHosted);
             writer.WriteBoolValue("is_mcp_enabled", IsMcpEnabled);
             writer.WriteStringValue("long_description", LongDescription);
+            writer.WriteObjectValue<global::Soenneker.Slack.OpenApiClient.Models.ManagedAppSettings>("managed_app_settings", ManagedAppSettings);
             writer.WriteBoolValue("org_deploy_enabled", OrgDeployEnabled);
             writer.WriteObjectValue<global::Soenneker.Slack.OpenApiClient.Models.SiwsLinks>("siws_links", SiwsLinks);
             writer.WriteBoolValue("socket_mode_enabled", SocketModeEnabled);

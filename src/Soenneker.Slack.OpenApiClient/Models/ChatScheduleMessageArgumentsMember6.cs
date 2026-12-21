@@ -84,7 +84,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
         /// <summary>Change how messages are treated. Defaults to `none`.[Formatting: Automatic parsing](https://docs.slack.dev/messaging/formatting-message-text).</summary>
         public global::Soenneker.Slack.OpenApiClient.Models.ChatPostEphemeralArgumentsParse? Parse { get => _explicitNullValueParse; set { _explicitNullValueParse = value; AdditionalData?.Remove("parse"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("parse"); else _explicitNullProperties?.Remove("parse"); } }
         private global::Soenneker.Slack.OpenApiClient.Models.ChatPostEphemeralArgumentsParse? _explicitNullValueParse = default!;
-        /// <summary>Unix EPOCH timestamp of time in future to send the message.</summary>
+        /// <summary>Unix timestamp representing the future time the message should post to Slack.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public global::Soenneker.Slack.OpenApiClient.Models.ChatScheduleMessageArgumentsMember6.ChatScheduleMessageArgumentsMember6_post_at? PostAt { get => _explicitNullValuePostAt; set { _explicitNullValuePostAt = value; AdditionalData?.Remove("post_at"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("post_at"); else _explicitNullProperties?.Remove("post_at"); } }

@@ -17,10 +17,14 @@ namespace Soenneker.Slack.OpenApiClient.Models
 
         public virtual void CaptureExplicitNulls(global::Microsoft.Kiota.Abstractions.Serialization.IParseNode parseNode)
         {
+            if (parseNode.GetChildNode("additional_channels") is null) { _explicitNullValueAdditionalChannels = default!; _explicitNullProperties?.Remove("additional_channels"); }
+            else if (parseNode.GetChildNode("additional_channels") is { } nullNodeAdditionalChannels && nullNodeAdditionalChannels.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) AdditionalChannels = null;
             if (parseNode.GetChildNode("channels") is null) { _explicitNullValueChannels = default!; _explicitNullProperties?.Remove("channels"); }
             else if (parseNode.GetChildNode("channels") is { } nullNodeChannels && nullNodeChannels.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Channels = null;
             if (parseNode.GetChildNode("description") is null) { _explicitNullValueDescription = default!; _explicitNullProperties?.Remove("description"); }
             else if (parseNode.GetChildNode("description") is { } nullNodeDescription && nullNodeDescription.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Description = null;
+            if (parseNode.GetChildNode("enable_section") is null) { _explicitNullValueEnableSection = default!; _explicitNullProperties?.Remove("enable_section"); }
+            else if (parseNode.GetChildNode("enable_section") is { } nullNodeEnableSection && nullNodeEnableSection.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) EnableSection = null;
             if (parseNode.GetChildNode("handle") is null) { _explicitNullValueHandle = default!; _explicitNullProperties?.Remove("handle"); }
             else if (parseNode.GetChildNode("handle") is { } nullNodeHandle && nullNodeHandle.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Handle = null;
             if (parseNode.GetChildNode("include_count") is null) { _explicitNullValueIncludeCount = default!; _explicitNullProperties?.Remove("include_count"); }
@@ -33,6 +37,16 @@ namespace Soenneker.Slack.OpenApiClient.Models
             else if (parseNode.GetChildNode("token") is { } nullNodeToken && nullNodeToken.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Token = null;
         }
 
+        /// <summary>A comma separated string of encoded channel IDs for which the User Group can custom add usergroupmembers too.</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? AdditionalChannels { get => _explicitNullValueAdditionalChannels; set { _explicitNullValueAdditionalChannels = value; AdditionalData?.Remove("additional_channels"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("additional_channels"); else _explicitNullProperties?.Remove("additional_channels"); } }
+        private string? _explicitNullValueAdditionalChannels = default!;
+#nullable restore
+#else
+        public string AdditionalChannels { get => _explicitNullValueAdditionalChannels; set { _explicitNullValueAdditionalChannels = value; AdditionalData?.Remove("additional_channels"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("additional_channels"); else _explicitNullProperties?.Remove("additional_channels"); } }
+        private string _explicitNullValueAdditionalChannels = default!;
+#endif
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
         /// <summary>A comma separated string of encoded channel IDs for which the User Group uses as a default.</summary>
@@ -55,6 +69,9 @@ namespace Soenneker.Slack.OpenApiClient.Models
         public string Description { get => _explicitNullValueDescription; set { _explicitNullValueDescription = value; AdditionalData?.Remove("description"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("description"); else _explicitNullProperties?.Remove("description"); } }
         private string _explicitNullValueDescription = default!;
 #endif
+        /// <summary>Configure this user group to show as a sidebar section for all group members. Note: Only relevant ifgroup has 1 or more default channels added.</summary>
+        public bool? EnableSection { get => _explicitNullValueEnableSection; set { _explicitNullValueEnableSection = value; AdditionalData?.Remove("enable_section"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("enable_section"); else _explicitNullProperties?.Remove("enable_section"); } }
+        private bool? _explicitNullValueEnableSection = default!;
         /// <summary>A mention handle. Must be unique among channels, users and User Groups.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -121,10 +138,12 @@ namespace Soenneker.Slack.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(7)
+            return new Dictionary<string, Action<IParseNode>>(9)
             {
+                { "additional_channels", n => { AdditionalChannels = n.GetStringValue(); } },
                 { "channels", n => { Channels = n.GetStringValue(); } },
                 { "description", n => { Description = n.GetStringValue(); } },
+                { "enable_section", n => { EnableSection = n.GetBoolValue(); } },
                 { "handle", n => { Handle = n.GetStringValue(); } },
                 { "include_count", n => { IncludeCount = n.GetBoolValue(); } },
                 { "name", n => { Name = n.GetStringValue(); } },
@@ -139,8 +158,10 @@ namespace Soenneker.Slack.OpenApiClient.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
+            writer.WriteStringValue("additional_channels", AdditionalChannels);
             writer.WriteStringValue("channels", Channels);
             writer.WriteStringValue("description", Description);
+            writer.WriteBoolValue("enable_section", EnableSection);
             writer.WriteStringValue("handle", Handle);
             writer.WriteBoolValue("include_count", IncludeCount);
             writer.WriteStringValue("name", Name);

@@ -57,7 +57,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
         public string TeamId { get => _explicitNullValueTeamId; set { _explicitNullValueTeamId = value; AdditionalData?.Remove("team_id"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("team_id"); else _explicitNullProperties?.Remove("team_id"); } }
         private string _explicitNullValueTeamId = default!;
 #endif
-        /// <summary>Mix and match channel types by providing a comma-separated list of any combination of:`public_channel`, `private_channel`, `mpim` or `im`. Defaults to `public_channel`.</summary>
+        /// <summary>Mix and match channel types by providing a comma-separated list of any combination of`public_channel`, `private_channel`, `mpim`, `im`</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Types { get => _explicitNullValueTypes; set { _explicitNullValueTypes = value; AdditionalData?.Remove("types"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("types"); else _explicitNullProperties?.Remove("types"); } }

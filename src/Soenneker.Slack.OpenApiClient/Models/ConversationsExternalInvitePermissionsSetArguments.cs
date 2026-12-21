@@ -27,7 +27,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
             else if (parseNode.GetChildNode("token") is { } nullNodeToken && nullNodeToken.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Token = null;
         }
 
-        /// <summary>The type of action be taken: `upgrade` or `downgrade`.</summary>
+        /// <summary>Type of action to be taken: upgrade or downgrade</summary>
         public global::Soenneker.Slack.OpenApiClient.Models.ConversationsExternalInvitePermissionsSetArgumentsAction? Action { get => _explicitNullValueAction; set { _explicitNullValueAction = value; AdditionalData?.Remove("action"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("action"); else _explicitNullProperties?.Remove("action"); } }
         private global::Soenneker.Slack.OpenApiClient.Models.ConversationsExternalInvitePermissionsSetArgumentsAction? _explicitNullValueAction = default!;
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>

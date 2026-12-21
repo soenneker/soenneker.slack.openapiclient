@@ -8,7 +8,7 @@ using System;
 namespace Soenneker.Slack.OpenApiClient.Models
 {
     /// <summary>
-    /// Composed type wrapper for classes <see cref="global::Soenneker.Slack.OpenApiClient.Models.Broadcast"/>, <see cref="global::Soenneker.Slack.OpenApiClient.Models.Channel11"/>, <see cref="global::Soenneker.Slack.OpenApiClient.Models.Color"/>, <see cref="global::Soenneker.Slack.OpenApiClient.Models.DateObject"/>, <see cref="global::Soenneker.Slack.OpenApiClient.Models.Emoji2"/>, <see cref="global::Soenneker.Slack.OpenApiClient.Models.Link"/>, <see cref="global::Soenneker.Slack.OpenApiClient.Models.Team5"/>, <see cref="global::Soenneker.Slack.OpenApiClient.Models.Text"/>, <see cref="global::Soenneker.Slack.OpenApiClient.Models.User6"/>, <see cref="global::Soenneker.Slack.OpenApiClient.Models.Usergroup2"/>
+    /// Composed type wrapper for classes <see cref="global::Soenneker.Slack.OpenApiClient.Models.Broadcast"/>, <see cref="global::Soenneker.Slack.OpenApiClient.Models.Channel13"/>, <see cref="global::Soenneker.Slack.OpenApiClient.Models.Color"/>, <see cref="global::Soenneker.Slack.OpenApiClient.Models.DateObject"/>, <see cref="global::Soenneker.Slack.OpenApiClient.Models.Emoji2"/>, <see cref="global::Soenneker.Slack.OpenApiClient.Models.Link"/>, <see cref="global::Soenneker.Slack.OpenApiClient.Models.Team5"/>, <see cref="global::Soenneker.Slack.OpenApiClient.Models.Text"/>, <see cref="global::Soenneker.Slack.OpenApiClient.Models.User6"/>, <see cref="global::Soenneker.Slack.OpenApiClient.Models.Usergroup2"/>
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public partial class PurpleElement3Type : IComposedTypeWrapper, IParsable
@@ -20,13 +20,13 @@ namespace Soenneker.Slack.OpenApiClient.Models
 
         /// <summary>Composed type representation for type <see cref="global::Soenneker.Slack.OpenApiClient.Models.Broadcast"/></summary>
         public global::Soenneker.Slack.OpenApiClient.Models.Broadcast? Broadcast { get; set; }
-        /// <summary>Composed type representation for type <see cref="global::Soenneker.Slack.OpenApiClient.Models.Channel11"/></summary>
+        /// <summary>Composed type representation for type <see cref="global::Soenneker.Slack.OpenApiClient.Models.Channel13"/></summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Soenneker.Slack.OpenApiClient.Models.Channel11? Channel11 { get; set; }
+        public global::Soenneker.Slack.OpenApiClient.Models.Channel13? Channel13 { get; set; }
 #nullable restore
 #else
-        public global::Soenneker.Slack.OpenApiClient.Models.Channel11 Channel11 { get; set; }
+        public global::Soenneker.Slack.OpenApiClient.Models.Channel13 Channel13 { get; set; }
 #endif
         /// <summary>Composed type representation for type <see cref="global::Soenneker.Slack.OpenApiClient.Models.Color"/></summary>
         public global::Soenneker.Slack.OpenApiClient.Models.Color? Color { get; set; }
@@ -94,13 +94,13 @@ namespace Soenneker.Slack.OpenApiClient.Models
             }
             
             var unionPayload = parseNode.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue);
-            var unionBranchMatches = unionPayload is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject ? new bool?[] { global::Soenneker.OpenApi.Generated.OpenApiUnionMatchers.MatchSchema8214(unionPayload) } : null;
+            var unionBranchMatches = unionPayload is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject ? new bool?[] { global::Soenneker.OpenApi.Generated.OpenApiUnionMatchers.MatchSchema9539(unionPayload) } : null;
             bool? matchesUnionBranch0 = unionPayload is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject ? unionBranchMatches![0] : (bool?)false;
             int matchingUnionBranches = 0;
             if (matchesUnionBranch0 != false) matchingUnionBranches++;
-            bool noSelectedUnionBranch = result.Broadcast == null && result.Channel11 == null && result.Color == null && result.Date == null && result.Emoji2 == null && result.Link == null && result.Team5 == null && result.Text == null && result.User6 == null && result.Usergroup2 == null;
-            if (noSelectedUnionBranch && matchesUnionBranch0 == true && matchingUnionBranches == 1) result.Channel11 = global::Soenneker.OpenApi.Generated.OpenApiNullTracking.Capture(new global::Soenneker.Slack.OpenApiClient.Models.Channel11(), parseNode);
-            if (result.Broadcast == null && result.Channel11 == null && result.Color == null && result.Date == null && result.Emoji2 == null && result.Link == null && result.Team5 == null && result.Text == null && result.User6 == null && result.Usergroup2 == null) result.UnrecognizedValue = unionPayload;
+            bool noSelectedUnionBranch = result.Broadcast == null && result.Channel13 == null && result.Color == null && result.Date == null && result.Emoji2 == null && result.Link == null && result.Team5 == null && result.Text == null && result.User6 == null && result.Usergroup2 == null;
+            if (noSelectedUnionBranch && matchesUnionBranch0 == true && matchingUnionBranches == 1) result.Channel13 = global::Soenneker.OpenApi.Generated.OpenApiNullTracking.Capture(new global::Soenneker.Slack.OpenApiClient.Models.Channel13(), parseNode);
+            if (result.Broadcast == null && result.Channel13 == null && result.Color == null && result.Date == null && result.Emoji2 == null && result.Link == null && result.Team5 == null && result.Text == null && result.User6 == null && result.Usergroup2 == null) result.UnrecognizedValue = unionPayload;
 return result;
         }
         /// <summary>
@@ -111,9 +111,9 @@ return result;
         {
             if (UnrecognizedValue is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject rawFields) { var fields = new global::System.Collections.Generic.Dictionary<string, global::System.Action<IParseNode>>(); foreach (var entry in rawFields.GetValue()) fields[entry.Key] = _ => { }; return fields; }
 
-            if(Channel11 != null)
+            if(Channel13 != null)
             {
-                return ParseNodeHelper.MergeDeserializersForIntersectionWrapper(Channel11);
+                return ParseNodeHelper.MergeDeserializersForIntersectionWrapper(Channel13);
             }
             return new Dictionary<string, Action<IParseNode>>();
         }
@@ -124,10 +124,10 @@ return result;
         public virtual void Serialize(ISerializationWriter writer)
         {
             if (global::System.Object.ReferenceEquals(writer, null)) throw new global::System.ArgumentNullException(nameof(writer));
-            if (Broadcast == null && Channel11 == null && Color == null && Date == null && Emoji2 == null && Link == null && Team5 == null && Text == null && User6 == null && Usergroup2 == null) { if (UnrecognizedValue is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject rawObject) writer.WriteObjectValue(null, new global::Soenneker.OpenApi.Generated.OpenApiUnionAdditionalData(AdditionalData, rawObject)); else if (UnrecognizedValue != null) writer.WriteObjectValue(null, UnrecognizedValue); else if (AdditionalData.Count > 0) writer.WriteObjectValue(null, new global::Soenneker.OpenApi.Generated.OpenApiUnionAdditionalData(AdditionalData)); else writer.WriteNullValue(null); return; }
+            if (Broadcast == null && Channel13 == null && Color == null && Date == null && Emoji2 == null && Link == null && Team5 == null && Text == null && User6 == null && Usergroup2 == null) { if (UnrecognizedValue is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject rawObject) writer.WriteObjectValue(null, new global::Soenneker.OpenApi.Generated.OpenApiUnionAdditionalData(AdditionalData, rawObject)); else if (UnrecognizedValue != null) writer.WriteObjectValue(null, UnrecognizedValue); else if (AdditionalData.Count > 0) writer.WriteObjectValue(null, new global::Soenneker.OpenApi.Generated.OpenApiUnionAdditionalData(AdditionalData)); else writer.WriteNullValue(null); return; }
             int selectedUnionBranches = 0;
             if (Broadcast != null) selectedUnionBranches++;
-            if (Channel11 != null) selectedUnionBranches++;
+            if (Channel13 != null) selectedUnionBranches++;
             if (Color != null) selectedUnionBranches++;
             if (Date != null) selectedUnionBranches++;
             if (Emoji2 != null) selectedUnionBranches++;
@@ -136,7 +136,7 @@ return result;
             if (Text != null) selectedUnionBranches++;
             if (User6 != null) selectedUnionBranches++;
             if (Usergroup2 != null) selectedUnionBranches++;
-            if (Channel11 != null && selectedUnionBranches == 1) { if (Channel11 is global::Microsoft.Kiota.Abstractions.Serialization.IAdditionalDataHolder selectedData) foreach (var entry in AdditionalData) selectedData.AdditionalData[entry.Key] = entry.Value; writer.WriteObjectValue(null, Channel11); return; }
+            if (Channel13 != null && selectedUnionBranches == 1) { if (Channel13 is global::Microsoft.Kiota.Abstractions.Serialization.IAdditionalDataHolder selectedData) foreach (var entry in AdditionalData) selectedData.AdditionalData[entry.Key] = entry.Value; writer.WriteObjectValue(null, Channel13); return; }
 
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             if(Broadcast != null)
@@ -176,8 +176,8 @@ return result;
                 writer.WriteEnumValue<global::Soenneker.Slack.OpenApiClient.Models.Usergroup2>(null, Usergroup2);
             }
             else {
-                if (Channel11 is global::Microsoft.Kiota.Abstractions.Serialization.IAdditionalDataHolder unionData) foreach (var entry in AdditionalData) unionData.AdditionalData[entry.Key] = entry.Value;
-                writer.WriteObjectValue<global::Soenneker.Slack.OpenApiClient.Models.Channel11>(null, Channel11);
+                if (Channel13 is global::Microsoft.Kiota.Abstractions.Serialization.IAdditionalDataHolder unionData) foreach (var entry in AdditionalData) unionData.AdditionalData[entry.Key] = entry.Value;
+                writer.WriteObjectValue<global::Soenneker.Slack.OpenApiClient.Models.Channel13>(null, Channel13);
             }
         }
     }

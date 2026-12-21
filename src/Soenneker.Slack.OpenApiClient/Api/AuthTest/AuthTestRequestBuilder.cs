@@ -34,7 +34,7 @@ namespace Soenneker.Slack.OpenApiClient.Api.AuthTest
         {
         }
         /// <summary>
-        /// Call the auth.test method
+        /// Checks authentication &amp; identity.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Slack.OpenApiClient.Models.AuthTestResponse"/></returns>
         /// <param name="body">The request body</param>
@@ -54,7 +54,7 @@ namespace Soenneker.Slack.OpenApiClient.Api.AuthTest
             return await RequestAdapter.SendAsync<global::Soenneker.Slack.OpenApiClient.Models.AuthTestResponse>(requestInfo, global::Soenneker.Slack.OpenApiClient.Models.AuthTestResponse.CreateFromDiscriminatorValue, new global::System.Collections.Generic.Dictionary<string, global::Microsoft.Kiota.Abstractions.Serialization.ParsableFactory<global::Microsoft.Kiota.Abstractions.Serialization.IParsable>> { { "4XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue }, { "5XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue } }, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Call the auth.test method
+        /// Checks authentication &amp; identity.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>

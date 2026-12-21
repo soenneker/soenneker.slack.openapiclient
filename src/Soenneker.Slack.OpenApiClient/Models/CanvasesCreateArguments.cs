@@ -37,7 +37,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
         public string ChannelId { get => _explicitNullValueChannelId; set { _explicitNullValueChannelId = value; AdditionalData?.Remove("channel_id"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("channel_id"); else _explicitNullProperties?.Remove("channel_id"); } }
         private string _explicitNullValueChannelId = default!;
 #endif
-        /// <summary>Structure describing the type and contents of the Canvas being created.</summary>
+        /// <summary>Structure describing the type and value of the content to create. The markdown content is limitedto 1 MiB (1,048,576 characters).</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public global::Soenneker.Slack.OpenApiClient.Models.DocumentContent? DocumentContent { get => _explicitNullValueDocumentContent; set { _explicitNullValueDocumentContent = value; AdditionalData?.Remove("document_content"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("document_content"); else _explicitNullProperties?.Remove("document_content"); } }
@@ -47,7 +47,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
         public global::Soenneker.Slack.OpenApiClient.Models.DocumentContent DocumentContent { get => _explicitNullValueDocumentContent; set { _explicitNullValueDocumentContent = value; AdditionalData?.Remove("document_content"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("document_content"); else _explicitNullProperties?.Remove("document_content"); } }
         private global::Soenneker.Slack.OpenApiClient.Models.DocumentContent _explicitNullValueDocumentContent = default!;
 #endif
-        /// <summary>Title of the newly created canvas.</summary>
+        /// <summary>Title of the newly created canvas</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Title { get => _explicitNullValueTitle; set { _explicitNullValueTitle = value; AdditionalData?.Remove("title"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("title"); else _explicitNullProperties?.Remove("title"); } }

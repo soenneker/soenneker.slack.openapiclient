@@ -40,12 +40,12 @@ namespace Soenneker.Slack.OpenApiClient.Models
         /// <summary>The subteam property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Soenneker.Slack.OpenApiClient.Models.Subteam? Subteam { get => _explicitNullValueSubteam; set { _explicitNullValueSubteam = value; AdditionalData?.Remove("subteam"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("subteam"); else _explicitNullProperties?.Remove("subteam"); } }
-        private global::Soenneker.Slack.OpenApiClient.Models.Subteam? _explicitNullValueSubteam = default!;
+        public global::Soenneker.Slack.OpenApiClient.Models.Subteam4? Subteam { get => _explicitNullValueSubteam; set { _explicitNullValueSubteam = value; AdditionalData?.Remove("subteam"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("subteam"); else _explicitNullProperties?.Remove("subteam"); } }
+        private global::Soenneker.Slack.OpenApiClient.Models.Subteam4? _explicitNullValueSubteam = default!;
 #nullable restore
 #else
-        public global::Soenneker.Slack.OpenApiClient.Models.Subteam Subteam { get => _explicitNullValueSubteam; set { _explicitNullValueSubteam = value; AdditionalData?.Remove("subteam"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("subteam"); else _explicitNullProperties?.Remove("subteam"); } }
-        private global::Soenneker.Slack.OpenApiClient.Models.Subteam _explicitNullValueSubteam = default!;
+        public global::Soenneker.Slack.OpenApiClient.Models.Subteam4 Subteam { get => _explicitNullValueSubteam; set { _explicitNullValueSubteam = value; AdditionalData?.Remove("subteam"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("subteam"); else _explicitNullProperties?.Remove("subteam"); } }
+        private global::Soenneker.Slack.OpenApiClient.Models.Subteam4 _explicitNullValueSubteam = default!;
 #endif
         /// <summary>The type property</summary>
         public global::Soenneker.Slack.OpenApiClient.Models.SubteamUpdatedType? Type { get => _explicitNullValueType; set { _explicitNullValueType = value; AdditionalData?.Remove("type"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("type"); else _explicitNullProperties?.Remove("type"); } }
@@ -76,7 +76,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
             return new Dictionary<string, Action<IParseNode>>
             {
                 { "event_ts", n => { EventTs = n.GetStringValue(); } },
-                { "subteam", n => { Subteam = n.GetObjectValue<global::Soenneker.Slack.OpenApiClient.Models.Subteam>(global::Soenneker.Slack.OpenApiClient.Models.Subteam.CreateFromDiscriminatorValue); } },
+                { "subteam", n => { Subteam = n.GetObjectValue<global::Soenneker.Slack.OpenApiClient.Models.Subteam4>(global::Soenneker.Slack.OpenApiClient.Models.Subteam4.CreateFromDiscriminatorValue); } },
                 { "type", n => { var parsed = n.GetEnumValue<global::Soenneker.Slack.OpenApiClient.Models.SubteamUpdatedType>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueType = default; _explicitNullProperties?.Remove("type"); AdditionalData["type"] = unknown; } else { Type = parsed; AdditionalData.Remove("type"); } } },
             };
         }
@@ -88,7 +88,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteStringValue("event_ts", EventTs);
-            writer.WriteObjectValue<global::Soenneker.Slack.OpenApiClient.Models.Subteam>("subteam", Subteam);
+            writer.WriteObjectValue<global::Soenneker.Slack.OpenApiClient.Models.Subteam4>("subteam", Subteam);
             writer.WriteEnumValue<global::Soenneker.Slack.OpenApiClient.Models.SubteamUpdatedType>("type", Type);
             if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             writer.WriteAdditionalData(AdditionalData);

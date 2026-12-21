@@ -27,7 +27,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
 
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>The child block rendered in this layout item. Must be an allowed child block type. Therefore, thenumber of child blocks per layout block allowed is 15 (5 layout rows × 3 layout items).</summary>
+        /// <summary>The child block rendered in this layout item. Must be an allowed child block type. A layout blockcan hold at most 15 child blocks (5 layout rows × 3 layout items).</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public global::Soenneker.Slack.OpenApiClient.Models.LayoutItemBlock? Block { get => _explicitNullValueBlock; set { _explicitNullValueBlock = value; AdditionalData?.Remove("block"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("block"); else _explicitNullProperties?.Remove("block"); } }

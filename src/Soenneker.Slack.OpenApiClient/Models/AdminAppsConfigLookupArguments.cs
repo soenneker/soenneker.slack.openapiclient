@@ -19,6 +19,8 @@ namespace Soenneker.Slack.OpenApiClient.Models
         {
             if (parseNode.GetChildNode("app_ids") is null) { _explicitNullValueAppIds = default!; _explicitNullProperties?.Remove("app_ids"); }
             else if (parseNode.GetChildNode("app_ids") is { } nullNodeAppIds && nullNodeAppIds.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) AppIds = null;
+            if (parseNode.GetChildNode("rich_link_preview_types") is null) { _explicitNullValueRichLinkPreviewTypes = default!; _explicitNullProperties?.Remove("rich_link_preview_types"); }
+            else if (parseNode.GetChildNode("rich_link_preview_types") is { } nullNodeRichLinkPreviewTypes && nullNodeRichLinkPreviewTypes.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) RichLinkPreviewTypes = null;
             if (parseNode.GetChildNode("token") is null) { _explicitNullValueToken = default!; _explicitNullProperties?.Remove("token"); }
             else if (parseNode.GetChildNode("token") is { } nullNodeToken && nullNodeToken.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Token = null;
         }
@@ -34,6 +36,16 @@ namespace Soenneker.Slack.OpenApiClient.Models
 #else
         public List<string> AppIds { get => _explicitNullValueAppIds; set { _explicitNullValueAppIds = value; AdditionalData?.Remove("app_ids"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("app_ids"); else _explicitNullProperties?.Remove("app_ids"); } }
         private List<string> _explicitNullValueAppIds = default!;
+#endif
+        /// <summary>return apps with the corresponding rich link preview layouts</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public List<global::Soenneker.Slack.OpenApiClient.Models.AdminAppsConfigLookupArgumentsRichLinkPreviewTypesItem?>? RichLinkPreviewTypes { get => _explicitNullValueRichLinkPreviewTypes; set { _explicitNullValueRichLinkPreviewTypes = value; AdditionalData?.Remove("rich_link_preview_types"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("rich_link_preview_types"); else _explicitNullProperties?.Remove("rich_link_preview_types"); } }
+        private List<global::Soenneker.Slack.OpenApiClient.Models.AdminAppsConfigLookupArgumentsRichLinkPreviewTypesItem?>? _explicitNullValueRichLinkPreviewTypes = default!;
+#nullable restore
+#else
+        public List<global::Soenneker.Slack.OpenApiClient.Models.AdminAppsConfigLookupArgumentsRichLinkPreviewTypesItem?> RichLinkPreviewTypes { get => _explicitNullValueRichLinkPreviewTypes; set { _explicitNullValueRichLinkPreviewTypes = value; AdditionalData?.Remove("rich_link_preview_types"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("rich_link_preview_types"); else _explicitNullProperties?.Remove("rich_link_preview_types"); } }
+        private List<global::Soenneker.Slack.OpenApiClient.Models.AdminAppsConfigLookupArgumentsRichLinkPreviewTypesItem?> _explicitNullValueRichLinkPreviewTypes = default!;
 #endif
         /// <summary>Overridable authentication token bearing required scopes.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -71,6 +83,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
             return new Dictionary<string, Action<IParseNode>>
             {
                 { "app_ids", n => { AppIds = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
+                { "rich_link_preview_types", n => { RichLinkPreviewTypes = n.GetCollectionOfEnumValues<global::Soenneker.Slack.OpenApiClient.Models.AdminAppsConfigLookupArgumentsRichLinkPreviewTypesItem>()?.AsList(); } },
                 { "token", n => { Token = n.GetStringValue(); } },
             };
         }
@@ -82,6 +95,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteCollectionOfPrimitiveValues<string>("app_ids", AppIds);
+            writer.WriteCollectionOfEnumValues<global::Soenneker.Slack.OpenApiClient.Models.AdminAppsConfigLookupArgumentsRichLinkPreviewTypesItem>("rich_link_preview_types", RichLinkPreviewTypes);
             writer.WriteStringValue("token", Token);
             if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             writer.WriteAdditionalData(AdditionalData);

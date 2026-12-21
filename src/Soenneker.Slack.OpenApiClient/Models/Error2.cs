@@ -23,8 +23,6 @@ namespace Soenneker.Slack.OpenApiClient.Models
             else if (parseNode.GetChildNode("message") is { } nullNodeMessage && nullNodeMessage.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Message = null;
             if (parseNode.GetChildNode("pointer") is null) { _explicitNullValuePointer = default!; _explicitNullProperties?.Remove("pointer"); }
             else if (parseNode.GetChildNode("pointer") is { } nullNodePointer && nullNodePointer.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Pointer = null;
-            if (parseNode.GetChildNode("related_component") is null) { _explicitNullValueRelatedComponent = default!; _explicitNullProperties?.Remove("related_component"); }
-            else if (parseNode.GetChildNode("related_component") is { } nullNodeRelatedComponent && nullNodeRelatedComponent.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) RelatedComponent = null;
         }
 
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
@@ -59,16 +57,6 @@ namespace Soenneker.Slack.OpenApiClient.Models
         public string Pointer { get => _explicitNullValuePointer; set { _explicitNullValuePointer = value; AdditionalData?.Remove("pointer"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("pointer"); else _explicitNullProperties?.Remove("pointer"); } }
         private string _explicitNullValuePointer = default!;
 #endif
-        /// <summary>The related_component property</summary>
-#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
-#nullable enable
-        public string? RelatedComponent { get => _explicitNullValueRelatedComponent; set { _explicitNullValueRelatedComponent = value; AdditionalData?.Remove("related_component"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("related_component"); else _explicitNullProperties?.Remove("related_component"); } }
-        private string? _explicitNullValueRelatedComponent = default!;
-#nullable restore
-#else
-        public string RelatedComponent { get => _explicitNullValueRelatedComponent; set { _explicitNullValueRelatedComponent = value; AdditionalData?.Remove("related_component"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("related_component"); else _explicitNullProperties?.Remove("related_component"); } }
-        private string _explicitNullValueRelatedComponent = default!;
-#endif
         /// <summary>
         /// Instantiates a new <see cref="global::Soenneker.Slack.OpenApiClient.Models.Error2"/> and sets the default values.
         /// </summary>
@@ -92,12 +80,11 @@ namespace Soenneker.Slack.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(4)
+            return new Dictionary<string, Action<IParseNode>>
             {
                 { "code", n => { Code = n.GetStringValue(); } },
                 { "message", n => { Message = n.GetStringValue(); } },
                 { "pointer", n => { Pointer = n.GetStringValue(); } },
-                { "related_component", n => { RelatedComponent = n.GetStringValue(); } },
             };
         }
         /// <summary>
@@ -110,7 +97,6 @@ namespace Soenneker.Slack.OpenApiClient.Models
             writer.WriteStringValue("code", Code);
             writer.WriteStringValue("message", Message);
             writer.WriteStringValue("pointer", Pointer);
-            writer.WriteStringValue("related_component", RelatedComponent);
             if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             writer.WriteAdditionalData(AdditionalData);
         }

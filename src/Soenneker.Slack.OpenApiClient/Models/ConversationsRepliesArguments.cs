@@ -59,7 +59,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
         public string Cursor { get => _explicitNullValueCursor; set { _explicitNullValueCursor = value; AdditionalData?.Remove("cursor"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("cursor"); else _explicitNullProperties?.Remove("cursor"); } }
         private string _explicitNullValueCursor = default!;
 #endif
-        /// <summary>Return all metadata associated with messages. Defaults to `false`.</summary>
+        /// <summary>Return all metadata associated with this message.</summary>
         public bool? IncludeAllMetadata { get => _explicitNullValueIncludeAllMetadata; set { _explicitNullValueIncludeAllMetadata = value; AdditionalData?.Remove("include_all_metadata"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("include_all_metadata"); else _explicitNullProperties?.Remove("include_all_metadata"); } }
         private bool? _explicitNullValueIncludeAllMetadata = default!;
         /// <summary>Include messages with `oldest` or `latest` timestamps in results.Ignored unless either timestamp is specified. Defaults to `false`.</summary>

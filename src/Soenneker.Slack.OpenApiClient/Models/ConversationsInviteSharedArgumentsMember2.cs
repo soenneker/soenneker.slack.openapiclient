@@ -37,7 +37,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
         public string Channel { get => _explicitNullValueChannel; set { _explicitNullValueChannel = value; AdditionalData?.Remove("channel"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("channel"); else _explicitNullProperties?.Remove("channel"); } }
         private string _explicitNullValueChannel = default!;
 #endif
-        /// <summary>Whether invite is to an external limited member. Defaults to `true`.</summary>
+        /// <summary>Optional boolean on whether invite is to an external limited member. Defaults to `true`.</summary>
         public bool? ExternalLimited { get => _explicitNullValueExternalLimited; set { _explicitNullValueExternalLimited = value; AdditionalData?.Remove("external_limited"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("external_limited"); else _explicitNullProperties?.Remove("external_limited"); } }
         private bool? _explicitNullValueExternalLimited = default!;
         /// <summary>List of user IDs to receive this invite. Either `emails` or `user_ids` must be provided.</summary>

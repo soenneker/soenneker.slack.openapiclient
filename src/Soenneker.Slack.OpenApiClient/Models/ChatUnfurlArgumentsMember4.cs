@@ -48,7 +48,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
         /// <summary>The source of the link to unfurl. The source may either be `composer`, when the link is inside themessage composer, or `conversations_history`, when the link has been posted to a conversation.</summary>
         public global::Soenneker.Slack.OpenApiClient.Models.SourceAndUnfurlIdSource? Source { get => _explicitNullValueSource; set { _explicitNullValueSource = value; AdditionalData?.Remove("source"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("source"); else _explicitNullProperties?.Remove("source"); } }
         private global::Soenneker.Slack.OpenApiClient.Models.SourceAndUnfurlIdSource? _explicitNullValueSource = default!;
-        /// <summary>The ID of the link to unfurl. Both `unfurl_id` and `source` must be provided together, or `channel`and `ts` must be provided together.</summary>
+        /// <summary>The ID of the link to unfurl. Both `unfurl_id` and `source` must be provided together, _or_ `channel`and `ts` must be provided together.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? UnfurlId { get => _explicitNullValueUnfurlId; set { _explicitNullValueUnfurlId = value; AdditionalData?.Remove("unfurl_id"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("unfurl_id"); else _explicitNullProperties?.Remove("unfurl_id"); } }
@@ -58,7 +58,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
         public string UnfurlId { get => _explicitNullValueUnfurlId; set { _explicitNullValueUnfurlId = value; AdditionalData?.Remove("unfurl_id"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("unfurl_id"); else _explicitNullProperties?.Remove("unfurl_id"); } }
         private string _explicitNullValueUnfurlId = default!;
 #endif
-        /// <summary>Provide a JSON based array of structured blocks presented as URL-encoded string to send as anephemeral message to the user as invitation to authenticate further and enable full unfurling behavior.</summary>
+        /// <summary>Provide a JSON based array of structured blocks to send as an ephemeral message to the user asinvitation to authenticate further and enable full unfurling behavior</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public List<global::Soenneker.Slack.OpenApiClient.Models.ChatUnfurlArgumentsAllOf1UserAuthBlocksItem>? UserAuthBlocks { get => _explicitNullValueUserAuthBlocks; set { _explicitNullValueUserAuthBlocks = value; AdditionalData?.Remove("user_auth_blocks"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("user_auth_blocks"); else _explicitNullProperties?.Remove("user_auth_blocks"); } }
@@ -68,7 +68,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
         public List<global::Soenneker.Slack.OpenApiClient.Models.ChatUnfurlArgumentsAllOf1UserAuthBlocksItem> UserAuthBlocks { get => _explicitNullValueUserAuthBlocks; set { _explicitNullValueUserAuthBlocks = value; AdditionalData?.Remove("user_auth_blocks"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("user_auth_blocks"); else _explicitNullProperties?.Remove("user_auth_blocks"); } }
         private List<global::Soenneker.Slack.OpenApiClient.Models.ChatUnfurlArgumentsAllOf1UserAuthBlocksItem> _explicitNullValueUserAuthBlocks = default!;
 #endif
-        /// <summary>Provide a simply-formatted string to send as an ephemeral message to the user as invitation toauthenticate further and enable full unfurling behavior. Provides two buttons, Not now or Never ask me again.</summary>
+        /// <summary>Provide a simply-formatted string to send as an ephemeral message to the user as invitation toauthenticate further and enable full unfurling behavior. Provides two buttons, `Not now` or `Never ask me again`.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? UserAuthMessage { get => _explicitNullValueUserAuthMessage; set { _explicitNullValueUserAuthMessage = value; AdditionalData?.Remove("user_auth_message"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("user_auth_message"); else _explicitNullProperties?.Remove("user_auth_message"); } }

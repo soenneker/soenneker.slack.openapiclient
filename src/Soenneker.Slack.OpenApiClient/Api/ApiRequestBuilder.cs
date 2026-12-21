@@ -2,7 +2,15 @@
 #pragma warning disable CS0618
 using Microsoft.Kiota.Abstractions.Extensions;
 using Microsoft.Kiota.Abstractions;
+using Soenneker.Slack.OpenApiClient.Api.AdminAnalyticsChannelsActivity;
+using Soenneker.Slack.OpenApiClient.Api.AdminAnalyticsChannelsMetadata;
 using Soenneker.Slack.OpenApiClient.Api.AdminAnalyticsGetFile;
+using Soenneker.Slack.OpenApiClient.Api.AdminAnalyticsMembersActivity;
+using Soenneker.Slack.OpenApiClient.Api.AdminAnalyticsMembersMetadata;
+using Soenneker.Slack.OpenApiClient.Api.AdminAnalyticsMessagesActivity;
+using Soenneker.Slack.OpenApiClient.Api.AdminAnalyticsMessagesMetadata;
+using Soenneker.Slack.OpenApiClient.Api.AdminAnalyticsSlackbotSkills;
+using Soenneker.Slack.OpenApiClient.Api.AdminAnalyticsSlackbotTools;
 using Soenneker.Slack.OpenApiClient.Api.AdminAppsActivitiesList;
 using Soenneker.Slack.OpenApiClient.Api.AdminAppsApprove;
 using Soenneker.Slack.OpenApiClient.Api.AdminAppsApprovedList;
@@ -12,11 +20,17 @@ using Soenneker.Slack.OpenApiClient.Api.AdminAppsConfigSet;
 using Soenneker.Slack.OpenApiClient.Api.AdminAppsMcpServersList;
 using Soenneker.Slack.OpenApiClient.Api.AdminAppsMcpServersPermissionsList;
 using Soenneker.Slack.OpenApiClient.Api.AdminAppsMcpServersPermissionsSet;
+using Soenneker.Slack.OpenApiClient.Api.AdminAppsPermissionsAdd;
+using Soenneker.Slack.OpenApiClient.Api.AdminAppsPermissionsList;
+using Soenneker.Slack.OpenApiClient.Api.AdminAppsPermissionsRemove;
+using Soenneker.Slack.OpenApiClient.Api.AdminAppsPermissionsSet;
 using Soenneker.Slack.OpenApiClient.Api.AdminAppsRequestsCancel;
 using Soenneker.Slack.OpenApiClient.Api.AdminAppsRequestsList;
 using Soenneker.Slack.OpenApiClient.Api.AdminAppsRestrict;
 using Soenneker.Slack.OpenApiClient.Api.AdminAppsRestrictedList;
 using Soenneker.Slack.OpenApiClient.Api.AdminAppsUninstall;
+using Soenneker.Slack.OpenApiClient.Api.AdminAuditAnomalyAllowGetItem;
+using Soenneker.Slack.OpenApiClient.Api.AdminAuditAnomalyAllowUpdateItem;
 using Soenneker.Slack.OpenApiClient.Api.AdminAuthPolicyAssignEntities;
 using Soenneker.Slack.OpenApiClient.Api.AdminAuthPolicyGetEntities;
 using Soenneker.Slack.OpenApiClient.Api.AdminAuthPolicyRemoveEntities;
@@ -28,6 +42,8 @@ using Soenneker.Slack.OpenApiClient.Api.AdminConversationsArchive;
 using Soenneker.Slack.OpenApiClient.Api.AdminConversationsBulkArchive;
 using Soenneker.Slack.OpenApiClient.Api.AdminConversationsBulkDelete;
 using Soenneker.Slack.OpenApiClient.Api.AdminConversationsBulkMove;
+using Soenneker.Slack.OpenApiClient.Api.AdminConversationsBulkSetExcludeFromSlackAi;
+using Soenneker.Slack.OpenApiClient.Api.AdminConversationsBulkSetProperties;
 using Soenneker.Slack.OpenApiClient.Api.AdminConversationsConvertToPrivate;
 using Soenneker.Slack.OpenApiClient.Api.AdminConversationsConvertToPublic;
 using Soenneker.Slack.OpenApiClient.Api.AdminConversationsCreate;
@@ -39,6 +55,7 @@ using Soenneker.Slack.OpenApiClient.Api.AdminConversationsGetConversationPrefs;
 using Soenneker.Slack.OpenApiClient.Api.AdminConversationsGetCustomRetention;
 using Soenneker.Slack.OpenApiClient.Api.AdminConversationsGetTeams;
 using Soenneker.Slack.OpenApiClient.Api.AdminConversationsInvite;
+using Soenneker.Slack.OpenApiClient.Api.AdminConversationsKick;
 using Soenneker.Slack.OpenApiClient.Api.AdminConversationsLinkObjects;
 using Soenneker.Slack.OpenApiClient.Api.AdminConversationsLookup;
 using Soenneker.Slack.OpenApiClient.Api.AdminConversationsRemoveCustomRetention;
@@ -84,9 +101,19 @@ using Soenneker.Slack.OpenApiClient.Api.AdminTeamsSettingsSetIcon;
 using Soenneker.Slack.OpenApiClient.Api.AdminTeamsSettingsSetName;
 using Soenneker.Slack.OpenApiClient.Api.AdminUsergroupsAddChannels;
 using Soenneker.Slack.OpenApiClient.Api.AdminUsergroupsAddTeams;
+using Soenneker.Slack.OpenApiClient.Api.AdminUsergroupsAddUsers;
+using Soenneker.Slack.OpenApiClient.Api.AdminUsergroupsCreate;
+using Soenneker.Slack.OpenApiClient.Api.AdminUsergroupsFetch;
 using Soenneker.Slack.OpenApiClient.Api.AdminUsergroupsListChannels;
 using Soenneker.Slack.OpenApiClient.Api.AdminUsergroupsRemoveChannels;
+using Soenneker.Slack.OpenApiClient.Api.AdminUsergroupsRemoveTeams;
+using Soenneker.Slack.OpenApiClient.Api.AdminUsergroupsRemoveUsers;
+using Soenneker.Slack.OpenApiClient.Api.AdminUsergroupsUpdate;
+using Soenneker.Slack.OpenApiClient.Api.AdminUsergroupsUploadUsers;
+using Soenneker.Slack.OpenApiClient.Api.AdminUsersAccessPause;
+using Soenneker.Slack.OpenApiClient.Api.AdminUsersAccessResume;
 using Soenneker.Slack.OpenApiClient.Api.AdminUsersAssign;
+using Soenneker.Slack.OpenApiClient.Api.AdminUsersDeactivate;
 using Soenneker.Slack.OpenApiClient.Api.AdminUsersGetExpiration;
 using Soenneker.Slack.OpenApiClient.Api.AdminUsersInvite;
 using Soenneker.Slack.OpenApiClient.Api.AdminUsersList;
@@ -122,10 +149,17 @@ using Soenneker.Slack.OpenApiClient.Api.AgentsSessionsSetStatus;
 using Soenneker.Slack.OpenApiClient.Api.ApiTest;
 using Soenneker.Slack.OpenApiClient.Api.AppsAuthExternalDelete;
 using Soenneker.Slack.OpenApiClient.Api.AppsAuthExternalGet;
+using Soenneker.Slack.OpenApiClient.Api.AppsCollaboratorsAdd;
+using Soenneker.Slack.OpenApiClient.Api.AppsCollaboratorsList;
+using Soenneker.Slack.OpenApiClient.Api.AppsCollaboratorsRemove;
+using Soenneker.Slack.OpenApiClient.Api.AppsConnectManager;
 using Soenneker.Slack.OpenApiClient.Api.AppsConnectionsOpen;
+using Soenneker.Slack.OpenApiClient.Api.AppsDisconnectManager;
 using Soenneker.Slack.OpenApiClient.Api.AppsEventAuthorizationsList;
 using Soenneker.Slack.OpenApiClient.Api.AppsIconSet;
+using Soenneker.Slack.OpenApiClient.Api.AppsManagedInstall;
 using Soenneker.Slack.OpenApiClient.Api.AppsManagedPermissionsSet;
+using Soenneker.Slack.OpenApiClient.Api.AppsManagedTeamAccessRevoke;
 using Soenneker.Slack.OpenApiClient.Api.AppsManifestCreate;
 using Soenneker.Slack.OpenApiClient.Api.AppsManifestDelete;
 using Soenneker.Slack.OpenApiClient.Api.AppsManifestExport;
@@ -229,6 +263,12 @@ using Soenneker.Slack.OpenApiClient.Api.FilesRevokePublicURL;
 using Soenneker.Slack.OpenApiClient.Api.FilesSharedPublicURL;
 using Soenneker.Slack.OpenApiClient.Api.FunctionsCompleteError;
 using Soenneker.Slack.OpenApiClient.Api.FunctionsCompleteSuccess;
+using Soenneker.Slack.OpenApiClient.Api.FunctionsDistributionsPermissionsAdd;
+using Soenneker.Slack.OpenApiClient.Api.FunctionsDistributionsPermissionsList;
+using Soenneker.Slack.OpenApiClient.Api.FunctionsDistributionsPermissionsRemove;
+using Soenneker.Slack.OpenApiClient.Api.FunctionsDistributionsPermissionsSet;
+using Soenneker.Slack.OpenApiClient.Api.FunctionsWorkflowsStepsList;
+using Soenneker.Slack.OpenApiClient.Api.FunctionsWorkflowsStepsResponsesExport;
 using Soenneker.Slack.OpenApiClient.Api.MigrationExchange;
 using Soenneker.Slack.OpenApiClient.Api.OauthAccess;
 using Soenneker.Slack.OpenApiClient.Api.OauthV2Access;
@@ -327,6 +367,10 @@ using Soenneker.Slack.OpenApiClient.Api.WorkflowsFeaturedAdd;
 using Soenneker.Slack.OpenApiClient.Api.WorkflowsFeaturedList;
 using Soenneker.Slack.OpenApiClient.Api.WorkflowsFeaturedRemove;
 using Soenneker.Slack.OpenApiClient.Api.WorkflowsFeaturedSet;
+using Soenneker.Slack.OpenApiClient.Api.WorkflowsTriggersPermissionsAdd;
+using Soenneker.Slack.OpenApiClient.Api.WorkflowsTriggersPermissionsList;
+using Soenneker.Slack.OpenApiClient.Api.WorkflowsTriggersPermissionsRemove;
+using Soenneker.Slack.OpenApiClient.Api.WorkflowsTriggersPermissionsSet;
 using System.Collections.Generic;
 using System.IO;
 using System.Threading.Tasks;
@@ -339,10 +383,50 @@ namespace Soenneker.Slack.OpenApiClient.Api
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public partial class ApiRequestBuilder : BaseRequestBuilder
     {
+        /// <summary>The adminAnalyticsChannelsActivity property</summary>
+        public global::Soenneker.Slack.OpenApiClient.Api.AdminAnalyticsChannelsActivity.AdminAnalyticsChannelsActivityRequestBuilder AdminAnalyticsChannelsActivity
+        {
+            get => new global::Soenneker.Slack.OpenApiClient.Api.AdminAnalyticsChannelsActivity.AdminAnalyticsChannelsActivityRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>The adminAnalyticsChannelsMetadata property</summary>
+        public global::Soenneker.Slack.OpenApiClient.Api.AdminAnalyticsChannelsMetadata.AdminAnalyticsChannelsMetadataRequestBuilder AdminAnalyticsChannelsMetadata
+        {
+            get => new global::Soenneker.Slack.OpenApiClient.Api.AdminAnalyticsChannelsMetadata.AdminAnalyticsChannelsMetadataRequestBuilder(PathParameters, RequestAdapter);
+        }
         /// <summary>The adminAnalyticsGetFile property</summary>
         public global::Soenneker.Slack.OpenApiClient.Api.AdminAnalyticsGetFile.AdminAnalyticsGetFileRequestBuilder AdminAnalyticsGetFile
         {
             get => new global::Soenneker.Slack.OpenApiClient.Api.AdminAnalyticsGetFile.AdminAnalyticsGetFileRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>The adminAnalyticsMembersActivity property</summary>
+        public global::Soenneker.Slack.OpenApiClient.Api.AdminAnalyticsMembersActivity.AdminAnalyticsMembersActivityRequestBuilder AdminAnalyticsMembersActivity
+        {
+            get => new global::Soenneker.Slack.OpenApiClient.Api.AdminAnalyticsMembersActivity.AdminAnalyticsMembersActivityRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>The adminAnalyticsMembersMetadata property</summary>
+        public global::Soenneker.Slack.OpenApiClient.Api.AdminAnalyticsMembersMetadata.AdminAnalyticsMembersMetadataRequestBuilder AdminAnalyticsMembersMetadata
+        {
+            get => new global::Soenneker.Slack.OpenApiClient.Api.AdminAnalyticsMembersMetadata.AdminAnalyticsMembersMetadataRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>The adminAnalyticsMessagesActivity property</summary>
+        public global::Soenneker.Slack.OpenApiClient.Api.AdminAnalyticsMessagesActivity.AdminAnalyticsMessagesActivityRequestBuilder AdminAnalyticsMessagesActivity
+        {
+            get => new global::Soenneker.Slack.OpenApiClient.Api.AdminAnalyticsMessagesActivity.AdminAnalyticsMessagesActivityRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>The adminAnalyticsMessagesMetadata property</summary>
+        public global::Soenneker.Slack.OpenApiClient.Api.AdminAnalyticsMessagesMetadata.AdminAnalyticsMessagesMetadataRequestBuilder AdminAnalyticsMessagesMetadata
+        {
+            get => new global::Soenneker.Slack.OpenApiClient.Api.AdminAnalyticsMessagesMetadata.AdminAnalyticsMessagesMetadataRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>The adminAnalyticsSlackbotSkills property</summary>
+        public global::Soenneker.Slack.OpenApiClient.Api.AdminAnalyticsSlackbotSkills.AdminAnalyticsSlackbotSkillsRequestBuilder AdminAnalyticsSlackbotSkills
+        {
+            get => new global::Soenneker.Slack.OpenApiClient.Api.AdminAnalyticsSlackbotSkills.AdminAnalyticsSlackbotSkillsRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>The adminAnalyticsSlackbotTools property</summary>
+        public global::Soenneker.Slack.OpenApiClient.Api.AdminAnalyticsSlackbotTools.AdminAnalyticsSlackbotToolsRequestBuilder AdminAnalyticsSlackbotTools
+        {
+            get => new global::Soenneker.Slack.OpenApiClient.Api.AdminAnalyticsSlackbotTools.AdminAnalyticsSlackbotToolsRequestBuilder(PathParameters, RequestAdapter);
         }
         /// <summary>The adminAppsActivitiesList property</summary>
         public global::Soenneker.Slack.OpenApiClient.Api.AdminAppsActivitiesList.AdminAppsActivitiesListRequestBuilder AdminAppsActivitiesList
@@ -389,6 +473,26 @@ namespace Soenneker.Slack.OpenApiClient.Api
         {
             get => new global::Soenneker.Slack.OpenApiClient.Api.AdminAppsMcpServersPermissionsSet.AdminAppsMcpServersPermissionsSetRequestBuilder(PathParameters, RequestAdapter);
         }
+        /// <summary>The adminAppsPermissionsAdd property</summary>
+        public global::Soenneker.Slack.OpenApiClient.Api.AdminAppsPermissionsAdd.AdminAppsPermissionsAddRequestBuilder AdminAppsPermissionsAdd
+        {
+            get => new global::Soenneker.Slack.OpenApiClient.Api.AdminAppsPermissionsAdd.AdminAppsPermissionsAddRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>The adminAppsPermissionsList property</summary>
+        public global::Soenneker.Slack.OpenApiClient.Api.AdminAppsPermissionsList.AdminAppsPermissionsListRequestBuilder AdminAppsPermissionsList
+        {
+            get => new global::Soenneker.Slack.OpenApiClient.Api.AdminAppsPermissionsList.AdminAppsPermissionsListRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>The adminAppsPermissionsRemove property</summary>
+        public global::Soenneker.Slack.OpenApiClient.Api.AdminAppsPermissionsRemove.AdminAppsPermissionsRemoveRequestBuilder AdminAppsPermissionsRemove
+        {
+            get => new global::Soenneker.Slack.OpenApiClient.Api.AdminAppsPermissionsRemove.AdminAppsPermissionsRemoveRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>The adminAppsPermissionsSet property</summary>
+        public global::Soenneker.Slack.OpenApiClient.Api.AdminAppsPermissionsSet.AdminAppsPermissionsSetRequestBuilder AdminAppsPermissionsSet
+        {
+            get => new global::Soenneker.Slack.OpenApiClient.Api.AdminAppsPermissionsSet.AdminAppsPermissionsSetRequestBuilder(PathParameters, RequestAdapter);
+        }
         /// <summary>The adminAppsRequestsCancel property</summary>
         public global::Soenneker.Slack.OpenApiClient.Api.AdminAppsRequestsCancel.AdminAppsRequestsCancelRequestBuilder AdminAppsRequestsCancel
         {
@@ -413,6 +517,16 @@ namespace Soenneker.Slack.OpenApiClient.Api
         public global::Soenneker.Slack.OpenApiClient.Api.AdminAppsUninstall.AdminAppsUninstallRequestBuilder AdminAppsUninstall
         {
             get => new global::Soenneker.Slack.OpenApiClient.Api.AdminAppsUninstall.AdminAppsUninstallRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>The adminAuditAnomalyAllowGetItem property</summary>
+        public global::Soenneker.Slack.OpenApiClient.Api.AdminAuditAnomalyAllowGetItem.AdminAuditAnomalyAllowGetItemRequestBuilder AdminAuditAnomalyAllowGetItem
+        {
+            get => new global::Soenneker.Slack.OpenApiClient.Api.AdminAuditAnomalyAllowGetItem.AdminAuditAnomalyAllowGetItemRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>The adminAuditAnomalyAllowUpdateItem property</summary>
+        public global::Soenneker.Slack.OpenApiClient.Api.AdminAuditAnomalyAllowUpdateItem.AdminAuditAnomalyAllowUpdateItemRequestBuilder AdminAuditAnomalyAllowUpdateItem
+        {
+            get => new global::Soenneker.Slack.OpenApiClient.Api.AdminAuditAnomalyAllowUpdateItem.AdminAuditAnomalyAllowUpdateItemRequestBuilder(PathParameters, RequestAdapter);
         }
         /// <summary>The adminAuthPolicyAssignEntities property</summary>
         public global::Soenneker.Slack.OpenApiClient.Api.AdminAuthPolicyAssignEntities.AdminAuthPolicyAssignEntitiesRequestBuilder AdminAuthPolicyAssignEntities
@@ -469,6 +583,16 @@ namespace Soenneker.Slack.OpenApiClient.Api
         {
             get => new global::Soenneker.Slack.OpenApiClient.Api.AdminConversationsBulkMove.AdminConversationsBulkMoveRequestBuilder(PathParameters, RequestAdapter);
         }
+        /// <summary>The adminConversationsBulkSetExcludeFromSlackAi property</summary>
+        public global::Soenneker.Slack.OpenApiClient.Api.AdminConversationsBulkSetExcludeFromSlackAi.AdminConversationsBulkSetExcludeFromSlackAiRequestBuilder AdminConversationsBulkSetExcludeFromSlackAi
+        {
+            get => new global::Soenneker.Slack.OpenApiClient.Api.AdminConversationsBulkSetExcludeFromSlackAi.AdminConversationsBulkSetExcludeFromSlackAiRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>The adminConversationsBulkSetProperties property</summary>
+        public global::Soenneker.Slack.OpenApiClient.Api.AdminConversationsBulkSetProperties.AdminConversationsBulkSetPropertiesRequestBuilder AdminConversationsBulkSetProperties
+        {
+            get => new global::Soenneker.Slack.OpenApiClient.Api.AdminConversationsBulkSetProperties.AdminConversationsBulkSetPropertiesRequestBuilder(PathParameters, RequestAdapter);
+        }
         /// <summary>The adminConversationsConvertToPrivate property</summary>
         public global::Soenneker.Slack.OpenApiClient.Api.AdminConversationsConvertToPrivate.AdminConversationsConvertToPrivateRequestBuilder AdminConversationsConvertToPrivate
         {
@@ -523,6 +647,11 @@ namespace Soenneker.Slack.OpenApiClient.Api
         public global::Soenneker.Slack.OpenApiClient.Api.AdminConversationsInvite.AdminConversationsInviteRequestBuilder AdminConversationsInvite
         {
             get => new global::Soenneker.Slack.OpenApiClient.Api.AdminConversationsInvite.AdminConversationsInviteRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>The adminConversationsKick property</summary>
+        public global::Soenneker.Slack.OpenApiClient.Api.AdminConversationsKick.AdminConversationsKickRequestBuilder AdminConversationsKick
+        {
+            get => new global::Soenneker.Slack.OpenApiClient.Api.AdminConversationsKick.AdminConversationsKickRequestBuilder(PathParameters, RequestAdapter);
         }
         /// <summary>The adminConversationsLinkObjects property</summary>
         public global::Soenneker.Slack.OpenApiClient.Api.AdminConversationsLinkObjects.AdminConversationsLinkObjectsRequestBuilder AdminConversationsLinkObjects
@@ -749,6 +878,21 @@ namespace Soenneker.Slack.OpenApiClient.Api
         {
             get => new global::Soenneker.Slack.OpenApiClient.Api.AdminUsergroupsAddTeams.AdminUsergroupsAddTeamsRequestBuilder(PathParameters, RequestAdapter);
         }
+        /// <summary>The adminUsergroupsAddUsers property</summary>
+        public global::Soenneker.Slack.OpenApiClient.Api.AdminUsergroupsAddUsers.AdminUsergroupsAddUsersRequestBuilder AdminUsergroupsAddUsers
+        {
+            get => new global::Soenneker.Slack.OpenApiClient.Api.AdminUsergroupsAddUsers.AdminUsergroupsAddUsersRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>The adminUsergroupsCreate property</summary>
+        public global::Soenneker.Slack.OpenApiClient.Api.AdminUsergroupsCreate.AdminUsergroupsCreateRequestBuilder AdminUsergroupsCreate
+        {
+            get => new global::Soenneker.Slack.OpenApiClient.Api.AdminUsergroupsCreate.AdminUsergroupsCreateRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>The adminUsergroupsFetch property</summary>
+        public global::Soenneker.Slack.OpenApiClient.Api.AdminUsergroupsFetch.AdminUsergroupsFetchRequestBuilder AdminUsergroupsFetch
+        {
+            get => new global::Soenneker.Slack.OpenApiClient.Api.AdminUsergroupsFetch.AdminUsergroupsFetchRequestBuilder(PathParameters, RequestAdapter);
+        }
         /// <summary>The adminUsergroupsListChannels property</summary>
         public global::Soenneker.Slack.OpenApiClient.Api.AdminUsergroupsListChannels.AdminUsergroupsListChannelsRequestBuilder AdminUsergroupsListChannels
         {
@@ -759,10 +903,45 @@ namespace Soenneker.Slack.OpenApiClient.Api
         {
             get => new global::Soenneker.Slack.OpenApiClient.Api.AdminUsergroupsRemoveChannels.AdminUsergroupsRemoveChannelsRequestBuilder(PathParameters, RequestAdapter);
         }
+        /// <summary>The adminUsergroupsRemoveTeams property</summary>
+        public global::Soenneker.Slack.OpenApiClient.Api.AdminUsergroupsRemoveTeams.AdminUsergroupsRemoveTeamsRequestBuilder AdminUsergroupsRemoveTeams
+        {
+            get => new global::Soenneker.Slack.OpenApiClient.Api.AdminUsergroupsRemoveTeams.AdminUsergroupsRemoveTeamsRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>The adminUsergroupsRemoveUsers property</summary>
+        public global::Soenneker.Slack.OpenApiClient.Api.AdminUsergroupsRemoveUsers.AdminUsergroupsRemoveUsersRequestBuilder AdminUsergroupsRemoveUsers
+        {
+            get => new global::Soenneker.Slack.OpenApiClient.Api.AdminUsergroupsRemoveUsers.AdminUsergroupsRemoveUsersRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>The adminUsergroupsUpdate property</summary>
+        public global::Soenneker.Slack.OpenApiClient.Api.AdminUsergroupsUpdate.AdminUsergroupsUpdateRequestBuilder AdminUsergroupsUpdate
+        {
+            get => new global::Soenneker.Slack.OpenApiClient.Api.AdminUsergroupsUpdate.AdminUsergroupsUpdateRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>The adminUsergroupsUploadUsers property</summary>
+        public global::Soenneker.Slack.OpenApiClient.Api.AdminUsergroupsUploadUsers.AdminUsergroupsUploadUsersRequestBuilder AdminUsergroupsUploadUsers
+        {
+            get => new global::Soenneker.Slack.OpenApiClient.Api.AdminUsergroupsUploadUsers.AdminUsergroupsUploadUsersRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>The adminUsersAccessPause property</summary>
+        public global::Soenneker.Slack.OpenApiClient.Api.AdminUsersAccessPause.AdminUsersAccessPauseRequestBuilder AdminUsersAccessPause
+        {
+            get => new global::Soenneker.Slack.OpenApiClient.Api.AdminUsersAccessPause.AdminUsersAccessPauseRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>The adminUsersAccessResume property</summary>
+        public global::Soenneker.Slack.OpenApiClient.Api.AdminUsersAccessResume.AdminUsersAccessResumeRequestBuilder AdminUsersAccessResume
+        {
+            get => new global::Soenneker.Slack.OpenApiClient.Api.AdminUsersAccessResume.AdminUsersAccessResumeRequestBuilder(PathParameters, RequestAdapter);
+        }
         /// <summary>The adminUsersAssign property</summary>
         public global::Soenneker.Slack.OpenApiClient.Api.AdminUsersAssign.AdminUsersAssignRequestBuilder AdminUsersAssign
         {
             get => new global::Soenneker.Slack.OpenApiClient.Api.AdminUsersAssign.AdminUsersAssignRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>The adminUsersDeactivate property</summary>
+        public global::Soenneker.Slack.OpenApiClient.Api.AdminUsersDeactivate.AdminUsersDeactivateRequestBuilder AdminUsersDeactivate
+        {
+            get => new global::Soenneker.Slack.OpenApiClient.Api.AdminUsersDeactivate.AdminUsersDeactivateRequestBuilder(PathParameters, RequestAdapter);
         }
         /// <summary>The adminUsersGetExpiration property</summary>
         public global::Soenneker.Slack.OpenApiClient.Api.AdminUsersGetExpiration.AdminUsersGetExpirationRequestBuilder AdminUsersGetExpiration
@@ -939,10 +1118,35 @@ namespace Soenneker.Slack.OpenApiClient.Api
         {
             get => new global::Soenneker.Slack.OpenApiClient.Api.AppsAuthExternalGet.AppsAuthExternalGetRequestBuilder(PathParameters, RequestAdapter);
         }
+        /// <summary>The appsCollaboratorsAdd property</summary>
+        public global::Soenneker.Slack.OpenApiClient.Api.AppsCollaboratorsAdd.AppsCollaboratorsAddRequestBuilder AppsCollaboratorsAdd
+        {
+            get => new global::Soenneker.Slack.OpenApiClient.Api.AppsCollaboratorsAdd.AppsCollaboratorsAddRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>The appsCollaboratorsList property</summary>
+        public global::Soenneker.Slack.OpenApiClient.Api.AppsCollaboratorsList.AppsCollaboratorsListRequestBuilder AppsCollaboratorsList
+        {
+            get => new global::Soenneker.Slack.OpenApiClient.Api.AppsCollaboratorsList.AppsCollaboratorsListRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>The appsCollaboratorsRemove property</summary>
+        public global::Soenneker.Slack.OpenApiClient.Api.AppsCollaboratorsRemove.AppsCollaboratorsRemoveRequestBuilder AppsCollaboratorsRemove
+        {
+            get => new global::Soenneker.Slack.OpenApiClient.Api.AppsCollaboratorsRemove.AppsCollaboratorsRemoveRequestBuilder(PathParameters, RequestAdapter);
+        }
         /// <summary>The appsConnectionsOpen property</summary>
         public global::Soenneker.Slack.OpenApiClient.Api.AppsConnectionsOpen.AppsConnectionsOpenRequestBuilder AppsConnectionsOpen
         {
             get => new global::Soenneker.Slack.OpenApiClient.Api.AppsConnectionsOpen.AppsConnectionsOpenRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>The appsConnectManager property</summary>
+        public global::Soenneker.Slack.OpenApiClient.Api.AppsConnectManager.AppsConnectManagerRequestBuilder AppsConnectManager
+        {
+            get => new global::Soenneker.Slack.OpenApiClient.Api.AppsConnectManager.AppsConnectManagerRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>The appsDisconnectManager property</summary>
+        public global::Soenneker.Slack.OpenApiClient.Api.AppsDisconnectManager.AppsDisconnectManagerRequestBuilder AppsDisconnectManager
+        {
+            get => new global::Soenneker.Slack.OpenApiClient.Api.AppsDisconnectManager.AppsDisconnectManagerRequestBuilder(PathParameters, RequestAdapter);
         }
         /// <summary>The appsEventAuthorizationsList property</summary>
         public global::Soenneker.Slack.OpenApiClient.Api.AppsEventAuthorizationsList.AppsEventAuthorizationsListRequestBuilder AppsEventAuthorizationsList
@@ -954,10 +1158,20 @@ namespace Soenneker.Slack.OpenApiClient.Api
         {
             get => new global::Soenneker.Slack.OpenApiClient.Api.AppsIconSet.AppsIconSetRequestBuilder(PathParameters, RequestAdapter);
         }
+        /// <summary>The appsManagedInstall property</summary>
+        public global::Soenneker.Slack.OpenApiClient.Api.AppsManagedInstall.AppsManagedInstallRequestBuilder AppsManagedInstall
+        {
+            get => new global::Soenneker.Slack.OpenApiClient.Api.AppsManagedInstall.AppsManagedInstallRequestBuilder(PathParameters, RequestAdapter);
+        }
         /// <summary>The appsManagedPermissionsSet property</summary>
         public global::Soenneker.Slack.OpenApiClient.Api.AppsManagedPermissionsSet.AppsManagedPermissionsSetRequestBuilder AppsManagedPermissionsSet
         {
             get => new global::Soenneker.Slack.OpenApiClient.Api.AppsManagedPermissionsSet.AppsManagedPermissionsSetRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>The appsManagedTeamAccessRevoke property</summary>
+        public global::Soenneker.Slack.OpenApiClient.Api.AppsManagedTeamAccessRevoke.AppsManagedTeamAccessRevokeRequestBuilder AppsManagedTeamAccessRevoke
+        {
+            get => new global::Soenneker.Slack.OpenApiClient.Api.AppsManagedTeamAccessRevoke.AppsManagedTeamAccessRevokeRequestBuilder(PathParameters, RequestAdapter);
         }
         /// <summary>The appsManifestCreate property</summary>
         public global::Soenneker.Slack.OpenApiClient.Api.AppsManifestCreate.AppsManifestCreateRequestBuilder AppsManifestCreate
@@ -1476,6 +1690,36 @@ namespace Soenneker.Slack.OpenApiClient.Api
         {
             get => new global::Soenneker.Slack.OpenApiClient.Api.FunctionsCompleteSuccess.FunctionsCompleteSuccessRequestBuilder(PathParameters, RequestAdapter);
         }
+        /// <summary>The functionsDistributionsPermissionsAdd property</summary>
+        public global::Soenneker.Slack.OpenApiClient.Api.FunctionsDistributionsPermissionsAdd.FunctionsDistributionsPermissionsAddRequestBuilder FunctionsDistributionsPermissionsAdd
+        {
+            get => new global::Soenneker.Slack.OpenApiClient.Api.FunctionsDistributionsPermissionsAdd.FunctionsDistributionsPermissionsAddRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>The functionsDistributionsPermissionsList property</summary>
+        public global::Soenneker.Slack.OpenApiClient.Api.FunctionsDistributionsPermissionsList.FunctionsDistributionsPermissionsListRequestBuilder FunctionsDistributionsPermissionsList
+        {
+            get => new global::Soenneker.Slack.OpenApiClient.Api.FunctionsDistributionsPermissionsList.FunctionsDistributionsPermissionsListRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>The functionsDistributionsPermissionsRemove property</summary>
+        public global::Soenneker.Slack.OpenApiClient.Api.FunctionsDistributionsPermissionsRemove.FunctionsDistributionsPermissionsRemoveRequestBuilder FunctionsDistributionsPermissionsRemove
+        {
+            get => new global::Soenneker.Slack.OpenApiClient.Api.FunctionsDistributionsPermissionsRemove.FunctionsDistributionsPermissionsRemoveRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>The functionsDistributionsPermissionsSet property</summary>
+        public global::Soenneker.Slack.OpenApiClient.Api.FunctionsDistributionsPermissionsSet.FunctionsDistributionsPermissionsSetRequestBuilder FunctionsDistributionsPermissionsSet
+        {
+            get => new global::Soenneker.Slack.OpenApiClient.Api.FunctionsDistributionsPermissionsSet.FunctionsDistributionsPermissionsSetRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>The functionsWorkflowsStepsList property</summary>
+        public global::Soenneker.Slack.OpenApiClient.Api.FunctionsWorkflowsStepsList.FunctionsWorkflowsStepsListRequestBuilder FunctionsWorkflowsStepsList
+        {
+            get => new global::Soenneker.Slack.OpenApiClient.Api.FunctionsWorkflowsStepsList.FunctionsWorkflowsStepsListRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>The functionsWorkflowsStepsResponsesExport property</summary>
+        public global::Soenneker.Slack.OpenApiClient.Api.FunctionsWorkflowsStepsResponsesExport.FunctionsWorkflowsStepsResponsesExportRequestBuilder FunctionsWorkflowsStepsResponsesExport
+        {
+            get => new global::Soenneker.Slack.OpenApiClient.Api.FunctionsWorkflowsStepsResponsesExport.FunctionsWorkflowsStepsResponsesExportRequestBuilder(PathParameters, RequestAdapter);
+        }
         /// <summary>The migrationExchange property</summary>
         public global::Soenneker.Slack.OpenApiClient.Api.MigrationExchange.MigrationExchangeRequestBuilder MigrationExchange
         {
@@ -1969,6 +2213,26 @@ namespace Soenneker.Slack.OpenApiClient.Api
         public global::Soenneker.Slack.OpenApiClient.Api.WorkflowsFeaturedSet.WorkflowsFeaturedSetRequestBuilder WorkflowsFeaturedSet
         {
             get => new global::Soenneker.Slack.OpenApiClient.Api.WorkflowsFeaturedSet.WorkflowsFeaturedSetRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>The workflowsTriggersPermissionsAdd property</summary>
+        public global::Soenneker.Slack.OpenApiClient.Api.WorkflowsTriggersPermissionsAdd.WorkflowsTriggersPermissionsAddRequestBuilder WorkflowsTriggersPermissionsAdd
+        {
+            get => new global::Soenneker.Slack.OpenApiClient.Api.WorkflowsTriggersPermissionsAdd.WorkflowsTriggersPermissionsAddRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>The workflowsTriggersPermissionsList property</summary>
+        public global::Soenneker.Slack.OpenApiClient.Api.WorkflowsTriggersPermissionsList.WorkflowsTriggersPermissionsListRequestBuilder WorkflowsTriggersPermissionsList
+        {
+            get => new global::Soenneker.Slack.OpenApiClient.Api.WorkflowsTriggersPermissionsList.WorkflowsTriggersPermissionsListRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>The workflowsTriggersPermissionsRemove property</summary>
+        public global::Soenneker.Slack.OpenApiClient.Api.WorkflowsTriggersPermissionsRemove.WorkflowsTriggersPermissionsRemoveRequestBuilder WorkflowsTriggersPermissionsRemove
+        {
+            get => new global::Soenneker.Slack.OpenApiClient.Api.WorkflowsTriggersPermissionsRemove.WorkflowsTriggersPermissionsRemoveRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>The workflowsTriggersPermissionsSet property</summary>
+        public global::Soenneker.Slack.OpenApiClient.Api.WorkflowsTriggersPermissionsSet.WorkflowsTriggersPermissionsSetRequestBuilder WorkflowsTriggersPermissionsSet
+        {
+            get => new global::Soenneker.Slack.OpenApiClient.Api.WorkflowsTriggersPermissionsSet.WorkflowsTriggersPermissionsSetRequestBuilder(PathParameters, RequestAdapter);
         }
         /// <summary>
         /// Instantiates a new <see cref="global::Soenneker.Slack.OpenApiClient.Api.ApiRequestBuilder"/> and sets the default values.

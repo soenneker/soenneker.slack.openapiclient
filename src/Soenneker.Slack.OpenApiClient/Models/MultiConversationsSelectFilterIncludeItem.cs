@@ -8,6 +8,14 @@ namespace Soenneker.Slack.OpenApiClient.Models
     public enum MultiConversationsSelectFilterIncludeItem
     #pragma warning restore CS1591
     {
+        [EnumMember(Value = "public")]
+        #pragma warning disable CS1591
+        PublicValue,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "private")]
+        #pragma warning disable CS1591
+        PrivateValue,
+        #pragma warning restore CS1591
         [EnumMember(Value = "im")]
         #pragma warning disable CS1591
         Im,
@@ -15,14 +23,6 @@ namespace Soenneker.Slack.OpenApiClient.Models
         [EnumMember(Value = "mpim")]
         #pragma warning disable CS1591
         Mpim,
-        #pragma warning restore CS1591
-        [EnumMember(Value = "private")]
-        #pragma warning disable CS1591
-        PrivateValue,
-        #pragma warning restore CS1591
-        [EnumMember(Value = "public")]
-        #pragma warning disable CS1591
-        PublicValue,
         #pragma warning restore CS1591
     }
 }

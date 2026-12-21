@@ -47,7 +47,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
         public List<string> Emails { get => _explicitNullValueEmails; set { _explicitNullValueEmails = value; AdditionalData?.Remove("emails"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("emails"); else _explicitNullProperties?.Remove("emails"); } }
         private List<string> _explicitNullValueEmails = default!;
 #endif
-        /// <summary>Whether invite is to an external limited member. Defaults to `true`.</summary>
+        /// <summary>Optional boolean on whether invite is to an external limited member. Defaults to `true`.</summary>
         public bool? ExternalLimited { get => _explicitNullValueExternalLimited; set { _explicitNullValueExternalLimited = value; AdditionalData?.Remove("external_limited"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("external_limited"); else _explicitNullProperties?.Remove("external_limited"); } }
         private bool? _explicitNullValueExternalLimited = default!;
         /// <summary>

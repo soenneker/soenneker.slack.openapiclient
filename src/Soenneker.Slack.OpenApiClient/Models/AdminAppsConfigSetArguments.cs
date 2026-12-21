@@ -21,6 +21,8 @@ namespace Soenneker.Slack.OpenApiClient.Models
             else if (parseNode.GetChildNode("app_id") is { } nullNodeAppId && nullNodeAppId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) AppId = null;
             if (parseNode.GetChildNode("domain_restrictions") is null) { _explicitNullValueDomainRestrictions = default!; _explicitNullProperties?.Remove("domain_restrictions"); }
             else if (parseNode.GetChildNode("domain_restrictions") is { } nullNodeDomainRestrictions && nullNodeDomainRestrictions.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) DomainRestrictions = null;
+            if (parseNode.GetChildNode("rich_link_preview_type") is null) { _explicitNullValueRichLinkPreviewType = default!; _explicitNullProperties?.Remove("rich_link_preview_type"); }
+            else if (parseNode.GetChildNode("rich_link_preview_type") is { } nullNodeRichLinkPreviewType && nullNodeRichLinkPreviewType.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) RichLinkPreviewType = null;
             if (parseNode.GetChildNode("token") is null) { _explicitNullValueToken = default!; _explicitNullProperties?.Remove("token"); }
             else if (parseNode.GetChildNode("token") is { } nullNodeToken && nullNodeToken.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Token = null;
             if (parseNode.GetChildNode("workflow_auth_strategy") is null) { _explicitNullValueWorkflowAuthStrategy = default!; _explicitNullProperties?.Remove("workflow_auth_strategy"); }
@@ -49,6 +51,9 @@ namespace Soenneker.Slack.OpenApiClient.Models
         public global::Soenneker.Slack.OpenApiClient.Models.AdminAppsConfigSetArgumentsDomainRestrictions DomainRestrictions { get => _explicitNullValueDomainRestrictions; set { _explicitNullValueDomainRestrictions = value; AdditionalData?.Remove("domain_restrictions"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("domain_restrictions"); else _explicitNullProperties?.Remove("domain_restrictions"); } }
         private global::Soenneker.Slack.OpenApiClient.Models.AdminAppsConfigSetArgumentsDomainRestrictions _explicitNullValueDomainRestrictions = default!;
 #endif
+        /// <summary>Indicates the app-level override for rich link preview. Unsupported for free teams.</summary>
+        public global::Soenneker.Slack.OpenApiClient.Models.AdminAppsConfigSetArgumentsRichLinkPreviewType? RichLinkPreviewType { get => _explicitNullValueRichLinkPreviewType; set { _explicitNullValueRichLinkPreviewType = value; AdditionalData?.Remove("rich_link_preview_type"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("rich_link_preview_type"); else _explicitNullProperties?.Remove("rich_link_preview_type"); } }
+        private global::Soenneker.Slack.OpenApiClient.Models.AdminAppsConfigSetArgumentsRichLinkPreviewType? _explicitNullValueRichLinkPreviewType = default!;
         /// <summary>Overridable authentication token bearing required scopes.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -85,10 +90,11 @@ namespace Soenneker.Slack.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(4)
+            return new Dictionary<string, Action<IParseNode>>(5)
             {
                 { "app_id", n => { AppId = n.GetStringValue(); } },
                 { "domain_restrictions", n => { DomainRestrictions = n.GetObjectValue<global::Soenneker.Slack.OpenApiClient.Models.AdminAppsConfigSetArgumentsDomainRestrictions>(global::Soenneker.Slack.OpenApiClient.Models.AdminAppsConfigSetArgumentsDomainRestrictions.CreateFromDiscriminatorValue); } },
+                { "rich_link_preview_type", n => { var parsed = n.GetEnumValue<global::Soenneker.Slack.OpenApiClient.Models.AdminAppsConfigSetArgumentsRichLinkPreviewType>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueRichLinkPreviewType = default; _explicitNullProperties?.Remove("rich_link_preview_type"); AdditionalData["rich_link_preview_type"] = unknown; } else { RichLinkPreviewType = parsed; AdditionalData.Remove("rich_link_preview_type"); } } },
                 { "token", n => { Token = n.GetStringValue(); } },
                 { "workflow_auth_strategy", n => { var parsed = n.GetEnumValue<global::Soenneker.Slack.OpenApiClient.Models.AdminAppsConfigSetArgumentsWorkflowAuthStrategy>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueWorkflowAuthStrategy = default; _explicitNullProperties?.Remove("workflow_auth_strategy"); AdditionalData["workflow_auth_strategy"] = unknown; } else { WorkflowAuthStrategy = parsed; AdditionalData.Remove("workflow_auth_strategy"); } } },
             };
@@ -102,6 +108,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteStringValue("app_id", AppId);
             writer.WriteObjectValue<global::Soenneker.Slack.OpenApiClient.Models.AdminAppsConfigSetArgumentsDomainRestrictions>("domain_restrictions", DomainRestrictions);
+            writer.WriteEnumValue<global::Soenneker.Slack.OpenApiClient.Models.AdminAppsConfigSetArgumentsRichLinkPreviewType>("rich_link_preview_type", RichLinkPreviewType);
             writer.WriteStringValue("token", Token);
             writer.WriteEnumValue<global::Soenneker.Slack.OpenApiClient.Models.AdminAppsConfigSetArgumentsWorkflowAuthStrategy>("workflow_auth_strategy", WorkflowAuthStrategy);
             if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);

@@ -34,7 +34,7 @@ namespace Soenneker.Slack.OpenApiClient.Api.CallsParticipantsRemove
         {
         }
         /// <summary>
-        /// Call the calls.participants.remove method
+        /// Registers participants removed from a Call.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Slack.OpenApiClient.Models.CallsParticipantsRemoveResponse"/></returns>
         /// <param name="body">The request body</param>
@@ -54,7 +54,7 @@ namespace Soenneker.Slack.OpenApiClient.Api.CallsParticipantsRemove
             return await RequestAdapter.SendAsync<global::Soenneker.Slack.OpenApiClient.Models.CallsParticipantsRemoveResponse>(requestInfo, global::Soenneker.Slack.OpenApiClient.Models.CallsParticipantsRemoveResponse.CreateFromDiscriminatorValue, new global::System.Collections.Generic.Dictionary<string, global::Microsoft.Kiota.Abstractions.Serialization.ParsableFactory<global::Microsoft.Kiota.Abstractions.Serialization.IParsable>> { { "4XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue }, { "5XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue } }, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Call the calls.participants.remove method
+        /// Registers participants removed from a Call.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>

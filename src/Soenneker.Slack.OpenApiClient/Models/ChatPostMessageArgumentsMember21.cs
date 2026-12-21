@@ -21,6 +21,8 @@ namespace Soenneker.Slack.OpenApiClient.Models
             else if (parseNode.GetChildNode("as_user") is { } nullNodeAsUser && nullNodeAsUser.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) AsUser = null;
             if (parseNode.GetChildNode("channel") is null) { _explicitNullValueChannel = default!; _explicitNullProperties?.Remove("channel"); }
             else if (parseNode.GetChildNode("channel") is { } nullNodeChannel && nullNodeChannel.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Channel = null;
+            if (parseNode.GetChildNode("current_draft_last_updated_ts") is null) { _explicitNullValueCurrentDraftLastUpdatedTs = default!; _explicitNullProperties?.Remove("current_draft_last_updated_ts"); }
+            else if (parseNode.GetChildNode("current_draft_last_updated_ts") is { } nullNodeCurrentDraftLastUpdatedTs && nullNodeCurrentDraftLastUpdatedTs.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) CurrentDraftLastUpdatedTs = null;
             if (parseNode.GetChildNode("link_names") is null) { _explicitNullValueLinkNames = default!; _explicitNullProperties?.Remove("link_names"); }
             else if (parseNode.GetChildNode("link_names") is { } nullNodeLinkNames && nullNodeLinkNames.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) LinkNames = null;
             if (parseNode.GetChildNode("markdown_text") is null) { _explicitNullValueMarkdownText = default!; _explicitNullProperties?.Remove("markdown_text"); }
@@ -35,6 +37,8 @@ namespace Soenneker.Slack.OpenApiClient.Models
             else if (parseNode.GetChildNode("reply_broadcast") is { } nullNodeReplyBroadcast && nullNodeReplyBroadcast.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ReplyBroadcast = null;
             if (parseNode.GetChildNode("thread_ts") is null) { _explicitNullValueThreadTs = default!; _explicitNullProperties?.Remove("thread_ts"); }
             else if (parseNode.GetChildNode("thread_ts") is { } nullNodeThreadTs && nullNodeThreadTs.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ThreadTs = null;
+            if (parseNode.GetChildNode("unfurl_app_links") is null) { _explicitNullValueUnfurlAppLinks = default!; _explicitNullProperties?.Remove("unfurl_app_links"); }
+            else if (parseNode.GetChildNode("unfurl_app_links") is { } nullNodeUnfurlAppLinks && nullNodeUnfurlAppLinks.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) UnfurlAppLinks = null;
             if (parseNode.GetChildNode("unfurl_links") is null) { _explicitNullValueUnfurlLinks = default!; _explicitNullProperties?.Remove("unfurl_links"); }
             else if (parseNode.GetChildNode("unfurl_links") is { } nullNodeUnfurlLinks && nullNodeUnfurlLinks.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) UnfurlLinks = null;
             if (parseNode.GetChildNode("unfurl_media") is null) { _explicitNullValueUnfurlMedia = default!; _explicitNullProperties?.Remove("unfurl_media"); }
@@ -56,6 +60,16 @@ namespace Soenneker.Slack.OpenApiClient.Models
         public string Channel { get => _explicitNullValueChannel; set { _explicitNullValueChannel = value; AdditionalData?.Remove("channel"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("channel"); else _explicitNullProperties?.Remove("channel"); } }
         private string _explicitNullValueChannel = default!;
 #endif
+        /// <summary>This field represents the timestamp of the draft&apos;s last update at the time this API is called. Ifthe current message is a draft, this field can be provided to ensure synchronization with the server.e.g. `1524523204.000192`</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? CurrentDraftLastUpdatedTs { get => _explicitNullValueCurrentDraftLastUpdatedTs; set { _explicitNullValueCurrentDraftLastUpdatedTs = value; AdditionalData?.Remove("current_draft_last_updated_ts"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("current_draft_last_updated_ts"); else _explicitNullProperties?.Remove("current_draft_last_updated_ts"); } }
+        private string? _explicitNullValueCurrentDraftLastUpdatedTs = default!;
+#nullable restore
+#else
+        public string CurrentDraftLastUpdatedTs { get => _explicitNullValueCurrentDraftLastUpdatedTs; set { _explicitNullValueCurrentDraftLastUpdatedTs = value; AdditionalData?.Remove("current_draft_last_updated_ts"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("current_draft_last_updated_ts"); else _explicitNullProperties?.Remove("current_draft_last_updated_ts"); } }
+        private string _explicitNullValueCurrentDraftLastUpdatedTs = default!;
+#endif
         /// <summary>Find and link channel names and usernames.</summary>
         public bool? LinkNames { get => _explicitNullValueLinkNames; set { _explicitNullValueLinkNames = value; AdditionalData?.Remove("link_names"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("link_names"); else _explicitNullProperties?.Remove("link_names"); } }
         private bool? _explicitNullValueLinkNames = default!;
@@ -69,7 +83,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
         public string MarkdownText { get => _explicitNullValueMarkdownText; set { _explicitNullValueMarkdownText = value; AdditionalData?.Remove("markdown_text"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("markdown_text"); else _explicitNullProperties?.Remove("markdown_text"); } }
         private string _explicitNullValueMarkdownText = default!;
 #endif
-        /// <summary>Object representing message metadata, entity and/or event data to attach to a Slack message.Provide &apos;entities&apos; to set work object entity metadata.Provide &apos;event_type&apos; and &apos;event_payload&apos; to set event metadata.</summary>
+        /// <summary>JSON object with event_type and event_payload fields. You can also provide Work Object entitymetadata using this parameter. Metadata you post to Slack is accessible to any app or user who is a member of thatworkspace.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public global::Soenneker.Slack.OpenApiClient.Models.ChatPostMessageMetadataMetadata? Metadata { get => _explicitNullValueMetadata; set { _explicitNullValueMetadata = value; AdditionalData?.Remove("metadata"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("metadata"); else _explicitNullProperties?.Remove("metadata"); } }
@@ -98,6 +112,9 @@ namespace Soenneker.Slack.OpenApiClient.Models
         public string ThreadTs { get => _explicitNullValueThreadTs; set { _explicitNullValueThreadTs = value; AdditionalData?.Remove("thread_ts"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("thread_ts"); else _explicitNullProperties?.Remove("thread_ts"); } }
         private string _explicitNullValueThreadTs = default!;
 #endif
+        /// <summary>Pass `true` to unfurl links from installed apps, or `false` to prevent app links from unfurling. Whenomitted, app links follow the `unfurl_links` setting.</summary>
+        public bool? UnfurlAppLinks { get => _explicitNullValueUnfurlAppLinks; set { _explicitNullValueUnfurlAppLinks = value; AdditionalData?.Remove("unfurl_app_links"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("unfurl_app_links"); else _explicitNullProperties?.Remove("unfurl_app_links"); } }
+        private bool? _explicitNullValueUnfurlAppLinks = default!;
         /// <summary>Pass `true` to enable unfurling of primarily text-based content.</summary>
         public bool? UnfurlLinks { get => _explicitNullValueUnfurlLinks; set { _explicitNullValueUnfurlLinks = value; AdditionalData?.Remove("unfurl_links"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("unfurl_links"); else _explicitNullProperties?.Remove("unfurl_links"); } }
         private bool? _explicitNullValueUnfurlLinks = default!;
@@ -127,10 +144,11 @@ namespace Soenneker.Slack.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(11)
+            return new Dictionary<string, Action<IParseNode>>(13)
             {
                 { "as_user", n => { AsUser = n.GetBoolValue(); } },
                 { "channel", n => { Channel = n.GetStringValue(); } },
+                { "current_draft_last_updated_ts", n => { CurrentDraftLastUpdatedTs = n.GetStringValue(); } },
                 { "link_names", n => { LinkNames = n.GetBoolValue(); } },
                 { "markdown_text", n => { MarkdownText = n.GetStringValue(); } },
                 { "metadata", n => { Metadata = n.GetObjectValue<global::Soenneker.Slack.OpenApiClient.Models.ChatPostMessageMetadataMetadata>(global::Soenneker.Slack.OpenApiClient.Models.ChatPostMessageMetadataMetadata.CreateFromDiscriminatorValue); } },
@@ -138,6 +156,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
                 { "parse", n => { var parsed = n.GetEnumValue<global::Soenneker.Slack.OpenApiClient.Models.ChatPostEphemeralArgumentsParse>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueParse = default; _explicitNullProperties?.Remove("parse"); AdditionalData["parse"] = unknown; } else { Parse = parsed; AdditionalData.Remove("parse"); } } },
                 { "reply_broadcast", n => { ReplyBroadcast = n.GetBoolValue(); } },
                 { "thread_ts", n => { ThreadTs = n.GetStringValue(); } },
+                { "unfurl_app_links", n => { UnfurlAppLinks = n.GetBoolValue(); } },
                 { "unfurl_links", n => { UnfurlLinks = n.GetBoolValue(); } },
                 { "unfurl_media", n => { UnfurlMedia = n.GetBoolValue(); } },
             };
@@ -151,6 +170,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteBoolValue("as_user", AsUser);
             writer.WriteStringValue("channel", Channel);
+            writer.WriteStringValue("current_draft_last_updated_ts", CurrentDraftLastUpdatedTs);
             writer.WriteBoolValue("link_names", LinkNames);
             writer.WriteStringValue("markdown_text", MarkdownText);
             writer.WriteObjectValue<global::Soenneker.Slack.OpenApiClient.Models.ChatPostMessageMetadataMetadata>("metadata", Metadata);
@@ -158,6 +178,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
             writer.WriteEnumValue<global::Soenneker.Slack.OpenApiClient.Models.ChatPostEphemeralArgumentsParse>("parse", Parse);
             writer.WriteBoolValue("reply_broadcast", ReplyBroadcast);
             writer.WriteStringValue("thread_ts", ThreadTs);
+            writer.WriteBoolValue("unfurl_app_links", UnfurlAppLinks);
             writer.WriteBoolValue("unfurl_links", UnfurlLinks);
             writer.WriteBoolValue("unfurl_media", UnfurlMedia);
             if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);

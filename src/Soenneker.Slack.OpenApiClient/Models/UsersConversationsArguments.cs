@@ -21,6 +21,8 @@ namespace Soenneker.Slack.OpenApiClient.Models
             else if (parseNode.GetChildNode("cursor") is { } nullNodeCursor && nullNodeCursor.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Cursor = null;
             if (parseNode.GetChildNode("exclude_archived") is null) { _explicitNullValueExcludeArchived = default!; _explicitNullProperties?.Remove("exclude_archived"); }
             else if (parseNode.GetChildNode("exclude_archived") is { } nullNodeExcludeArchived && nullNodeExcludeArchived.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ExcludeArchived = null;
+            if (parseNode.GetChildNode("exclude_muted") is null) { _explicitNullValueExcludeMuted = default!; _explicitNullProperties?.Remove("exclude_muted"); }
+            else if (parseNode.GetChildNode("exclude_muted") is { } nullNodeExcludeMuted && nullNodeExcludeMuted.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ExcludeMuted = null;
             if (parseNode.GetChildNode("limit") is null) { _explicitNullValueLimit = default!; _explicitNullProperties?.Remove("limit"); }
             else if (parseNode.GetChildNode("limit") is { } nullNodeLimit && nullNodeLimit.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Limit = null;
             if (parseNode.GetChildNode("team_id") is null) { _explicitNullValueTeamId = default!; _explicitNullProperties?.Remove("team_id"); }
@@ -48,6 +50,9 @@ namespace Soenneker.Slack.OpenApiClient.Models
         /// <summary>Set to `true` to exclude archived channels from the list. Default is `false`.</summary>
         public bool? ExcludeArchived { get => _explicitNullValueExcludeArchived; set { _explicitNullValueExcludeArchived = value; AdditionalData?.Remove("exclude_archived"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("exclude_archived"); else _explicitNullProperties?.Remove("exclude_archived"); } }
         private bool? _explicitNullValueExcludeArchived = default!;
+        /// <summary>Set to `true` to exclude muted channels from the list</summary>
+        public bool? ExcludeMuted { get => _explicitNullValueExcludeMuted; set { _explicitNullValueExcludeMuted = value; AdditionalData?.Remove("exclude_muted"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("exclude_muted"); else _explicitNullProperties?.Remove("exclude_muted"); } }
+        private bool? _explicitNullValueExcludeMuted = default!;
         /// <summary>The maximum number of items to return. Fewer than the requested number of items may be returned,even if the end of the list hasn&apos;t been reached. Must be an integer with a max value of `999`. Default is `100`.</summary>
         public double? Limit { get => _explicitNullValueLimit; set { _explicitNullValueLimit = value; AdditionalData?.Remove("limit"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("limit"); else _explicitNullProperties?.Remove("limit"); } }
         private double? _explicitNullValueLimit = default!;
@@ -114,10 +119,11 @@ namespace Soenneker.Slack.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(7)
+            return new Dictionary<string, Action<IParseNode>>(8)
             {
                 { "cursor", n => { Cursor = n.GetStringValue(); } },
                 { "exclude_archived", n => { ExcludeArchived = n.GetBoolValue(); } },
+                { "exclude_muted", n => { ExcludeMuted = n.GetBoolValue(); } },
                 { "limit", n => { Limit = n.GetDoubleValue(); } },
                 { "team_id", n => { TeamId = n.GetStringValue(); } },
                 { "token", n => { Token = n.GetStringValue(); } },
@@ -134,6 +140,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteStringValue("cursor", Cursor);
             writer.WriteBoolValue("exclude_archived", ExcludeArchived);
+            writer.WriteBoolValue("exclude_muted", ExcludeMuted);
             writer.WriteDoubleValue("limit", Limit);
             writer.WriteStringValue("team_id", TeamId);
             writer.WriteStringValue("token", Token);

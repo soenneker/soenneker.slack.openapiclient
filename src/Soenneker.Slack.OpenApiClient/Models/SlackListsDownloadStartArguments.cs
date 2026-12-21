@@ -17,8 +17,14 @@ namespace Soenneker.Slack.OpenApiClient.Models
 
         public virtual void CaptureExplicitNulls(global::Microsoft.Kiota.Abstractions.Serialization.IParseNode parseNode)
         {
+            if (parseNode.GetChildNode("format") is null) { _explicitNullValueFormat = default!; _explicitNullProperties?.Remove("format"); }
+            else if (parseNode.GetChildNode("format") is { } nullNodeFormat && nullNodeFormat.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Format = null;
             if (parseNode.GetChildNode("include_archived") is null) { _explicitNullValueIncludeArchived = default!; _explicitNullProperties?.Remove("include_archived"); }
             else if (parseNode.GetChildNode("include_archived") is { } nullNodeIncludeArchived && nullNodeIncludeArchived.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) IncludeArchived = null;
+            if (parseNode.GetChildNode("include_attachments") is null) { _explicitNullValueIncludeAttachments = default!; _explicitNullProperties?.Remove("include_attachments"); }
+            else if (parseNode.GetChildNode("include_attachments") is { } nullNodeIncludeAttachments && nullNodeIncludeAttachments.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) IncludeAttachments = null;
+            if (parseNode.GetChildNode("include_threads") is null) { _explicitNullValueIncludeThreads = default!; _explicitNullProperties?.Remove("include_threads"); }
+            else if (parseNode.GetChildNode("include_threads") is { } nullNodeIncludeThreads && nullNodeIncludeThreads.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) IncludeThreads = null;
             if (parseNode.GetChildNode("list_id") is null) { _explicitNullValueListId = default!; _explicitNullProperties?.Remove("list_id"); }
             else if (parseNode.GetChildNode("list_id") is { } nullNodeListId && nullNodeListId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ListId = null;
             if (parseNode.GetChildNode("token") is null) { _explicitNullValueToken = default!; _explicitNullProperties?.Remove("token"); }
@@ -27,9 +33,18 @@ namespace Soenneker.Slack.OpenApiClient.Models
 
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
+        /// <summary>Format of the export. Defaults to `csv` for backward compatibility. Use `json` for a complete,hierarchical export.</summary>
+        public global::Soenneker.Slack.OpenApiClient.Models.SlackListsDownloadStartArgumentsFormat? Format { get => _explicitNullValueFormat; set { _explicitNullValueFormat = value; AdditionalData?.Remove("format"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("format"); else _explicitNullProperties?.Remove("format"); } }
+        private global::Soenneker.Slack.OpenApiClient.Models.SlackListsDownloadStartArgumentsFormat? _explicitNullValueFormat = default!;
         /// <summary>Boolean indicating whether to include archived items.</summary>
         public bool? IncludeArchived { get => _explicitNullValueIncludeArchived; set { _explicitNullValueIncludeArchived = value; AdditionalData?.Remove("include_archived"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("include_archived"); else _explicitNullProperties?.Remove("include_archived"); } }
         private bool? _explicitNullValueIncludeArchived = default!;
+        /// <summary>Include file attachment metadata and access paths in the export. Only applies when `format` is `json`.</summary>
+        public bool? IncludeAttachments { get => _explicitNullValueIncludeAttachments; set { _explicitNullValueIncludeAttachments = value; AdditionalData?.Remove("include_attachments"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("include_attachments"); else _explicitNullProperties?.Remove("include_attachments"); } }
+        private bool? _explicitNullValueIncludeAttachments = default!;
+        /// <summary>Include each item&apos;s conversation thread in the export. Only applies when `format` is `json`.</summary>
+        public bool? IncludeThreads { get => _explicitNullValueIncludeThreads; set { _explicitNullValueIncludeThreads = value; AdditionalData?.Remove("include_threads"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("include_threads"); else _explicitNullProperties?.Remove("include_threads"); } }
+        private bool? _explicitNullValueIncludeThreads = default!;
         /// <summary>Encoded ID of the List.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -73,9 +88,12 @@ namespace Soenneker.Slack.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>
+            return new Dictionary<string, Action<IParseNode>>(6)
             {
+                { "format", n => { var parsed = n.GetEnumValue<global::Soenneker.Slack.OpenApiClient.Models.SlackListsDownloadStartArgumentsFormat>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueFormat = default; _explicitNullProperties?.Remove("format"); AdditionalData["format"] = unknown; } else { Format = parsed; AdditionalData.Remove("format"); } } },
                 { "include_archived", n => { IncludeArchived = n.GetBoolValue(); } },
+                { "include_attachments", n => { IncludeAttachments = n.GetBoolValue(); } },
+                { "include_threads", n => { IncludeThreads = n.GetBoolValue(); } },
                 { "list_id", n => { ListId = n.GetStringValue(); } },
                 { "token", n => { Token = n.GetStringValue(); } },
             };
@@ -87,7 +105,10 @@ namespace Soenneker.Slack.OpenApiClient.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
+            writer.WriteEnumValue<global::Soenneker.Slack.OpenApiClient.Models.SlackListsDownloadStartArgumentsFormat>("format", Format);
             writer.WriteBoolValue("include_archived", IncludeArchived);
+            writer.WriteBoolValue("include_attachments", IncludeAttachments);
+            writer.WriteBoolValue("include_threads", IncludeThreads);
             writer.WriteStringValue("list_id", ListId);
             writer.WriteStringValue("token", Token);
             if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);

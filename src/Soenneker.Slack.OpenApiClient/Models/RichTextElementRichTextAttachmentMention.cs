@@ -120,12 +120,12 @@ namespace Soenneker.Slack.OpenApiClient.Models
         /// <summary>A limited style object for styling rich text `text` elements.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Soenneker.Slack.OpenApiClient.Models.RichTextAttachmentMentionStyle? Style { get => _explicitNullValueStyle; set { _explicitNullValueStyle = value; if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("style"); else _explicitNullProperties?.Remove("style"); } }
-        private global::Soenneker.Slack.OpenApiClient.Models.RichTextAttachmentMentionStyle? _explicitNullValueStyle = default!;
+        public global::Soenneker.Slack.OpenApiClient.Models.RichTextStyle? Style { get => _explicitNullValueStyle; set { _explicitNullValueStyle = value; if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("style"); else _explicitNullProperties?.Remove("style"); } }
+        private global::Soenneker.Slack.OpenApiClient.Models.RichTextStyle? _explicitNullValueStyle = default!;
 #nullable restore
 #else
-        public global::Soenneker.Slack.OpenApiClient.Models.RichTextAttachmentMentionStyle Style { get => _explicitNullValueStyle; set { _explicitNullValueStyle = value; if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("style"); else _explicitNullProperties?.Remove("style"); } }
-        private global::Soenneker.Slack.OpenApiClient.Models.RichTextAttachmentMentionStyle _explicitNullValueStyle = default!;
+        public global::Soenneker.Slack.OpenApiClient.Models.RichTextStyle Style { get => _explicitNullValueStyle; set { _explicitNullValueStyle = value; if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("style"); else _explicitNullProperties?.Remove("style"); } }
+        private global::Soenneker.Slack.OpenApiClient.Models.RichTextStyle _explicitNullValueStyle = default!;
 #endif
         /// <summary>Fallback text if attachment not found.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -183,7 +183,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
                 { "icon_url", n => { IconUrl = n.GetStringValue(); } },
                 { "product_name", n => { ProductName = n.GetStringValue(); } },
                 { "reference_object_type", n => { ReferenceObjectType = n.GetStringValue(); } },
-                { "style", n => { Style = n.GetObjectValue<global::Soenneker.Slack.OpenApiClient.Models.RichTextAttachmentMentionStyle>(global::Soenneker.Slack.OpenApiClient.Models.RichTextAttachmentMentionStyle.CreateFromDiscriminatorValue); } },
+                { "style", n => { Style = n.GetObjectValue<global::Soenneker.Slack.OpenApiClient.Models.RichTextStyle>(global::Soenneker.Slack.OpenApiClient.Models.RichTextStyle.CreateFromDiscriminatorValue); } },
                 { "text", n => { Text = n.GetStringValue(); } },
                 { "ts", n => { Ts = n.GetStringValue(); } },
                 { "url", n => { Url = n.GetStringValue(); } },
@@ -205,7 +205,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
             writer.WriteStringValue("icon_url", IconUrl);
             writer.WriteStringValue("product_name", ProductName);
             writer.WriteStringValue("reference_object_type", ReferenceObjectType);
-            writer.WriteObjectValue<global::Soenneker.Slack.OpenApiClient.Models.RichTextAttachmentMentionStyle>("style", Style);
+            writer.WriteObjectValue<global::Soenneker.Slack.OpenApiClient.Models.RichTextStyle>("style", Style);
             writer.WriteStringValue("text", Text);
             writer.WriteStringValue("ts", Ts);
             writer.WriteStringValue("url", Url);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);

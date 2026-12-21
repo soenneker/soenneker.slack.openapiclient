@@ -81,12 +81,12 @@ namespace Soenneker.Slack.OpenApiClient.Models
         /// <summary>The skills property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Soenneker.Slack.OpenApiClient.Models.Skill2>? Skills { get => _explicitNullValueSkills; set { _explicitNullValueSkills = value; AdditionalData?.Remove("skills"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("skills"); else _explicitNullProperties?.Remove("skills"); } }
-        private List<global::Soenneker.Slack.OpenApiClient.Models.Skill2>? _explicitNullValueSkills = default!;
+        public List<global::Soenneker.Slack.OpenApiClient.Models.Skill3>? Skills { get => _explicitNullValueSkills; set { _explicitNullValueSkills = value; AdditionalData?.Remove("skills"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("skills"); else _explicitNullProperties?.Remove("skills"); } }
+        private List<global::Soenneker.Slack.OpenApiClient.Models.Skill3>? _explicitNullValueSkills = default!;
 #nullable restore
 #else
-        public List<global::Soenneker.Slack.OpenApiClient.Models.Skill2> Skills { get => _explicitNullValueSkills; set { _explicitNullValueSkills = value; AdditionalData?.Remove("skills"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("skills"); else _explicitNullProperties?.Remove("skills"); } }
-        private List<global::Soenneker.Slack.OpenApiClient.Models.Skill2> _explicitNullValueSkills = default!;
+        public List<global::Soenneker.Slack.OpenApiClient.Models.Skill3> Skills { get => _explicitNullValueSkills; set { _explicitNullValueSkills = value; AdditionalData?.Remove("skills"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("skills"); else _explicitNullProperties?.Remove("skills"); } }
+        private List<global::Soenneker.Slack.OpenApiClient.Models.Skill3> _explicitNullValueSkills = default!;
 #endif
         /// <summary>The warning property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -128,7 +128,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
                 { "ok", n => { Ok = n.GetBoolValue(); } },
                 { "provided", n => { Provided = n.GetStringValue(); } },
                 { "response_metadata", n => { ResponseMetadata = n.GetObjectValue<global::Soenneker.Slack.OpenApiClient.Models.SlackbotSkillsListResponseResponseMetadata>(global::Soenneker.Slack.OpenApiClient.Models.SlackbotSkillsListResponseResponseMetadata.CreateFromDiscriminatorValue); } },
-                { "skills", n => { Skills = n.GetCollectionOfObjectValues<global::Soenneker.Slack.OpenApiClient.Models.Skill2>(global::Soenneker.Slack.OpenApiClient.Models.Skill2.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "skills", n => { Skills = n.GetCollectionOfObjectValues<global::Soenneker.Slack.OpenApiClient.Models.Skill3>(global::Soenneker.Slack.OpenApiClient.Models.Skill3.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "warning", n => { Warning = n.GetStringValue(); } },
             };
         }
@@ -144,7 +144,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
             writer.WriteBoolValue("ok", Ok);
             writer.WriteStringValue("provided", Provided);
             writer.WriteObjectValue<global::Soenneker.Slack.OpenApiClient.Models.SlackbotSkillsListResponseResponseMetadata>("response_metadata", ResponseMetadata);
-            writer.WriteCollectionOfObjectValues<global::Soenneker.Slack.OpenApiClient.Models.Skill2>("skills", Skills);
+            writer.WriteCollectionOfObjectValues<global::Soenneker.Slack.OpenApiClient.Models.Skill3>("skills", Skills);
             writer.WriteStringValue("warning", Warning);
             if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             writer.WriteAdditionalData(AdditionalData);

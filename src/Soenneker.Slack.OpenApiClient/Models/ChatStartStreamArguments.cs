@@ -53,7 +53,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
         public string Channel { get => _explicitNullValueChannel; set { _explicitNullValueChannel = value; AdditionalData?.Remove("channel"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("channel"); else _explicitNullProperties?.Remove("channel"); } }
         private string _explicitNullValueChannel = default!;
 #endif
-        /// <summary>An array of [chunk objects](https://docs.slack.dev/messaging/sending-and-scheduling-messages#text-streaming) to start the stream with.Either `markdown_text` or `chunks` is required.</summary>
+        /// <summary>Array of streaming chunks. Can include[markdown text chunk](https://docs.slack.dev/reference/methods/chat.startStream#markdown_text-chunks) objects,[task update chunk](https://docs.slack.dev/reference/methods/chat.startStream#task_update-chunks) objects,[plan update chunks](https://docs.slack.dev/reference/methods/chat.startStream#plan_update-chunks), or[blocks chunks](https://docs.slack.dev/reference/methods/chat.startStream#blocks-chunks).</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public List<global::Soenneker.Slack.OpenApiClient.Models.AnyChunk>? Chunks { get => _explicitNullValueChunks; set { _explicitNullValueChunks = value; AdditionalData?.Remove("chunks"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("chunks"); else _explicitNullProperties?.Remove("chunks"); } }
@@ -93,7 +93,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
         public string MarkdownText { get => _explicitNullValueMarkdownText; set { _explicitNullValueMarkdownText = value; AdditionalData?.Remove("markdown_text"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("markdown_text"); else _explicitNullProperties?.Remove("markdown_text"); } }
         private string _explicitNullValueMarkdownText = default!;
 #endif
-        /// <summary>The ID of the team that is associated with `recipient_user_id`.This is required when starting a streaming conversation outside of a DM.</summary>
+        /// <summary>The encoded ID of the team the user receiving the streaming text belongs to. Required when streamingto channels.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? RecipientTeamId { get => _explicitNullValueRecipientTeamId; set { _explicitNullValueRecipientTeamId = value; AdditionalData?.Remove("recipient_team_id"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("recipient_team_id"); else _explicitNullProperties?.Remove("recipient_team_id"); } }
@@ -103,7 +103,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
         public string RecipientTeamId { get => _explicitNullValueRecipientTeamId; set { _explicitNullValueRecipientTeamId = value; AdditionalData?.Remove("recipient_team_id"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("recipient_team_id"); else _explicitNullProperties?.Remove("recipient_team_id"); } }
         private string _explicitNullValueRecipientTeamId = default!;
 #endif
-        /// <summary>The ID of the user to receive the streaming conversation messages.This is required when starting a streaming conversation outside of a DM.</summary>
+        /// <summary>The encoded ID of the user to receive the streaming text. Required when streaming to channels.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? RecipientUserId { get => _explicitNullValueRecipientUserId; set { _explicitNullValueRecipientUserId = value; AdditionalData?.Remove("recipient_user_id"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("recipient_user_id"); else _explicitNullProperties?.Remove("recipient_user_id"); } }
@@ -113,7 +113,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
         public string RecipientUserId { get => _explicitNullValueRecipientUserId; set { _explicitNullValueRecipientUserId = value; AdditionalData?.Remove("recipient_user_id"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("recipient_user_id"); else _explicitNullProperties?.Remove("recipient_user_id"); } }
         private string _explicitNullValueRecipientUserId = default!;
 #endif
-        /// <summary>Specifies how tasks are displayed in the message. A &quot;timeline&quot; displays individual tasks with text and &quot;plan&quot; displays all tasks together.</summary>
+        /// <summary>Specifies how tasks are displayed in the message. `timeline` task updates render as individual taskcards interleaved with streamed text. `plan` task updates render together in a plan block.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? TaskDisplayMode { get => _explicitNullValueTaskDisplayMode; set { _explicitNullValueTaskDisplayMode = value; AdditionalData?.Remove("task_display_mode"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("task_display_mode"); else _explicitNullProperties?.Remove("task_display_mode"); } }

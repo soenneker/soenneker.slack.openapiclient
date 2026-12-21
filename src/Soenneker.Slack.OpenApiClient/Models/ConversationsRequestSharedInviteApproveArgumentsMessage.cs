@@ -8,7 +8,7 @@ using System;
 namespace Soenneker.Slack.OpenApiClient.Models
 {
     /// <summary>
-    /// Optional additional messaging to attach to the invite approval message.
+    /// Object describing the text to send along with the invite. If this object is specified, both `text`and `is_override` are required properties. If `is_override` is set to `true`, `text` will override the originalinvitation message. Otherwise, `text` will be appended to the original invitation message. The total length of themessage cannot exceed 560 characters. If `is_override` is set to `false`, the length of `text` and the userspecified message on the invite request in total must be less than 560 characters.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public partial class ConversationsRequestSharedInviteApproveArgumentsMessage : IAdditionalDataHolder, IParsable

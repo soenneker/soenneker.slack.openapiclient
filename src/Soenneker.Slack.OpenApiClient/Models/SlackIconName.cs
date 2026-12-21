@@ -19,9 +19,17 @@ namespace Soenneker.Slack.OpenApiClient.Models
         #pragma warning disable CS1591
         Code,
         #pragma warning restore CS1591
+        [EnumMember(Value = "file")]
+        #pragma warning disable CS1591
+        File,
+        #pragma warning restore CS1591
         [EnumMember(Value = "link")]
         #pragma warning disable CS1591
         Link,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "tag")]
+        #pragma warning disable CS1591
+        Tag,
         #pragma warning restore CS1591
         [EnumMember(Value = "user")]
         #pragma warning disable CS1591
@@ -111,10 +119,6 @@ namespace Soenneker.Slack.OpenApiClient.Models
         #pragma warning disable CS1591
         EyeOpen,
         #pragma warning restore CS1591
-        [EnumMember(Value = "file")]
-        #pragma warning disable CS1591
-        File,
-        #pragma warning restore CS1591
         [EnumMember(Value = "flag")]
         #pragma warning disable CS1591
         Flag,
@@ -202,10 +206,6 @@ namespace Soenneker.Slack.OpenApiClient.Models
         [EnumMember(Value = "star-filled")]
         #pragma warning disable CS1591
         StarFilled,
-        #pragma warning restore CS1591
-        [EnumMember(Value = "tag")]
-        #pragma warning disable CS1591
-        Tag,
         #pragma warning restore CS1591
         [EnumMember(Value = "thumbs-down")]
         #pragma warning disable CS1591

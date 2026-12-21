@@ -51,10 +51,10 @@ namespace Soenneker.Slack.OpenApiClient.Models
         public string InviteId { get => _explicitNullValueInviteId; set { _explicitNullValueInviteId = value; AdditionalData?.Remove("invite_id"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("invite_id"); else _explicitNullProperties?.Remove("invite_id"); } }
         private string _explicitNullValueInviteId = default!;
 #endif
-        /// <summary>Whether the invited team will have post-only permissions in the channel.Will override the value on the requested invite.</summary>
+        /// <summary>Optional boolean on whether the invited team will have post-only permissions in the channel.Will override the value on the requested invite.</summary>
         public bool? IsExternalLimited { get => _explicitNullValueIsExternalLimited; set { _explicitNullValueIsExternalLimited = value; AdditionalData?.Remove("is_external_limited"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("is_external_limited"); else _explicitNullProperties?.Remove("is_external_limited"); } }
         private bool? _explicitNullValueIsExternalLimited = default!;
-        /// <summary>Optional additional messaging to attach to the invite approval message.</summary>
+        /// <summary>Object describing the text to send along with the invite. If this object is specified, both `text`and `is_override` are required properties. If `is_override` is set to `true`, `text` will override the originalinvitation message. Otherwise, `text` will be appended to the original invitation message. The total length of themessage cannot exceed 560 characters. If `is_override` is set to `false`, the length of `text` and the userspecified message on the invite request in total must be less than 560 characters.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public global::Soenneker.Slack.OpenApiClient.Models.ConversationsRequestSharedInviteApproveArgumentsMessage? Message { get => _explicitNullValueMessage; set { _explicitNullValueMessage = value; AdditionalData?.Remove("message"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("message"); else _explicitNullProperties?.Remove("message"); } }

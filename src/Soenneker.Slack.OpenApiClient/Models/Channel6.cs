@@ -67,6 +67,8 @@ namespace Soenneker.Slack.OpenApiClient.Models
             else if (parseNode.GetChildNode("pending_shared") is { } nullNodePendingShared && nullNodePendingShared.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) PendingShared = null;
             if (parseNode.GetChildNode("previous_names") is null) { _explicitNullValuePreviousNames = default!; _explicitNullProperties?.Remove("previous_names"); }
             else if (parseNode.GetChildNode("previous_names") is { } nullNodePreviousNames && nullNodePreviousNames.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) PreviousNames = null;
+            if (parseNode.GetChildNode("priority") is null) { _explicitNullValuePriority = default!; _explicitNullProperties?.Remove("priority"); }
+            else if (parseNode.GetChildNode("priority") is { } nullNodePriority && nullNodePriority.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Priority = null;
             if (parseNode.GetChildNode("properties") is null) { _explicitNullValueProperties = default!; _explicitNullProperties?.Remove("properties"); }
             else if (parseNode.GetChildNode("properties") is { } nullNodeProperties && nullNodeProperties.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Properties = null;
             if (parseNode.GetChildNode("purpose") is null) { _explicitNullValuePurpose = default!; _explicitNullProperties?.Remove("purpose"); }
@@ -228,6 +230,9 @@ namespace Soenneker.Slack.OpenApiClient.Models
         public List<string> PreviousNames { get => _explicitNullValuePreviousNames; set { _explicitNullValuePreviousNames = value; AdditionalData?.Remove("previous_names"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("previous_names"); else _explicitNullProperties?.Remove("previous_names"); } }
         private List<string> _explicitNullValuePreviousNames = default!;
 #endif
+        /// <summary>The priority property</summary>
+        public double? Priority { get => _explicitNullValuePriority; set { _explicitNullValuePriority = value; AdditionalData?.Remove("priority"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("priority"); else _explicitNullProperties?.Remove("priority"); } }
+        private double? _explicitNullValuePriority = default!;
         /// <summary>The properties property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -297,7 +302,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(31)
+            return new Dictionary<string, Action<IParseNode>>(32)
             {
                 { "context_team_id", n => { ContextTeamId = n.GetStringValue(); } },
                 { "created", n => { Created = n.GetDoubleValue(); } },
@@ -324,6 +329,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
                 { "pending_connected_team_ids", n => { PendingConnectedTeamIds = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "pending_shared", n => { PendingShared = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "previous_names", n => { PreviousNames = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
+                { "priority", n => { Priority = n.GetDoubleValue(); } },
                 { "properties", n => { Properties = n.GetObjectValue<global::Soenneker.Slack.OpenApiClient.Models.Properties3>(global::Soenneker.Slack.OpenApiClient.Models.Properties3.CreateFromDiscriminatorValue); } },
                 { "purpose", n => { Purpose = n.GetObjectValue<global::Soenneker.Slack.OpenApiClient.Models.Purpose>(global::Soenneker.Slack.OpenApiClient.Models.Purpose.CreateFromDiscriminatorValue); } },
                 { "shared_team_ids", n => { SharedTeamIds = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
@@ -364,6 +370,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
             writer.WriteCollectionOfPrimitiveValues<string>("pending_connected_team_ids", PendingConnectedTeamIds);
             writer.WriteCollectionOfPrimitiveValues<string>("pending_shared", PendingShared);
             writer.WriteCollectionOfPrimitiveValues<string>("previous_names", PreviousNames);
+            writer.WriteDoubleValue("priority", Priority);
             writer.WriteObjectValue<global::Soenneker.Slack.OpenApiClient.Models.Properties3>("properties", Properties);
             writer.WriteObjectValue<global::Soenneker.Slack.OpenApiClient.Models.Purpose>("purpose", Purpose);
             writer.WriteCollectionOfPrimitiveValues<string>("shared_team_ids", SharedTeamIds);

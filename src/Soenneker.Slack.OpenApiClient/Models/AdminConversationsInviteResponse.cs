@@ -29,6 +29,8 @@ namespace Soenneker.Slack.OpenApiClient.Models
             else if (parseNode.GetChildNode("provided") is { } nullNodeProvided && nullNodeProvided.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Provided = null;
             if (parseNode.GetChildNode("response_metadata") is null) { _explicitNullValueResponseMetadata = default!; _explicitNullProperties?.Remove("response_metadata"); }
             else if (parseNode.GetChildNode("response_metadata") is { } nullNodeResponseMetadata && nullNodeResponseMetadata.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ResponseMetadata = null;
+            if (parseNode.GetChildNode("warning") is null) { _explicitNullValueWarning = default!; _explicitNullProperties?.Remove("warning"); }
+            else if (parseNode.GetChildNode("warning") is { } nullNodeWarning && nullNodeWarning.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Warning = null;
         }
 
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
@@ -46,12 +48,12 @@ namespace Soenneker.Slack.OpenApiClient.Models
         /// <summary>The failed_user_ids property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Soenneker.Slack.OpenApiClient.Models.FailedUserids? FailedUserIds { get => _explicitNullValueFailedUserIds; set { _explicitNullValueFailedUserIds = value; AdditionalData?.Remove("failed_user_ids"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("failed_user_ids"); else _explicitNullProperties?.Remove("failed_user_ids"); } }
-        private global::Soenneker.Slack.OpenApiClient.Models.FailedUserids? _explicitNullValueFailedUserIds = default!;
+        public global::Soenneker.Slack.OpenApiClient.Models.AdminConversationsInviteResponseFailedUserIds? FailedUserIds { get => _explicitNullValueFailedUserIds; set { _explicitNullValueFailedUserIds = value; AdditionalData?.Remove("failed_user_ids"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("failed_user_ids"); else _explicitNullProperties?.Remove("failed_user_ids"); } }
+        private global::Soenneker.Slack.OpenApiClient.Models.AdminConversationsInviteResponseFailedUserIds? _explicitNullValueFailedUserIds = default!;
 #nullable restore
 #else
-        public global::Soenneker.Slack.OpenApiClient.Models.FailedUserids FailedUserIds { get => _explicitNullValueFailedUserIds; set { _explicitNullValueFailedUserIds = value; AdditionalData?.Remove("failed_user_ids"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("failed_user_ids"); else _explicitNullProperties?.Remove("failed_user_ids"); } }
-        private global::Soenneker.Slack.OpenApiClient.Models.FailedUserids _explicitNullValueFailedUserIds = default!;
+        public global::Soenneker.Slack.OpenApiClient.Models.AdminConversationsInviteResponseFailedUserIds FailedUserIds { get => _explicitNullValueFailedUserIds; set { _explicitNullValueFailedUserIds = value; AdditionalData?.Remove("failed_user_ids"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("failed_user_ids"); else _explicitNullProperties?.Remove("failed_user_ids"); } }
+        private global::Soenneker.Slack.OpenApiClient.Models.AdminConversationsInviteResponseFailedUserIds _explicitNullValueFailedUserIds = default!;
 #endif
         /// <summary>The needed property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -86,6 +88,16 @@ namespace Soenneker.Slack.OpenApiClient.Models
         public global::Soenneker.Slack.OpenApiClient.Models.WebApiCallResultResponseMetadata ResponseMetadata { get => _explicitNullValueResponseMetadata; set { _explicitNullValueResponseMetadata = value; AdditionalData?.Remove("response_metadata"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("response_metadata"); else _explicitNullProperties?.Remove("response_metadata"); } }
         private global::Soenneker.Slack.OpenApiClient.Models.WebApiCallResultResponseMetadata _explicitNullValueResponseMetadata = default!;
 #endif
+        /// <summary>The warning property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? Warning { get => _explicitNullValueWarning; set { _explicitNullValueWarning = value; AdditionalData?.Remove("warning"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("warning"); else _explicitNullProperties?.Remove("warning"); } }
+        private string? _explicitNullValueWarning = default!;
+#nullable restore
+#else
+        public string Warning { get => _explicitNullValueWarning; set { _explicitNullValueWarning = value; AdditionalData?.Remove("warning"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("warning"); else _explicitNullProperties?.Remove("warning"); } }
+        private string _explicitNullValueWarning = default!;
+#endif
         /// <summary>
         /// Instantiates a new <see cref="global::Soenneker.Slack.OpenApiClient.Models.AdminConversationsInviteResponse"/> and sets the default values.
         /// </summary>
@@ -109,14 +121,15 @@ namespace Soenneker.Slack.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(6)
+            return new Dictionary<string, Action<IParseNode>>(7)
             {
                 { "error", n => { Error = n.GetStringValue(); } },
-                { "failed_user_ids", n => { FailedUserIds = n.GetObjectValue<global::Soenneker.Slack.OpenApiClient.Models.FailedUserids>(global::Soenneker.Slack.OpenApiClient.Models.FailedUserids.CreateFromDiscriminatorValue); } },
+                { "failed_user_ids", n => { FailedUserIds = n.GetObjectValue<global::Soenneker.Slack.OpenApiClient.Models.AdminConversationsInviteResponseFailedUserIds>(global::Soenneker.Slack.OpenApiClient.Models.AdminConversationsInviteResponseFailedUserIds.CreateFromDiscriminatorValue); } },
                 { "needed", n => { Needed = n.GetStringValue(); } },
                 { "ok", n => { Ok = n.GetBoolValue(); } },
                 { "provided", n => { Provided = n.GetStringValue(); } },
                 { "response_metadata", n => { ResponseMetadata = n.GetObjectValue<global::Soenneker.Slack.OpenApiClient.Models.WebApiCallResultResponseMetadata>(global::Soenneker.Slack.OpenApiClient.Models.WebApiCallResultResponseMetadata.CreateFromDiscriminatorValue); } },
+                { "warning", n => { Warning = n.GetStringValue(); } },
             };
         }
         /// <summary>
@@ -127,11 +140,12 @@ namespace Soenneker.Slack.OpenApiClient.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteStringValue("error", Error);
-            writer.WriteObjectValue<global::Soenneker.Slack.OpenApiClient.Models.FailedUserids>("failed_user_ids", FailedUserIds);
+            writer.WriteObjectValue<global::Soenneker.Slack.OpenApiClient.Models.AdminConversationsInviteResponseFailedUserIds>("failed_user_ids", FailedUserIds);
             writer.WriteStringValue("needed", Needed);
             writer.WriteBoolValue("ok", Ok);
             writer.WriteStringValue("provided", Provided);
             writer.WriteObjectValue<global::Soenneker.Slack.OpenApiClient.Models.WebApiCallResultResponseMetadata>("response_metadata", ResponseMetadata);
+            writer.WriteStringValue("warning", Warning);
             if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             writer.WriteAdditionalData(AdditionalData);
         }

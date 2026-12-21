@@ -73,6 +73,8 @@ namespace Soenneker.Slack.OpenApiClient.Models
             else if (parseNode.GetChildNode("initial_user") is { } nullNodeInitialUser && nullNodeInitialUser.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) InitialUser = null;
             if (parseNode.GetChildNode("initial_users") is null) { _explicitNullValueInitialUsers = default!; _explicitNullProperties?.Remove("initial_users"); }
             else if (parseNode.GetChildNode("initial_users") is { } nullNodeInitialUsers && nullNodeInitialUsers.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) InitialUsers = null;
+            if (parseNode.GetChildNode("language") is null) { _explicitNullValueLanguage = default!; _explicitNullProperties?.Remove("language"); }
+            else if (parseNode.GetChildNode("language") is { } nullNodeLanguage && nullNodeLanguage.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Language = null;
             if (parseNode.GetChildNode("max_selected_items") is null) { _explicitNullValueMaxSelectedItems = default!; _explicitNullProperties?.Remove("max_selected_items"); }
             else if (parseNode.GetChildNode("max_selected_items") is { } nullNodeMaxSelectedItems && nullNodeMaxSelectedItems.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) MaxSelectedItems = null;
             if (parseNode.GetChildNode("min_query_length") is null) { _explicitNullValueMinQueryLength = default!; _explicitNullProperties?.Remove("min_query_length"); }
@@ -87,6 +89,8 @@ namespace Soenneker.Slack.OpenApiClient.Models
             else if (parseNode.GetChildNode("placeholder") is { } nullNodePlaceholder && nullNodePlaceholder.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Placeholder = null;
             if (parseNode.GetChildNode("response_url_enabled") is null) { _explicitNullValueResponseUrlEnabled = default!; _explicitNullProperties?.Remove("response_url_enabled"); }
             else if (parseNode.GetChildNode("response_url_enabled") is { } nullNodeResponseUrlEnabled && nullNodeResponseUrlEnabled.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ResponseUrlEnabled = null;
+            if (parseNode.GetChildNode("show_search_input") is null) { _explicitNullValueShowSearchInput = default!; _explicitNullProperties?.Remove("show_search_input"); }
+            else if (parseNode.GetChildNode("show_search_input") is { } nullNodeShowSearchInput && nullNodeShowSearchInput.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ShowSearchInput = null;
             if (parseNode.GetChildNode("slack_file") is null) { _explicitNullValueSlackFile = default!; _explicitNullProperties?.Remove("slack_file"); }
             else if (parseNode.GetChildNode("slack_file") is { } nullNodeSlackFile && nullNodeSlackFile.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) SlackFile = null;
             if (parseNode.GetChildNode("style") is null) { _explicitNullValueStyle = default!; _explicitNullProperties?.Remove("style"); }
@@ -333,6 +337,16 @@ namespace Soenneker.Slack.OpenApiClient.Models
         public List<string> InitialUsers { get => _explicitNullValueInitialUsers; set { _explicitNullValueInitialUsers = value; AdditionalData?.Remove("initial_users"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("initial_users"); else _explicitNullProperties?.Remove("initial_users"); } }
         private List<string> _explicitNullValueInitialUsers = default!;
 #endif
+        /// <summary>The language property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? Language { get => _explicitNullValueLanguage; set { _explicitNullValueLanguage = value; AdditionalData?.Remove("language"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("language"); else _explicitNullProperties?.Remove("language"); } }
+        private string? _explicitNullValueLanguage = default!;
+#nullable restore
+#else
+        public string Language { get => _explicitNullValueLanguage; set { _explicitNullValueLanguage = value; AdditionalData?.Remove("language"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("language"); else _explicitNullProperties?.Remove("language"); } }
+        private string _explicitNullValueLanguage = default!;
+#endif
         /// <summary>The max_selected_items property</summary>
         public double? MaxSelectedItems { get => _explicitNullValueMaxSelectedItems; set { _explicitNullValueMaxSelectedItems = value; AdditionalData?.Remove("max_selected_items"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("max_selected_items"); else _explicitNullProperties?.Remove("max_selected_items"); } }
         private double? _explicitNullValueMaxSelectedItems = default!;
@@ -375,6 +389,9 @@ namespace Soenneker.Slack.OpenApiClient.Models
         /// <summary>The response_url_enabled property</summary>
         public bool? ResponseUrlEnabled { get => _explicitNullValueResponseUrlEnabled; set { _explicitNullValueResponseUrlEnabled = value; AdditionalData?.Remove("response_url_enabled"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("response_url_enabled"); else _explicitNullProperties?.Remove("response_url_enabled"); } }
         private bool? _explicitNullValueResponseUrlEnabled = default!;
+        /// <summary>The show_search_input property</summary>
+        public bool? ShowSearchInput { get => _explicitNullValueShowSearchInput; set { _explicitNullValueShowSearchInput = value; AdditionalData?.Remove("show_search_input"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("show_search_input"); else _explicitNullProperties?.Remove("show_search_input"); } }
+        private bool? _explicitNullValueShowSearchInput = default!;
         /// <summary>The slack_file property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -481,7 +498,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(44)
+            return new Dictionary<string, Action<IParseNode>>(46)
             {
                 { "accessibility_label", n => { AccessibilityLabel = n.GetStringValue(); } },
                 { "action_id", n => { ActionId = n.GetStringValue(); } },
@@ -511,6 +528,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
                 { "initial_time", n => { InitialTime = n.GetStringValue(); } },
                 { "initial_user", n => { InitialUser = n.GetStringValue(); } },
                 { "initial_users", n => { InitialUsers = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
+                { "language", n => { Language = n.GetStringValue(); } },
                 { "max_selected_items", n => { MaxSelectedItems = n.GetDoubleValue(); } },
                 { "min_query_length", n => { MinQueryLength = n.GetDoubleValue(); } },
                 { "offset", n => { Offset = n.GetDoubleValue(); } },
@@ -518,6 +536,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
                 { "options", n => { Options = n.GetCollectionOfObjectValues<global::Soenneker.Slack.OpenApiClient.Models.InitialOptionElement>(global::Soenneker.Slack.OpenApiClient.Models.InitialOptionElement.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "placeholder", n => { Placeholder = n.GetObjectValue<global::Soenneker.Slack.OpenApiClient.Models.DescriptionElement>(global::Soenneker.Slack.OpenApiClient.Models.DescriptionElement.CreateFromDiscriminatorValue); } },
                 { "response_url_enabled", n => { ResponseUrlEnabled = n.GetBoolValue(); } },
+                { "show_search_input", n => { ShowSearchInput = n.GetBoolValue(); } },
                 { "slack_file", n => { SlackFile = n.GetObjectValue<global::Soenneker.Slack.OpenApiClient.Models.SlackFile2>(global::Soenneker.Slack.OpenApiClient.Models.SlackFile2.CreateFromDiscriminatorValue); } },
                 { "style", n => { Style = n.GetStringValue(); } },
                 { "text", n => { Text = n.GetObjectValue<global::Soenneker.Slack.OpenApiClient.Models.DescriptionElement>(global::Soenneker.Slack.OpenApiClient.Models.DescriptionElement.CreateFromDiscriminatorValue); } },
@@ -564,6 +583,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
             writer.WriteStringValue("initial_time", InitialTime);
             writer.WriteStringValue("initial_user", InitialUser);
             writer.WriteCollectionOfPrimitiveValues<string>("initial_users", InitialUsers);
+            writer.WriteStringValue("language", Language);
             writer.WriteDoubleValue("max_selected_items", MaxSelectedItems);
             writer.WriteDoubleValue("min_query_length", MinQueryLength);
             writer.WriteDoubleValue("offset", Offset);
@@ -571,6 +591,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
             writer.WriteCollectionOfObjectValues<global::Soenneker.Slack.OpenApiClient.Models.InitialOptionElement>("options", Options);
             writer.WriteObjectValue<global::Soenneker.Slack.OpenApiClient.Models.DescriptionElement>("placeholder", Placeholder);
             writer.WriteBoolValue("response_url_enabled", ResponseUrlEnabled);
+            writer.WriteBoolValue("show_search_input", ShowSearchInput);
             writer.WriteObjectValue<global::Soenneker.Slack.OpenApiClient.Models.SlackFile2>("slack_file", SlackFile);
             writer.WriteStringValue("style", Style);
             writer.WriteObjectValue<global::Soenneker.Slack.OpenApiClient.Models.DescriptionElement>("text", Text);

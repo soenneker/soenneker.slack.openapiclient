@@ -17,115 +17,269 @@ namespace Soenneker.Slack.OpenApiClient.Models
 
         public virtual void CaptureExplicitNulls(global::Microsoft.Kiota.Abstractions.Serialization.IParseNode parseNode)
         {
-            if (parseNode.GetChildNode("color") is null) { _explicitNullValueColor = default!; _explicitNullProperties?.Remove("color"); }
-            else if (parseNode.GetChildNode("color") is { } nullNodeColor && nullNodeColor.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Color = null;
-            if (parseNode.GetChildNode("deleted") is null) { _explicitNullValueDeleted = default!; _explicitNullProperties?.Remove("deleted"); }
-            else if (parseNode.GetChildNode("deleted") is { } nullNodeDeleted && nullNodeDeleted.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Deleted = null;
-            if (parseNode.GetChildNode("enterprise_user") is null) { _explicitNullValueEnterpriseUser = default!; _explicitNullProperties?.Remove("enterprise_user"); }
-            else if (parseNode.GetChildNode("enterprise_user") is { } nullNodeEnterpriseUser && nullNodeEnterpriseUser.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) EnterpriseUser = null;
-            if (parseNode.GetChildNode("has_2fa") is null) { _explicitNullValueHas2fa = default!; _explicitNullProperties?.Remove("has_2fa"); }
-            else if (parseNode.GetChildNode("has_2fa") is { } nullNodeHas2fa && nullNodeHas2fa.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Has2fa = null;
-            if (parseNode.GetChildNode("id") is null) { _explicitNullValueId = default!; _explicitNullProperties?.Remove("id"); }
-            else if (parseNode.GetChildNode("id") is { } nullNodeId && nullNodeId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Id = null;
+            if (parseNode.GetChildNode("account_type") is null) { _explicitNullValueAccountType = default!; _explicitNullProperties?.Remove("account_type"); }
+            else if (parseNode.GetChildNode("account_type") is { } nullNodeAccountType && nullNodeAccountType.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) AccountType = null;
+            if (parseNode.GetChildNode("actions_taken_with_apps_count") is null) { _explicitNullValueActionsTakenWithAppsCount = default!; _explicitNullProperties?.Remove("actions_taken_with_apps_count"); }
+            else if (parseNode.GetChildNode("actions_taken_with_apps_count") is { } nullNodeActionsTakenWithAppsCount && nullNodeActionsTakenWithAppsCount.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ActionsTakenWithAppsCount = null;
+            if (parseNode.GetChildNode("active_day_count") is null) { _explicitNullValueActiveDayCount = default!; _explicitNullProperties?.Remove("active_day_count"); }
+            else if (parseNode.GetChildNode("active_day_count") is { } nullNodeActiveDayCount && nullNodeActiveDayCount.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ActiveDayCount = null;
+            if (parseNode.GetChildNode("active_on_android_day_count") is null) { _explicitNullValueActiveOnAndroidDayCount = default!; _explicitNullProperties?.Remove("active_on_android_day_count"); }
+            else if (parseNode.GetChildNode("active_on_android_day_count") is { } nullNodeActiveOnAndroidDayCount && nullNodeActiveOnAndroidDayCount.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ActiveOnAndroidDayCount = null;
+            if (parseNode.GetChildNode("active_on_desktop_day_count") is null) { _explicitNullValueActiveOnDesktopDayCount = default!; _explicitNullProperties?.Remove("active_on_desktop_day_count"); }
+            else if (parseNode.GetChildNode("active_on_desktop_day_count") is { } nullNodeActiveOnDesktopDayCount && nullNodeActiveOnDesktopDayCount.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ActiveOnDesktopDayCount = null;
+            if (parseNode.GetChildNode("active_on_ios_day_count") is null) { _explicitNullValueActiveOnIosDayCount = default!; _explicitNullProperties?.Remove("active_on_ios_day_count"); }
+            else if (parseNode.GetChildNode("active_on_ios_day_count") is { } nullNodeActiveOnIosDayCount && nullNodeActiveOnIosDayCount.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ActiveOnIosDayCount = null;
+            if (parseNode.GetChildNode("active_on_slack_connect_day_count") is null) { _explicitNullValueActiveOnSlackConnectDayCount = default!; _explicitNullProperties?.Remove("active_on_slack_connect_day_count"); }
+            else if (parseNode.GetChildNode("active_on_slack_connect_day_count") is { } nullNodeActiveOnSlackConnectDayCount && nullNodeActiveOnSlackConnectDayCount.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ActiveOnSlackConnectDayCount = null;
+            if (parseNode.GetChildNode("ai_assisted_workflow_drafts_created_count") is null) { _explicitNullValueAiAssistedWorkflowDraftsCreatedCount = default!; _explicitNullProperties?.Remove("ai_assisted_workflow_drafts_created_count"); }
+            else if (parseNode.GetChildNode("ai_assisted_workflow_drafts_created_count") is { } nullNodeAiAssistedWorkflowDraftsCreatedCount && nullNodeAiAssistedWorkflowDraftsCreatedCount.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) AiAssistedWorkflowDraftsCreatedCount = null;
+            if (parseNode.GetChildNode("ai_huddle_notes_generated_count") is null) { _explicitNullValueAiHuddleNotesGeneratedCount = default!; _explicitNullProperties?.Remove("ai_huddle_notes_generated_count"); }
+            else if (parseNode.GetChildNode("ai_huddle_notes_generated_count") is { } nullNodeAiHuddleNotesGeneratedCount && nullNodeAiHuddleNotesGeneratedCount.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) AiHuddleNotesGeneratedCount = null;
+            if (parseNode.GetChildNode("ai_usage_count") is null) { _explicitNullValueAiUsageCount = default!; _explicitNullProperties?.Remove("ai_usage_count"); }
+            else if (parseNode.GetChildNode("ai_usage_count") is { } nullNodeAiUsageCount && nullNodeAiUsageCount.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) AiUsageCount = null;
+            if (parseNode.GetChildNode("audio_clips_created_count") is null) { _explicitNullValueAudioClipsCreatedCount = default!; _explicitNullProperties?.Remove("audio_clips_created_count"); }
+            else if (parseNode.GetChildNode("audio_clips_created_count") is { } nullNodeAudioClipsCreatedCount && nullNodeAudioClipsCreatedCount.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) AudioClipsCreatedCount = null;
+            if (parseNode.GetChildNode("audio_clips_played_count") is null) { _explicitNullValueAudioClipsPlayedCount = default!; _explicitNullProperties?.Remove("audio_clips_played_count"); }
+            else if (parseNode.GetChildNode("audio_clips_played_count") is { } nullNodeAudioClipsPlayedCount && nullNodeAudioClipsPlayedCount.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) AudioClipsPlayedCount = null;
+            if (parseNode.GetChildNode("automations_executed_with_apps_count") is null) { _explicitNullValueAutomationsExecutedWithAppsCount = default!; _explicitNullProperties?.Remove("automations_executed_with_apps_count"); }
+            else if (parseNode.GetChildNode("automations_executed_with_apps_count") is { } nullNodeAutomationsExecutedWithAppsCount && nullNodeAutomationsExecutedWithAppsCount.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) AutomationsExecutedWithAppsCount = null;
+            if (parseNode.GetChildNode("canvases_created_count") is null) { _explicitNullValueCanvasesCreatedCount = default!; _explicitNullProperties?.Remove("canvases_created_count"); }
+            else if (parseNode.GetChildNode("canvases_created_count") is { } nullNodeCanvasesCreatedCount && nullNodeCanvasesCreatedCount.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) CanvasesCreatedCount = null;
+            if (parseNode.GetChildNode("canvases_edited_count") is null) { _explicitNullValueCanvasesEditedCount = default!; _explicitNullProperties?.Remove("canvases_edited_count"); }
+            else if (parseNode.GetChildNode("canvases_edited_count") is { } nullNodeCanvasesEditedCount && nullNodeCanvasesEditedCount.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) CanvasesEditedCount = null;
+            if (parseNode.GetChildNode("canvases_shared_count") is null) { _explicitNullValueCanvasesSharedCount = default!; _explicitNullProperties?.Remove("canvases_shared_count"); }
+            else if (parseNode.GetChildNode("canvases_shared_count") is { } nullNodeCanvasesSharedCount && nullNodeCanvasesSharedCount.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) CanvasesSharedCount = null;
+            if (parseNode.GetChildNode("canvases_viewed_count") is null) { _explicitNullValueCanvasesViewedCount = default!; _explicitNullProperties?.Remove("canvases_viewed_count"); }
+            else if (parseNode.GetChildNode("canvases_viewed_count") is { } nullNodeCanvasesViewedCount && nullNodeCanvasesViewedCount.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) CanvasesViewedCount = null;
+            if (parseNode.GetChildNode("channel_message_count") is null) { _explicitNullValueChannelMessageCount = default!; _explicitNullProperties?.Remove("channel_message_count"); }
+            else if (parseNode.GetChildNode("channel_message_count") is { } nullNodeChannelMessageCount && nullNodeChannelMessageCount.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ChannelMessageCount = null;
+            if (parseNode.GetChildNode("channel_summaries_viewed_count") is null) { _explicitNullValueChannelSummariesViewedCount = default!; _explicitNullProperties?.Remove("channel_summaries_viewed_count"); }
+            else if (parseNode.GetChildNode("channel_summaries_viewed_count") is { } nullNodeChannelSummariesViewedCount && nullNodeChannelSummariesViewedCount.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ChannelSummariesViewedCount = null;
+            if (parseNode.GetChildNode("clips_created_count") is null) { _explicitNullValueClipsCreatedCount = default!; _explicitNullProperties?.Remove("clips_created_count"); }
+            else if (parseNode.GetChildNode("clips_created_count") is { } nullNodeClipsCreatedCount && nullNodeClipsCreatedCount.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ClipsCreatedCount = null;
+            if (parseNode.GetChildNode("clips_played_count") is null) { _explicitNullValueClipsPlayedCount = default!; _explicitNullProperties?.Remove("clips_played_count"); }
+            else if (parseNode.GetChildNode("clips_played_count") is { } nullNodeClipsPlayedCount && nullNodeClipsPlayedCount.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ClipsPlayedCount = null;
+            if (parseNode.GetChildNode("comments_added_to_canvases_count") is null) { _explicitNullValueCommentsAddedToCanvasesCount = default!; _explicitNullProperties?.Remove("comments_added_to_canvases_count"); }
+            else if (parseNode.GetChildNode("comments_added_to_canvases_count") is { } nullNodeCommentsAddedToCanvasesCount && nullNodeCommentsAddedToCanvasesCount.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) CommentsAddedToCanvasesCount = null;
+            if (parseNode.GetChildNode("comments_added_to_lists_count") is null) { _explicitNullValueCommentsAddedToListsCount = default!; _explicitNullProperties?.Remove("comments_added_to_lists_count"); }
+            else if (parseNode.GetChildNode("comments_added_to_lists_count") is { } nullNodeCommentsAddedToListsCount && nullNodeCommentsAddedToListsCount.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) CommentsAddedToListsCount = null;
+            if (parseNode.GetChildNode("date_claimed") is null) { _explicitNullValueDateClaimed = default!; _explicitNullProperties?.Remove("date_claimed"); }
+            else if (parseNode.GetChildNode("date_claimed") is { } nullNodeDateClaimed && nullNodeDateClaimed.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) DateClaimed = null;
+            if (parseNode.GetChildNode("date_created") is null) { _explicitNullValueDateCreated = default!; _explicitNullProperties?.Remove("date_created"); }
+            else if (parseNode.GetChildNode("date_created") is { } nullNodeDateCreated && nullNodeDateCreated.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) DateCreated = null;
+            if (parseNode.GetChildNode("date_deleted") is null) { _explicitNullValueDateDeleted = default!; _explicitNullProperties?.Remove("date_deleted"); }
+            else if (parseNode.GetChildNode("date_deleted") is { } nullNodeDateDeleted && nullNodeDateDeleted.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) DateDeleted = null;
+            if (parseNode.GetChildNode("date_last_active") is null) { _explicitNullValueDateLastActive = default!; _explicitNullProperties?.Remove("date_last_active"); }
+            else if (parseNode.GetChildNode("date_last_active") is { } nullNodeDateLastActive && nullNodeDateLastActive.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) DateLastActive = null;
+            if (parseNode.GetChildNode("date_last_active_android") is null) { _explicitNullValueDateLastActiveAndroid = default!; _explicitNullProperties?.Remove("date_last_active_android"); }
+            else if (parseNode.GetChildNode("date_last_active_android") is { } nullNodeDateLastActiveAndroid && nullNodeDateLastActiveAndroid.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) DateLastActiveAndroid = null;
+            if (parseNode.GetChildNode("date_last_active_desktop") is null) { _explicitNullValueDateLastActiveDesktop = default!; _explicitNullProperties?.Remove("date_last_active_desktop"); }
+            else if (parseNode.GetChildNode("date_last_active_desktop") is { } nullNodeDateLastActiveDesktop && nullNodeDateLastActiveDesktop.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) DateLastActiveDesktop = null;
+            if (parseNode.GetChildNode("date_last_active_ios") is null) { _explicitNullValueDateLastActiveIos = default!; _explicitNullProperties?.Remove("date_last_active_ios"); }
+            else if (parseNode.GetChildNode("date_last_active_ios") is { } nullNodeDateLastActiveIos && nullNodeDateLastActiveIos.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) DateLastActiveIos = null;
+            if (parseNode.GetChildNode("enterprise_id") is null) { _explicitNullValueEnterpriseId = default!; _explicitNullProperties?.Remove("enterprise_id"); }
+            else if (parseNode.GetChildNode("enterprise_id") is { } nullNodeEnterpriseId && nullNodeEnterpriseId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) EnterpriseId = null;
+            if (parseNode.GetChildNode("files_added_count") is null) { _explicitNullValueFilesAddedCount = default!; _explicitNullProperties?.Remove("files_added_count"); }
+            else if (parseNode.GetChildNode("files_added_count") is { } nullNodeFilesAddedCount && nullNodeFilesAddedCount.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) FilesAddedCount = null;
+            if (parseNode.GetChildNode("file_summaries_viewed_count") is null) { _explicitNullValueFileSummariesViewedCount = default!; _explicitNullProperties?.Remove("file_summaries_viewed_count"); }
+            else if (parseNode.GetChildNode("file_summaries_viewed_count") is { } nullNodeFileSummariesViewedCount && nullNodeFileSummariesViewedCount.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) FileSummariesViewedCount = null;
+            if (parseNode.GetChildNode("file_translations_generated_count") is null) { _explicitNullValueFileTranslationsGeneratedCount = default!; _explicitNullProperties?.Remove("file_translations_generated_count"); }
+            else if (parseNode.GetChildNode("file_translations_generated_count") is { } nullNodeFileTranslationsGeneratedCount && nullNodeFileTranslationsGeneratedCount.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) FileTranslationsGeneratedCount = null;
             if (parseNode.GetChildNode("is_admin") is null) { _explicitNullValueIsAdmin = default!; _explicitNullProperties?.Remove("is_admin"); }
             else if (parseNode.GetChildNode("is_admin") is { } nullNodeIsAdmin && nullNodeIsAdmin.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) IsAdmin = null;
-            if (parseNode.GetChildNode("is_app_user") is null) { _explicitNullValueIsAppUser = default!; _explicitNullProperties?.Remove("is_app_user"); }
-            else if (parseNode.GetChildNode("is_app_user") is { } nullNodeIsAppUser && nullNodeIsAppUser.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) IsAppUser = null;
-            if (parseNode.GetChildNode("is_bot") is null) { _explicitNullValueIsBot = default!; _explicitNullProperties?.Remove("is_bot"); }
-            else if (parseNode.GetChildNode("is_bot") is { } nullNodeIsBot && nullNodeIsBot.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) IsBot = null;
-            if (parseNode.GetChildNode("is_email_confirmed") is null) { _explicitNullValueIsEmailConfirmed = default!; _explicitNullProperties?.Remove("is_email_confirmed"); }
-            else if (parseNode.GetChildNode("is_email_confirmed") is { } nullNodeIsEmailConfirmed && nullNodeIsEmailConfirmed.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) IsEmailConfirmed = null;
-            if (parseNode.GetChildNode("is_invited_user") is null) { _explicitNullValueIsInvitedUser = default!; _explicitNullProperties?.Remove("is_invited_user"); }
-            else if (parseNode.GetChildNode("is_invited_user") is { } nullNodeIsInvitedUser && nullNodeIsInvitedUser.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) IsInvitedUser = null;
+            if (parseNode.GetChildNode("is_invited_guest") is null) { _explicitNullValueIsInvitedGuest = default!; _explicitNullProperties?.Remove("is_invited_guest"); }
+            else if (parseNode.GetChildNode("is_invited_guest") is { } nullNodeIsInvitedGuest && nullNodeIsInvitedGuest.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) IsInvitedGuest = null;
+            if (parseNode.GetChildNode("is_invited_member") is null) { _explicitNullValueIsInvitedMember = default!; _explicitNullProperties?.Remove("is_invited_member"); }
+            else if (parseNode.GetChildNode("is_invited_member") is { } nullNodeIsInvitedMember && nullNodeIsInvitedMember.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) IsInvitedMember = null;
             if (parseNode.GetChildNode("is_owner") is null) { _explicitNullValueIsOwner = default!; _explicitNullProperties?.Remove("is_owner"); }
             else if (parseNode.GetChildNode("is_owner") is { } nullNodeIsOwner && nullNodeIsOwner.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) IsOwner = null;
             if (parseNode.GetChildNode("is_primary_owner") is null) { _explicitNullValueIsPrimaryOwner = default!; _explicitNullProperties?.Remove("is_primary_owner"); }
             else if (parseNode.GetChildNode("is_primary_owner") is { } nullNodeIsPrimaryOwner && nullNodeIsPrimaryOwner.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) IsPrimaryOwner = null;
             if (parseNode.GetChildNode("is_restricted") is null) { _explicitNullValueIsRestricted = default!; _explicitNullProperties?.Remove("is_restricted"); }
             else if (parseNode.GetChildNode("is_restricted") is { } nullNodeIsRestricted && nullNodeIsRestricted.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) IsRestricted = null;
-            if (parseNode.GetChildNode("is_seamless_enabled_app_bot") is null) { _explicitNullValueIsSeamlessEnabledAppBot = default!; _explicitNullProperties?.Remove("is_seamless_enabled_app_bot"); }
-            else if (parseNode.GetChildNode("is_seamless_enabled_app_bot") is { } nullNodeIsSeamlessEnabledAppBot && nullNodeIsSeamlessEnabledAppBot.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) IsSeamlessEnabledAppBot = null;
             if (parseNode.GetChildNode("is_ultra_restricted") is null) { _explicitNullValueIsUltraRestricted = default!; _explicitNullProperties?.Remove("is_ultra_restricted"); }
             else if (parseNode.GetChildNode("is_ultra_restricted") is { } nullNodeIsUltraRestricted && nullNodeIsUltraRestricted.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) IsUltraRestricted = null;
-            if (parseNode.GetChildNode("is_workflow_bot") is null) { _explicitNullValueIsWorkflowBot = default!; _explicitNullProperties?.Remove("is_workflow_bot"); }
-            else if (parseNode.GetChildNode("is_workflow_bot") is { } nullNodeIsWorkflowBot && nullNodeIsWorkflowBot.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) IsWorkflowBot = null;
-            if (parseNode.GetChildNode("locale") is null) { _explicitNullValueLocale = default!; _explicitNullProperties?.Remove("locale"); }
-            else if (parseNode.GetChildNode("locale") is { } nullNodeLocale && nullNodeLocale.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Locale = null;
-            if (parseNode.GetChildNode("name") is null) { _explicitNullValueName = default!; _explicitNullProperties?.Remove("name"); }
-            else if (parseNode.GetChildNode("name") is { } nullNodeName && nullNodeName.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Name = null;
-            if (parseNode.GetChildNode("profile") is null) { _explicitNullValueProfile = default!; _explicitNullProperties?.Remove("profile"); }
-            else if (parseNode.GetChildNode("profile") is { } nullNodeProfile && nullNodeProfile.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Profile = null;
-            if (parseNode.GetChildNode("real_name") is null) { _explicitNullValueRealName = default!; _explicitNullProperties?.Remove("real_name"); }
-            else if (parseNode.GetChildNode("real_name") is { } nullNodeRealName && nullNodeRealName.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) RealName = null;
+            if (parseNode.GetChildNode("keyword_search_summaries_viewed_count") is null) { _explicitNullValueKeywordSearchSummariesViewedCount = default!; _explicitNullProperties?.Remove("keyword_search_summaries_viewed_count"); }
+            else if (parseNode.GetChildNode("keyword_search_summaries_viewed_count") is { } nullNodeKeywordSearchSummariesViewedCount && nullNodeKeywordSearchSummariesViewedCount.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) KeywordSearchSummariesViewedCount = null;
+            if (parseNode.GetChildNode("lists_created_count") is null) { _explicitNullValueListsCreatedCount = default!; _explicitNullProperties?.Remove("lists_created_count"); }
+            else if (parseNode.GetChildNode("lists_created_count") is { } nullNodeListsCreatedCount && nullNodeListsCreatedCount.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ListsCreatedCount = null;
+            if (parseNode.GetChildNode("lists_edited_count") is null) { _explicitNullValueListsEditedCount = default!; _explicitNullProperties?.Remove("lists_edited_count"); }
+            else if (parseNode.GetChildNode("lists_edited_count") is { } nullNodeListsEditedCount && nullNodeListsEditedCount.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ListsEditedCount = null;
+            if (parseNode.GetChildNode("lists_shared_count") is null) { _explicitNullValueListsSharedCount = default!; _explicitNullProperties?.Remove("lists_shared_count"); }
+            else if (parseNode.GetChildNode("lists_shared_count") is { } nullNodeListsSharedCount && nullNodeListsSharedCount.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ListsSharedCount = null;
+            if (parseNode.GetChildNode("lists_viewed_count") is null) { _explicitNullValueListsViewedCount = default!; _explicitNullProperties?.Remove("lists_viewed_count"); }
+            else if (parseNode.GetChildNode("lists_viewed_count") is { } nullNodeListsViewedCount && nullNodeListsViewedCount.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ListsViewedCount = null;
+            if (parseNode.GetChildNode("max_channels_joined_count") is null) { _explicitNullValueMaxChannelsJoinedCount = default!; _explicitNullProperties?.Remove("max_channels_joined_count"); }
+            else if (parseNode.GetChildNode("max_channels_joined_count") is { } nullNodeMaxChannelsJoinedCount && nullNodeMaxChannelsJoinedCount.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) MaxChannelsJoinedCount = null;
+            if (parseNode.GetChildNode("message_count") is null) { _explicitNullValueMessageCount = default!; _explicitNullProperties?.Remove("message_count"); }
+            else if (parseNode.GetChildNode("message_count") is { } nullNodeMessageCount && nullNodeMessageCount.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) MessageCount = null;
+            if (parseNode.GetChildNode("message_explanations_viewed_count") is null) { _explicitNullValueMessageExplanationsViewedCount = default!; _explicitNullProperties?.Remove("message_explanations_viewed_count"); }
+            else if (parseNode.GetChildNode("message_explanations_viewed_count") is { } nullNodeMessageExplanationsViewedCount && nullNodeMessageExplanationsViewedCount.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) MessageExplanationsViewedCount = null;
+            if (parseNode.GetChildNode("messages_read_from_apps_count") is null) { _explicitNullValueMessagesReadFromAppsCount = default!; _explicitNullProperties?.Remove("messages_read_from_apps_count"); }
+            else if (parseNode.GetChildNode("messages_read_from_apps_count") is { } nullNodeMessagesReadFromAppsCount && nullNodeMessagesReadFromAppsCount.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) MessagesReadFromAppsCount = null;
+            if (parseNode.GetChildNode("messages_sent_to_slackbot_count") is null) { _explicitNullValueMessagesSentToSlackbotCount = default!; _explicitNullProperties?.Remove("messages_sent_to_slackbot_count"); }
+            else if (parseNode.GetChildNode("messages_sent_to_slackbot_count") is { } nullNodeMessagesSentToSlackbotCount && nullNodeMessagesSentToSlackbotCount.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) MessagesSentToSlackbotCount = null;
+            if (parseNode.GetChildNode("message_translations_generated_count") is null) { _explicitNullValueMessageTranslationsGeneratedCount = default!; _explicitNullProperties?.Remove("message_translations_generated_count"); }
+            else if (parseNode.GetChildNode("message_translations_generated_count") is { } nullNodeMessageTranslationsGeneratedCount && nullNodeMessageTranslationsGeneratedCount.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) MessageTranslationsGeneratedCount = null;
+            if (parseNode.GetChildNode("natural_language_search_summaries_viewed_count") is null) { _explicitNullValueNaturalLanguageSearchSummariesViewedCount = default!; _explicitNullProperties?.Remove("natural_language_search_summaries_viewed_count"); }
+            else if (parseNode.GetChildNode("natural_language_search_summaries_viewed_count") is { } nullNodeNaturalLanguageSearchSummariesViewedCount && nullNodeNaturalLanguageSearchSummariesViewedCount.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) NaturalLanguageSearchSummariesViewedCount = null;
+            if (parseNode.GetChildNode("reaction_count") is null) { _explicitNullValueReactionCount = default!; _explicitNullProperties?.Remove("reaction_count"); }
+            else if (parseNode.GetChildNode("reaction_count") is { } nullNodeReactionCount && nullNodeReactionCount.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ReactionCount = null;
+            if (parseNode.GetChildNode("reactions_added_to_canvases_count") is null) { _explicitNullValueReactionsAddedToCanvasesCount = default!; _explicitNullProperties?.Remove("reactions_added_to_canvases_count"); }
+            else if (parseNode.GetChildNode("reactions_added_to_canvases_count") is { } nullNodeReactionsAddedToCanvasesCount && nullNodeReactionsAddedToCanvasesCount.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ReactionsAddedToCanvasesCount = null;
+            if (parseNode.GetChildNode("recaps_viewed_count") is null) { _explicitNullValueRecapsViewedCount = default!; _explicitNullProperties?.Remove("recaps_viewed_count"); }
+            else if (parseNode.GetChildNode("recaps_viewed_count") is { } nullNodeRecapsViewedCount && nullNodeRecapsViewedCount.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) RecapsViewedCount = null;
+            if (parseNode.GetChildNode("search_count") is null) { _explicitNullValueSearchCount = default!; _explicitNullProperties?.Remove("search_count"); }
+            else if (parseNode.GetChildNode("search_count") is { } nullNodeSearchCount && nullNodeSearchCount.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) SearchCount = null;
+            if (parseNode.GetChildNode("slackbot_skills_created_count") is null) { _explicitNullValueSlackbotSkillsCreatedCount = default!; _explicitNullProperties?.Remove("slackbot_skills_created_count"); }
+            else if (parseNode.GetChildNode("slackbot_skills_created_count") is { } nullNodeSlackbotSkillsCreatedCount && nullNodeSlackbotSkillsCreatedCount.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) SlackbotSkillsCreatedCount = null;
+            if (parseNode.GetChildNode("slackbot_skill_usage_count") is null) { _explicitNullValueSlackbotSkillUsageCount = default!; _explicitNullProperties?.Remove("slackbot_skill_usage_count"); }
+            else if (parseNode.GetChildNode("slackbot_skill_usage_count") is { } nullNodeSlackbotSkillUsageCount && nullNodeSlackbotSkillUsageCount.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) SlackbotSkillUsageCount = null;
+            if (parseNode.GetChildNode("slack_huddles_count") is null) { _explicitNullValueSlackHuddlesCount = default!; _explicitNullProperties?.Remove("slack_huddles_count"); }
+            else if (parseNode.GetChildNode("slack_huddles_count") is { } nullNodeSlackHuddlesCount && nullNodeSlackHuddlesCount.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) SlackHuddlesCount = null;
             if (parseNode.GetChildNode("team_id") is null) { _explicitNullValueTeamId = default!; _explicitNullProperties?.Remove("team_id"); }
             else if (parseNode.GetChildNode("team_id") is { } nullNodeTeamId && nullNodeTeamId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) TeamId = null;
-            if (parseNode.GetChildNode("two_factor_type") is null) { _explicitNullValueTwoFactorType = default!; _explicitNullProperties?.Remove("two_factor_type"); }
-            else if (parseNode.GetChildNode("two_factor_type") is { } nullNodeTwoFactorType && nullNodeTwoFactorType.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) TwoFactorType = null;
-            if (parseNode.GetChildNode("tz") is null) { _explicitNullValueTz = default!; _explicitNullProperties?.Remove("tz"); }
-            else if (parseNode.GetChildNode("tz") is { } nullNodeTz && nullNodeTz.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Tz = null;
-            if (parseNode.GetChildNode("tz_label") is null) { _explicitNullValueTzLabel = default!; _explicitNullProperties?.Remove("tz_label"); }
-            else if (parseNode.GetChildNode("tz_label") is { } nullNodeTzLabel && nullNodeTzLabel.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) TzLabel = null;
-            if (parseNode.GetChildNode("tz_offset") is null) { _explicitNullValueTzOffset = default!; _explicitNullProperties?.Remove("tz_offset"); }
-            else if (parseNode.GetChildNode("tz_offset") is { } nullNodeTzOffset && nullNodeTzOffset.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) TzOffset = null;
-            if (parseNode.GetChildNode("updated") is null) { _explicitNullValueUpdated = default!; _explicitNullProperties?.Remove("updated"); }
-            else if (parseNode.GetChildNode("updated") is { } nullNodeUpdated && nullNodeUpdated.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Updated = null;
-            if (parseNode.GetChildNode("who_can_share_contact_card") is null) { _explicitNullValueWhoCanShareContactCard = default!; _explicitNullProperties?.Remove("who_can_share_contact_card"); }
-            else if (parseNode.GetChildNode("who_can_share_contact_card") is { } nullNodeWhoCanShareContactCard && nullNodeWhoCanShareContactCard.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) WhoCanShareContactCard = null;
+            if (parseNode.GetChildNode("thread_summaries_viewed_count") is null) { _explicitNullValueThreadSummariesViewedCount = default!; _explicitNullProperties?.Remove("thread_summaries_viewed_count"); }
+            else if (parseNode.GetChildNode("thread_summaries_viewed_count") is { } nullNodeThreadSummariesViewedCount && nullNodeThreadSummariesViewedCount.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ThreadSummariesViewedCount = null;
+            if (parseNode.GetChildNode("translations_generated_count") is null) { _explicitNullValueTranslationsGeneratedCount = default!; _explicitNullProperties?.Remove("translations_generated_count"); }
+            else if (parseNode.GetChildNode("translations_generated_count") is { } nullNodeTranslationsGeneratedCount && nullNodeTranslationsGeneratedCount.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) TranslationsGeneratedCount = null;
+            if (parseNode.GetChildNode("user_id") is null) { _explicitNullValueUserId = default!; _explicitNullProperties?.Remove("user_id"); }
+            else if (parseNode.GetChildNode("user_id") is { } nullNodeUserId && nullNodeUserId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) UserId = null;
+            if (parseNode.GetChildNode("video_clips_created_count") is null) { _explicitNullValueVideoClipsCreatedCount = default!; _explicitNullProperties?.Remove("video_clips_created_count"); }
+            else if (parseNode.GetChildNode("video_clips_created_count") is { } nullNodeVideoClipsCreatedCount && nullNodeVideoClipsCreatedCount.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) VideoClipsCreatedCount = null;
+            if (parseNode.GetChildNode("video_clips_played_count") is null) { _explicitNullValueVideoClipsPlayedCount = default!; _explicitNullProperties?.Remove("video_clips_played_count"); }
+            else if (parseNode.GetChildNode("video_clips_played_count") is { } nullNodeVideoClipsPlayedCount && nullNodeVideoClipsPlayedCount.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) VideoClipsPlayedCount = null;
+            if (parseNode.GetChildNode("workflow_run_count") is null) { _explicitNullValueWorkflowRunCount = default!; _explicitNullProperties?.Remove("workflow_run_count"); }
+            else if (parseNode.GetChildNode("workflow_run_count") is { } nullNodeWorkflowRunCount && nullNodeWorkflowRunCount.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) WorkflowRunCount = null;
         }
 
+        /// <summary>The account_type property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? AccountType { get => _explicitNullValueAccountType; set { _explicitNullValueAccountType = value; AdditionalData?.Remove("account_type"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("account_type"); else _explicitNullProperties?.Remove("account_type"); } }
+        private string? _explicitNullValueAccountType = default!;
+#nullable restore
+#else
+        public string AccountType { get => _explicitNullValueAccountType; set { _explicitNullValueAccountType = value; AdditionalData?.Remove("account_type"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("account_type"); else _explicitNullProperties?.Remove("account_type"); } }
+        private string _explicitNullValueAccountType = default!;
+#endif
+        /// <summary>The actions_taken_with_apps_count property</summary>
+        public double? ActionsTakenWithAppsCount { get => _explicitNullValueActionsTakenWithAppsCount; set { _explicitNullValueActionsTakenWithAppsCount = value; AdditionalData?.Remove("actions_taken_with_apps_count"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("actions_taken_with_apps_count"); else _explicitNullProperties?.Remove("actions_taken_with_apps_count"); } }
+        private double? _explicitNullValueActionsTakenWithAppsCount = default!;
+        /// <summary>The active_day_count property</summary>
+        public double? ActiveDayCount { get => _explicitNullValueActiveDayCount; set { _explicitNullValueActiveDayCount = value; AdditionalData?.Remove("active_day_count"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("active_day_count"); else _explicitNullProperties?.Remove("active_day_count"); } }
+        private double? _explicitNullValueActiveDayCount = default!;
+        /// <summary>The active_on_android_day_count property</summary>
+        public double? ActiveOnAndroidDayCount { get => _explicitNullValueActiveOnAndroidDayCount; set { _explicitNullValueActiveOnAndroidDayCount = value; AdditionalData?.Remove("active_on_android_day_count"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("active_on_android_day_count"); else _explicitNullProperties?.Remove("active_on_android_day_count"); } }
+        private double? _explicitNullValueActiveOnAndroidDayCount = default!;
+        /// <summary>The active_on_desktop_day_count property</summary>
+        public double? ActiveOnDesktopDayCount { get => _explicitNullValueActiveOnDesktopDayCount; set { _explicitNullValueActiveOnDesktopDayCount = value; AdditionalData?.Remove("active_on_desktop_day_count"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("active_on_desktop_day_count"); else _explicitNullProperties?.Remove("active_on_desktop_day_count"); } }
+        private double? _explicitNullValueActiveOnDesktopDayCount = default!;
+        /// <summary>The active_on_ios_day_count property</summary>
+        public double? ActiveOnIosDayCount { get => _explicitNullValueActiveOnIosDayCount; set { _explicitNullValueActiveOnIosDayCount = value; AdditionalData?.Remove("active_on_ios_day_count"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("active_on_ios_day_count"); else _explicitNullProperties?.Remove("active_on_ios_day_count"); } }
+        private double? _explicitNullValueActiveOnIosDayCount = default!;
+        /// <summary>The active_on_slack_connect_day_count property</summary>
+        public double? ActiveOnSlackConnectDayCount { get => _explicitNullValueActiveOnSlackConnectDayCount; set { _explicitNullValueActiveOnSlackConnectDayCount = value; AdditionalData?.Remove("active_on_slack_connect_day_count"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("active_on_slack_connect_day_count"); else _explicitNullProperties?.Remove("active_on_slack_connect_day_count"); } }
+        private double? _explicitNullValueActiveOnSlackConnectDayCount = default!;
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>The color property</summary>
+        /// <summary>The ai_assisted_workflow_drafts_created_count property</summary>
+        public double? AiAssistedWorkflowDraftsCreatedCount { get => _explicitNullValueAiAssistedWorkflowDraftsCreatedCount; set { _explicitNullValueAiAssistedWorkflowDraftsCreatedCount = value; AdditionalData?.Remove("ai_assisted_workflow_drafts_created_count"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("ai_assisted_workflow_drafts_created_count"); else _explicitNullProperties?.Remove("ai_assisted_workflow_drafts_created_count"); } }
+        private double? _explicitNullValueAiAssistedWorkflowDraftsCreatedCount = default!;
+        /// <summary>The ai_huddle_notes_generated_count property</summary>
+        public double? AiHuddleNotesGeneratedCount { get => _explicitNullValueAiHuddleNotesGeneratedCount; set { _explicitNullValueAiHuddleNotesGeneratedCount = value; AdditionalData?.Remove("ai_huddle_notes_generated_count"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("ai_huddle_notes_generated_count"); else _explicitNullProperties?.Remove("ai_huddle_notes_generated_count"); } }
+        private double? _explicitNullValueAiHuddleNotesGeneratedCount = default!;
+        /// <summary>The ai_usage_count property</summary>
+        public double? AiUsageCount { get => _explicitNullValueAiUsageCount; set { _explicitNullValueAiUsageCount = value; AdditionalData?.Remove("ai_usage_count"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("ai_usage_count"); else _explicitNullProperties?.Remove("ai_usage_count"); } }
+        private double? _explicitNullValueAiUsageCount = default!;
+        /// <summary>The audio_clips_created_count property</summary>
+        public double? AudioClipsCreatedCount { get => _explicitNullValueAudioClipsCreatedCount; set { _explicitNullValueAudioClipsCreatedCount = value; AdditionalData?.Remove("audio_clips_created_count"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("audio_clips_created_count"); else _explicitNullProperties?.Remove("audio_clips_created_count"); } }
+        private double? _explicitNullValueAudioClipsCreatedCount = default!;
+        /// <summary>The audio_clips_played_count property</summary>
+        public double? AudioClipsPlayedCount { get => _explicitNullValueAudioClipsPlayedCount; set { _explicitNullValueAudioClipsPlayedCount = value; AdditionalData?.Remove("audio_clips_played_count"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("audio_clips_played_count"); else _explicitNullProperties?.Remove("audio_clips_played_count"); } }
+        private double? _explicitNullValueAudioClipsPlayedCount = default!;
+        /// <summary>The automations_executed_with_apps_count property</summary>
+        public double? AutomationsExecutedWithAppsCount { get => _explicitNullValueAutomationsExecutedWithAppsCount; set { _explicitNullValueAutomationsExecutedWithAppsCount = value; AdditionalData?.Remove("automations_executed_with_apps_count"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("automations_executed_with_apps_count"); else _explicitNullProperties?.Remove("automations_executed_with_apps_count"); } }
+        private double? _explicitNullValueAutomationsExecutedWithAppsCount = default!;
+        /// <summary>The canvases_created_count property</summary>
+        public double? CanvasesCreatedCount { get => _explicitNullValueCanvasesCreatedCount; set { _explicitNullValueCanvasesCreatedCount = value; AdditionalData?.Remove("canvases_created_count"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("canvases_created_count"); else _explicitNullProperties?.Remove("canvases_created_count"); } }
+        private double? _explicitNullValueCanvasesCreatedCount = default!;
+        /// <summary>The canvases_edited_count property</summary>
+        public double? CanvasesEditedCount { get => _explicitNullValueCanvasesEditedCount; set { _explicitNullValueCanvasesEditedCount = value; AdditionalData?.Remove("canvases_edited_count"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("canvases_edited_count"); else _explicitNullProperties?.Remove("canvases_edited_count"); } }
+        private double? _explicitNullValueCanvasesEditedCount = default!;
+        /// <summary>The canvases_shared_count property</summary>
+        public double? CanvasesSharedCount { get => _explicitNullValueCanvasesSharedCount; set { _explicitNullValueCanvasesSharedCount = value; AdditionalData?.Remove("canvases_shared_count"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("canvases_shared_count"); else _explicitNullProperties?.Remove("canvases_shared_count"); } }
+        private double? _explicitNullValueCanvasesSharedCount = default!;
+        /// <summary>The canvases_viewed_count property</summary>
+        public double? CanvasesViewedCount { get => _explicitNullValueCanvasesViewedCount; set { _explicitNullValueCanvasesViewedCount = value; AdditionalData?.Remove("canvases_viewed_count"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("canvases_viewed_count"); else _explicitNullProperties?.Remove("canvases_viewed_count"); } }
+        private double? _explicitNullValueCanvasesViewedCount = default!;
+        /// <summary>The channel_message_count property</summary>
+        public double? ChannelMessageCount { get => _explicitNullValueChannelMessageCount; set { _explicitNullValueChannelMessageCount = value; AdditionalData?.Remove("channel_message_count"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("channel_message_count"); else _explicitNullProperties?.Remove("channel_message_count"); } }
+        private double? _explicitNullValueChannelMessageCount = default!;
+        /// <summary>The channel_summaries_viewed_count property</summary>
+        public double? ChannelSummariesViewedCount { get => _explicitNullValueChannelSummariesViewedCount; set { _explicitNullValueChannelSummariesViewedCount = value; AdditionalData?.Remove("channel_summaries_viewed_count"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("channel_summaries_viewed_count"); else _explicitNullProperties?.Remove("channel_summaries_viewed_count"); } }
+        private double? _explicitNullValueChannelSummariesViewedCount = default!;
+        /// <summary>The clips_created_count property</summary>
+        public double? ClipsCreatedCount { get => _explicitNullValueClipsCreatedCount; set { _explicitNullValueClipsCreatedCount = value; AdditionalData?.Remove("clips_created_count"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("clips_created_count"); else _explicitNullProperties?.Remove("clips_created_count"); } }
+        private double? _explicitNullValueClipsCreatedCount = default!;
+        /// <summary>The clips_played_count property</summary>
+        public double? ClipsPlayedCount { get => _explicitNullValueClipsPlayedCount; set { _explicitNullValueClipsPlayedCount = value; AdditionalData?.Remove("clips_played_count"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("clips_played_count"); else _explicitNullProperties?.Remove("clips_played_count"); } }
+        private double? _explicitNullValueClipsPlayedCount = default!;
+        /// <summary>The comments_added_to_canvases_count property</summary>
+        public double? CommentsAddedToCanvasesCount { get => _explicitNullValueCommentsAddedToCanvasesCount; set { _explicitNullValueCommentsAddedToCanvasesCount = value; AdditionalData?.Remove("comments_added_to_canvases_count"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("comments_added_to_canvases_count"); else _explicitNullProperties?.Remove("comments_added_to_canvases_count"); } }
+        private double? _explicitNullValueCommentsAddedToCanvasesCount = default!;
+        /// <summary>The comments_added_to_lists_count property</summary>
+        public double? CommentsAddedToListsCount { get => _explicitNullValueCommentsAddedToListsCount; set { _explicitNullValueCommentsAddedToListsCount = value; AdditionalData?.Remove("comments_added_to_lists_count"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("comments_added_to_lists_count"); else _explicitNullProperties?.Remove("comments_added_to_lists_count"); } }
+        private double? _explicitNullValueCommentsAddedToListsCount = default!;
+        /// <summary>The date_claimed property</summary>
+        public double? DateClaimed { get => _explicitNullValueDateClaimed; set { _explicitNullValueDateClaimed = value; AdditionalData?.Remove("date_claimed"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("date_claimed"); else _explicitNullProperties?.Remove("date_claimed"); } }
+        private double? _explicitNullValueDateClaimed = default!;
+        /// <summary>The date_created property</summary>
+        public double? DateCreated { get => _explicitNullValueDateCreated; set { _explicitNullValueDateCreated = value; AdditionalData?.Remove("date_created"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("date_created"); else _explicitNullProperties?.Remove("date_created"); } }
+        private double? _explicitNullValueDateCreated = default!;
+        /// <summary>The date_deleted property</summary>
+        public double? DateDeleted { get => _explicitNullValueDateDeleted; set { _explicitNullValueDateDeleted = value; AdditionalData?.Remove("date_deleted"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("date_deleted"); else _explicitNullProperties?.Remove("date_deleted"); } }
+        private double? _explicitNullValueDateDeleted = default!;
+        /// <summary>The date_last_active property</summary>
+        public double? DateLastActive { get => _explicitNullValueDateLastActive; set { _explicitNullValueDateLastActive = value; AdditionalData?.Remove("date_last_active"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("date_last_active"); else _explicitNullProperties?.Remove("date_last_active"); } }
+        private double? _explicitNullValueDateLastActive = default!;
+        /// <summary>The date_last_active_android property</summary>
+        public double? DateLastActiveAndroid { get => _explicitNullValueDateLastActiveAndroid; set { _explicitNullValueDateLastActiveAndroid = value; AdditionalData?.Remove("date_last_active_android"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("date_last_active_android"); else _explicitNullProperties?.Remove("date_last_active_android"); } }
+        private double? _explicitNullValueDateLastActiveAndroid = default!;
+        /// <summary>The date_last_active_desktop property</summary>
+        public double? DateLastActiveDesktop { get => _explicitNullValueDateLastActiveDesktop; set { _explicitNullValueDateLastActiveDesktop = value; AdditionalData?.Remove("date_last_active_desktop"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("date_last_active_desktop"); else _explicitNullProperties?.Remove("date_last_active_desktop"); } }
+        private double? _explicitNullValueDateLastActiveDesktop = default!;
+        /// <summary>The date_last_active_ios property</summary>
+        public double? DateLastActiveIos { get => _explicitNullValueDateLastActiveIos; set { _explicitNullValueDateLastActiveIos = value; AdditionalData?.Remove("date_last_active_ios"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("date_last_active_ios"); else _explicitNullProperties?.Remove("date_last_active_ios"); } }
+        private double? _explicitNullValueDateLastActiveIos = default!;
+        /// <summary>The enterprise_id property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public string? Color { get => _explicitNullValueColor; set { _explicitNullValueColor = value; AdditionalData?.Remove("color"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("color"); else _explicitNullProperties?.Remove("color"); } }
-        private string? _explicitNullValueColor = default!;
+        public string? EnterpriseId { get => _explicitNullValueEnterpriseId; set { _explicitNullValueEnterpriseId = value; AdditionalData?.Remove("enterprise_id"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("enterprise_id"); else _explicitNullProperties?.Remove("enterprise_id"); } }
+        private string? _explicitNullValueEnterpriseId = default!;
 #nullable restore
 #else
-        public string Color { get => _explicitNullValueColor; set { _explicitNullValueColor = value; AdditionalData?.Remove("color"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("color"); else _explicitNullProperties?.Remove("color"); } }
-        private string _explicitNullValueColor = default!;
+        public string EnterpriseId { get => _explicitNullValueEnterpriseId; set { _explicitNullValueEnterpriseId = value; AdditionalData?.Remove("enterprise_id"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("enterprise_id"); else _explicitNullProperties?.Remove("enterprise_id"); } }
+        private string _explicitNullValueEnterpriseId = default!;
 #endif
-        /// <summary>The deleted property</summary>
-        public bool? Deleted { get => _explicitNullValueDeleted; set { _explicitNullValueDeleted = value; AdditionalData?.Remove("deleted"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("deleted"); else _explicitNullProperties?.Remove("deleted"); } }
-        private bool? _explicitNullValueDeleted = default!;
-        /// <summary>The enterprise_user property</summary>
-#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
-#nullable enable
-        public global::Soenneker.Slack.OpenApiClient.Models.EnterpriseUser? EnterpriseUser { get => _explicitNullValueEnterpriseUser; set { _explicitNullValueEnterpriseUser = value; AdditionalData?.Remove("enterprise_user"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("enterprise_user"); else _explicitNullProperties?.Remove("enterprise_user"); } }
-        private global::Soenneker.Slack.OpenApiClient.Models.EnterpriseUser? _explicitNullValueEnterpriseUser = default!;
-#nullable restore
-#else
-        public global::Soenneker.Slack.OpenApiClient.Models.EnterpriseUser EnterpriseUser { get => _explicitNullValueEnterpriseUser; set { _explicitNullValueEnterpriseUser = value; AdditionalData?.Remove("enterprise_user"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("enterprise_user"); else _explicitNullProperties?.Remove("enterprise_user"); } }
-        private global::Soenneker.Slack.OpenApiClient.Models.EnterpriseUser _explicitNullValueEnterpriseUser = default!;
-#endif
-        /// <summary>The has_2fa property</summary>
-        public bool? Has2fa { get => _explicitNullValueHas2fa; set { _explicitNullValueHas2fa = value; AdditionalData?.Remove("has_2fa"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("has_2fa"); else _explicitNullProperties?.Remove("has_2fa"); } }
-        private bool? _explicitNullValueHas2fa = default!;
-        /// <summary>The id property</summary>
-#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
-#nullable enable
-        public string? Id { get => _explicitNullValueId; set { _explicitNullValueId = value; AdditionalData?.Remove("id"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("id"); else _explicitNullProperties?.Remove("id"); } }
-        private string? _explicitNullValueId = default!;
-#nullable restore
-#else
-        public string Id { get => _explicitNullValueId; set { _explicitNullValueId = value; AdditionalData?.Remove("id"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("id"); else _explicitNullProperties?.Remove("id"); } }
-        private string _explicitNullValueId = default!;
-#endif
+        /// <summary>The files_added_count property</summary>
+        public double? FilesAddedCount { get => _explicitNullValueFilesAddedCount; set { _explicitNullValueFilesAddedCount = value; AdditionalData?.Remove("files_added_count"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("files_added_count"); else _explicitNullProperties?.Remove("files_added_count"); } }
+        private double? _explicitNullValueFilesAddedCount = default!;
+        /// <summary>The file_summaries_viewed_count property</summary>
+        public double? FileSummariesViewedCount { get => _explicitNullValueFileSummariesViewedCount; set { _explicitNullValueFileSummariesViewedCount = value; AdditionalData?.Remove("file_summaries_viewed_count"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("file_summaries_viewed_count"); else _explicitNullProperties?.Remove("file_summaries_viewed_count"); } }
+        private double? _explicitNullValueFileSummariesViewedCount = default!;
+        /// <summary>The file_translations_generated_count property</summary>
+        public double? FileTranslationsGeneratedCount { get => _explicitNullValueFileTranslationsGeneratedCount; set { _explicitNullValueFileTranslationsGeneratedCount = value; AdditionalData?.Remove("file_translations_generated_count"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("file_translations_generated_count"); else _explicitNullProperties?.Remove("file_translations_generated_count"); } }
+        private double? _explicitNullValueFileTranslationsGeneratedCount = default!;
         /// <summary>The is_admin property</summary>
         public bool? IsAdmin { get => _explicitNullValueIsAdmin; set { _explicitNullValueIsAdmin = value; AdditionalData?.Remove("is_admin"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("is_admin"); else _explicitNullProperties?.Remove("is_admin"); } }
         private bool? _explicitNullValueIsAdmin = default!;
-        /// <summary>The is_app_user property</summary>
-        public bool? IsAppUser { get => _explicitNullValueIsAppUser; set { _explicitNullValueIsAppUser = value; AdditionalData?.Remove("is_app_user"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("is_app_user"); else _explicitNullProperties?.Remove("is_app_user"); } }
-        private bool? _explicitNullValueIsAppUser = default!;
-        /// <summary>The is_bot property</summary>
-        public bool? IsBot { get => _explicitNullValueIsBot; set { _explicitNullValueIsBot = value; AdditionalData?.Remove("is_bot"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("is_bot"); else _explicitNullProperties?.Remove("is_bot"); } }
-        private bool? _explicitNullValueIsBot = default!;
-        /// <summary>The is_email_confirmed property</summary>
-        public bool? IsEmailConfirmed { get => _explicitNullValueIsEmailConfirmed; set { _explicitNullValueIsEmailConfirmed = value; AdditionalData?.Remove("is_email_confirmed"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("is_email_confirmed"); else _explicitNullProperties?.Remove("is_email_confirmed"); } }
-        private bool? _explicitNullValueIsEmailConfirmed = default!;
-        /// <summary>The is_invited_user property</summary>
-        public bool? IsInvitedUser { get => _explicitNullValueIsInvitedUser; set { _explicitNullValueIsInvitedUser = value; AdditionalData?.Remove("is_invited_user"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("is_invited_user"); else _explicitNullProperties?.Remove("is_invited_user"); } }
-        private bool? _explicitNullValueIsInvitedUser = default!;
+        /// <summary>The is_invited_guest property</summary>
+        public bool? IsInvitedGuest { get => _explicitNullValueIsInvitedGuest; set { _explicitNullValueIsInvitedGuest = value; AdditionalData?.Remove("is_invited_guest"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("is_invited_guest"); else _explicitNullProperties?.Remove("is_invited_guest"); } }
+        private bool? _explicitNullValueIsInvitedGuest = default!;
+        /// <summary>The is_invited_member property</summary>
+        public bool? IsInvitedMember { get => _explicitNullValueIsInvitedMember; set { _explicitNullValueIsInvitedMember = value; AdditionalData?.Remove("is_invited_member"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("is_invited_member"); else _explicitNullProperties?.Remove("is_invited_member"); } }
+        private bool? _explicitNullValueIsInvitedMember = default!;
         /// <summary>The is_owner property</summary>
         public bool? IsOwner { get => _explicitNullValueIsOwner; set { _explicitNullValueIsOwner = value; AdditionalData?.Remove("is_owner"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("is_owner"); else _explicitNullProperties?.Remove("is_owner"); } }
         private bool? _explicitNullValueIsOwner = default!;
@@ -135,55 +289,66 @@ namespace Soenneker.Slack.OpenApiClient.Models
         /// <summary>The is_restricted property</summary>
         public bool? IsRestricted { get => _explicitNullValueIsRestricted; set { _explicitNullValueIsRestricted = value; AdditionalData?.Remove("is_restricted"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("is_restricted"); else _explicitNullProperties?.Remove("is_restricted"); } }
         private bool? _explicitNullValueIsRestricted = default!;
-        /// <summary>The is_seamless_enabled_app_bot property</summary>
-        public bool? IsSeamlessEnabledAppBot { get => _explicitNullValueIsSeamlessEnabledAppBot; set { _explicitNullValueIsSeamlessEnabledAppBot = value; AdditionalData?.Remove("is_seamless_enabled_app_bot"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("is_seamless_enabled_app_bot"); else _explicitNullProperties?.Remove("is_seamless_enabled_app_bot"); } }
-        private bool? _explicitNullValueIsSeamlessEnabledAppBot = default!;
         /// <summary>The is_ultra_restricted property</summary>
         public bool? IsUltraRestricted { get => _explicitNullValueIsUltraRestricted; set { _explicitNullValueIsUltraRestricted = value; AdditionalData?.Remove("is_ultra_restricted"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("is_ultra_restricted"); else _explicitNullProperties?.Remove("is_ultra_restricted"); } }
         private bool? _explicitNullValueIsUltraRestricted = default!;
-        /// <summary>The is_workflow_bot property</summary>
-        public bool? IsWorkflowBot { get => _explicitNullValueIsWorkflowBot; set { _explicitNullValueIsWorkflowBot = value; AdditionalData?.Remove("is_workflow_bot"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("is_workflow_bot"); else _explicitNullProperties?.Remove("is_workflow_bot"); } }
-        private bool? _explicitNullValueIsWorkflowBot = default!;
-        /// <summary>The locale property</summary>
-#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
-#nullable enable
-        public string? Locale { get => _explicitNullValueLocale; set { _explicitNullValueLocale = value; AdditionalData?.Remove("locale"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("locale"); else _explicitNullProperties?.Remove("locale"); } }
-        private string? _explicitNullValueLocale = default!;
-#nullable restore
-#else
-        public string Locale { get => _explicitNullValueLocale; set { _explicitNullValueLocale = value; AdditionalData?.Remove("locale"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("locale"); else _explicitNullProperties?.Remove("locale"); } }
-        private string _explicitNullValueLocale = default!;
-#endif
-        /// <summary>The name property</summary>
-#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
-#nullable enable
-        public string? Name { get => _explicitNullValueName; set { _explicitNullValueName = value; AdditionalData?.Remove("name"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("name"); else _explicitNullProperties?.Remove("name"); } }
-        private string? _explicitNullValueName = default!;
-#nullable restore
-#else
-        public string Name { get => _explicitNullValueName; set { _explicitNullValueName = value; AdditionalData?.Remove("name"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("name"); else _explicitNullProperties?.Remove("name"); } }
-        private string _explicitNullValueName = default!;
-#endif
-        /// <summary>The profile property</summary>
-#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
-#nullable enable
-        public global::Soenneker.Slack.OpenApiClient.Models.Profile5? Profile { get => _explicitNullValueProfile; set { _explicitNullValueProfile = value; AdditionalData?.Remove("profile"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("profile"); else _explicitNullProperties?.Remove("profile"); } }
-        private global::Soenneker.Slack.OpenApiClient.Models.Profile5? _explicitNullValueProfile = default!;
-#nullable restore
-#else
-        public global::Soenneker.Slack.OpenApiClient.Models.Profile5 Profile { get => _explicitNullValueProfile; set { _explicitNullValueProfile = value; AdditionalData?.Remove("profile"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("profile"); else _explicitNullProperties?.Remove("profile"); } }
-        private global::Soenneker.Slack.OpenApiClient.Models.Profile5 _explicitNullValueProfile = default!;
-#endif
-        /// <summary>The real_name property</summary>
-#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
-#nullable enable
-        public string? RealName { get => _explicitNullValueRealName; set { _explicitNullValueRealName = value; AdditionalData?.Remove("real_name"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("real_name"); else _explicitNullProperties?.Remove("real_name"); } }
-        private string? _explicitNullValueRealName = default!;
-#nullable restore
-#else
-        public string RealName { get => _explicitNullValueRealName; set { _explicitNullValueRealName = value; AdditionalData?.Remove("real_name"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("real_name"); else _explicitNullProperties?.Remove("real_name"); } }
-        private string _explicitNullValueRealName = default!;
-#endif
+        /// <summary>The keyword_search_summaries_viewed_count property</summary>
+        public double? KeywordSearchSummariesViewedCount { get => _explicitNullValueKeywordSearchSummariesViewedCount; set { _explicitNullValueKeywordSearchSummariesViewedCount = value; AdditionalData?.Remove("keyword_search_summaries_viewed_count"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("keyword_search_summaries_viewed_count"); else _explicitNullProperties?.Remove("keyword_search_summaries_viewed_count"); } }
+        private double? _explicitNullValueKeywordSearchSummariesViewedCount = default!;
+        /// <summary>The lists_created_count property</summary>
+        public double? ListsCreatedCount { get => _explicitNullValueListsCreatedCount; set { _explicitNullValueListsCreatedCount = value; AdditionalData?.Remove("lists_created_count"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("lists_created_count"); else _explicitNullProperties?.Remove("lists_created_count"); } }
+        private double? _explicitNullValueListsCreatedCount = default!;
+        /// <summary>The lists_edited_count property</summary>
+        public double? ListsEditedCount { get => _explicitNullValueListsEditedCount; set { _explicitNullValueListsEditedCount = value; AdditionalData?.Remove("lists_edited_count"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("lists_edited_count"); else _explicitNullProperties?.Remove("lists_edited_count"); } }
+        private double? _explicitNullValueListsEditedCount = default!;
+        /// <summary>The lists_shared_count property</summary>
+        public double? ListsSharedCount { get => _explicitNullValueListsSharedCount; set { _explicitNullValueListsSharedCount = value; AdditionalData?.Remove("lists_shared_count"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("lists_shared_count"); else _explicitNullProperties?.Remove("lists_shared_count"); } }
+        private double? _explicitNullValueListsSharedCount = default!;
+        /// <summary>The lists_viewed_count property</summary>
+        public double? ListsViewedCount { get => _explicitNullValueListsViewedCount; set { _explicitNullValueListsViewedCount = value; AdditionalData?.Remove("lists_viewed_count"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("lists_viewed_count"); else _explicitNullProperties?.Remove("lists_viewed_count"); } }
+        private double? _explicitNullValueListsViewedCount = default!;
+        /// <summary>The max_channels_joined_count property</summary>
+        public double? MaxChannelsJoinedCount { get => _explicitNullValueMaxChannelsJoinedCount; set { _explicitNullValueMaxChannelsJoinedCount = value; AdditionalData?.Remove("max_channels_joined_count"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("max_channels_joined_count"); else _explicitNullProperties?.Remove("max_channels_joined_count"); } }
+        private double? _explicitNullValueMaxChannelsJoinedCount = default!;
+        /// <summary>The message_count property</summary>
+        public double? MessageCount { get => _explicitNullValueMessageCount; set { _explicitNullValueMessageCount = value; AdditionalData?.Remove("message_count"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("message_count"); else _explicitNullProperties?.Remove("message_count"); } }
+        private double? _explicitNullValueMessageCount = default!;
+        /// <summary>The message_explanations_viewed_count property</summary>
+        public double? MessageExplanationsViewedCount { get => _explicitNullValueMessageExplanationsViewedCount; set { _explicitNullValueMessageExplanationsViewedCount = value; AdditionalData?.Remove("message_explanations_viewed_count"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("message_explanations_viewed_count"); else _explicitNullProperties?.Remove("message_explanations_viewed_count"); } }
+        private double? _explicitNullValueMessageExplanationsViewedCount = default!;
+        /// <summary>The messages_read_from_apps_count property</summary>
+        public double? MessagesReadFromAppsCount { get => _explicitNullValueMessagesReadFromAppsCount; set { _explicitNullValueMessagesReadFromAppsCount = value; AdditionalData?.Remove("messages_read_from_apps_count"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("messages_read_from_apps_count"); else _explicitNullProperties?.Remove("messages_read_from_apps_count"); } }
+        private double? _explicitNullValueMessagesReadFromAppsCount = default!;
+        /// <summary>The messages_sent_to_slackbot_count property</summary>
+        public double? MessagesSentToSlackbotCount { get => _explicitNullValueMessagesSentToSlackbotCount; set { _explicitNullValueMessagesSentToSlackbotCount = value; AdditionalData?.Remove("messages_sent_to_slackbot_count"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("messages_sent_to_slackbot_count"); else _explicitNullProperties?.Remove("messages_sent_to_slackbot_count"); } }
+        private double? _explicitNullValueMessagesSentToSlackbotCount = default!;
+        /// <summary>The message_translations_generated_count property</summary>
+        public double? MessageTranslationsGeneratedCount { get => _explicitNullValueMessageTranslationsGeneratedCount; set { _explicitNullValueMessageTranslationsGeneratedCount = value; AdditionalData?.Remove("message_translations_generated_count"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("message_translations_generated_count"); else _explicitNullProperties?.Remove("message_translations_generated_count"); } }
+        private double? _explicitNullValueMessageTranslationsGeneratedCount = default!;
+        /// <summary>The natural_language_search_summaries_viewed_count property</summary>
+        public double? NaturalLanguageSearchSummariesViewedCount { get => _explicitNullValueNaturalLanguageSearchSummariesViewedCount; set { _explicitNullValueNaturalLanguageSearchSummariesViewedCount = value; AdditionalData?.Remove("natural_language_search_summaries_viewed_count"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("natural_language_search_summaries_viewed_count"); else _explicitNullProperties?.Remove("natural_language_search_summaries_viewed_count"); } }
+        private double? _explicitNullValueNaturalLanguageSearchSummariesViewedCount = default!;
+        /// <summary>The reaction_count property</summary>
+        public double? ReactionCount { get => _explicitNullValueReactionCount; set { _explicitNullValueReactionCount = value; AdditionalData?.Remove("reaction_count"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("reaction_count"); else _explicitNullProperties?.Remove("reaction_count"); } }
+        private double? _explicitNullValueReactionCount = default!;
+        /// <summary>The reactions_added_to_canvases_count property</summary>
+        public double? ReactionsAddedToCanvasesCount { get => _explicitNullValueReactionsAddedToCanvasesCount; set { _explicitNullValueReactionsAddedToCanvasesCount = value; AdditionalData?.Remove("reactions_added_to_canvases_count"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("reactions_added_to_canvases_count"); else _explicitNullProperties?.Remove("reactions_added_to_canvases_count"); } }
+        private double? _explicitNullValueReactionsAddedToCanvasesCount = default!;
+        /// <summary>The recaps_viewed_count property</summary>
+        public double? RecapsViewedCount { get => _explicitNullValueRecapsViewedCount; set { _explicitNullValueRecapsViewedCount = value; AdditionalData?.Remove("recaps_viewed_count"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("recaps_viewed_count"); else _explicitNullProperties?.Remove("recaps_viewed_count"); } }
+        private double? _explicitNullValueRecapsViewedCount = default!;
+        /// <summary>The search_count property</summary>
+        public double? SearchCount { get => _explicitNullValueSearchCount; set { _explicitNullValueSearchCount = value; AdditionalData?.Remove("search_count"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("search_count"); else _explicitNullProperties?.Remove("search_count"); } }
+        private double? _explicitNullValueSearchCount = default!;
+        /// <summary>The slackbot_skills_created_count property</summary>
+        public double? SlackbotSkillsCreatedCount { get => _explicitNullValueSlackbotSkillsCreatedCount; set { _explicitNullValueSlackbotSkillsCreatedCount = value; AdditionalData?.Remove("slackbot_skills_created_count"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("slackbot_skills_created_count"); else _explicitNullProperties?.Remove("slackbot_skills_created_count"); } }
+        private double? _explicitNullValueSlackbotSkillsCreatedCount = default!;
+        /// <summary>The slackbot_skill_usage_count property</summary>
+        public double? SlackbotSkillUsageCount { get => _explicitNullValueSlackbotSkillUsageCount; set { _explicitNullValueSlackbotSkillUsageCount = value; AdditionalData?.Remove("slackbot_skill_usage_count"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("slackbot_skill_usage_count"); else _explicitNullProperties?.Remove("slackbot_skill_usage_count"); } }
+        private double? _explicitNullValueSlackbotSkillUsageCount = default!;
+        /// <summary>The slack_huddles_count property</summary>
+        public double? SlackHuddlesCount { get => _explicitNullValueSlackHuddlesCount; set { _explicitNullValueSlackHuddlesCount = value; AdditionalData?.Remove("slack_huddles_count"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("slack_huddles_count"); else _explicitNullProperties?.Remove("slack_huddles_count"); } }
+        private double? _explicitNullValueSlackHuddlesCount = default!;
         /// <summary>The team_id property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -194,52 +359,31 @@ namespace Soenneker.Slack.OpenApiClient.Models
         public string TeamId { get => _explicitNullValueTeamId; set { _explicitNullValueTeamId = value; AdditionalData?.Remove("team_id"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("team_id"); else _explicitNullProperties?.Remove("team_id"); } }
         private string _explicitNullValueTeamId = default!;
 #endif
-        /// <summary>The two_factor_type property</summary>
+        /// <summary>The thread_summaries_viewed_count property</summary>
+        public double? ThreadSummariesViewedCount { get => _explicitNullValueThreadSummariesViewedCount; set { _explicitNullValueThreadSummariesViewedCount = value; AdditionalData?.Remove("thread_summaries_viewed_count"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("thread_summaries_viewed_count"); else _explicitNullProperties?.Remove("thread_summaries_viewed_count"); } }
+        private double? _explicitNullValueThreadSummariesViewedCount = default!;
+        /// <summary>The translations_generated_count property</summary>
+        public double? TranslationsGeneratedCount { get => _explicitNullValueTranslationsGeneratedCount; set { _explicitNullValueTranslationsGeneratedCount = value; AdditionalData?.Remove("translations_generated_count"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("translations_generated_count"); else _explicitNullProperties?.Remove("translations_generated_count"); } }
+        private double? _explicitNullValueTranslationsGeneratedCount = default!;
+        /// <summary>The user_id property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public string? TwoFactorType { get => _explicitNullValueTwoFactorType; set { _explicitNullValueTwoFactorType = value; AdditionalData?.Remove("two_factor_type"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("two_factor_type"); else _explicitNullProperties?.Remove("two_factor_type"); } }
-        private string? _explicitNullValueTwoFactorType = default!;
+        public string? UserId { get => _explicitNullValueUserId; set { _explicitNullValueUserId = value; AdditionalData?.Remove("user_id"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("user_id"); else _explicitNullProperties?.Remove("user_id"); } }
+        private string? _explicitNullValueUserId = default!;
 #nullable restore
 #else
-        public string TwoFactorType { get => _explicitNullValueTwoFactorType; set { _explicitNullValueTwoFactorType = value; AdditionalData?.Remove("two_factor_type"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("two_factor_type"); else _explicitNullProperties?.Remove("two_factor_type"); } }
-        private string _explicitNullValueTwoFactorType = default!;
+        public string UserId { get => _explicitNullValueUserId; set { _explicitNullValueUserId = value; AdditionalData?.Remove("user_id"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("user_id"); else _explicitNullProperties?.Remove("user_id"); } }
+        private string _explicitNullValueUserId = default!;
 #endif
-        /// <summary>The tz property</summary>
-#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
-#nullable enable
-        public string? Tz { get => _explicitNullValueTz; set { _explicitNullValueTz = value; AdditionalData?.Remove("tz"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("tz"); else _explicitNullProperties?.Remove("tz"); } }
-        private string? _explicitNullValueTz = default!;
-#nullable restore
-#else
-        public string Tz { get => _explicitNullValueTz; set { _explicitNullValueTz = value; AdditionalData?.Remove("tz"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("tz"); else _explicitNullProperties?.Remove("tz"); } }
-        private string _explicitNullValueTz = default!;
-#endif
-        /// <summary>The tz_label property</summary>
-#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
-#nullable enable
-        public string? TzLabel { get => _explicitNullValueTzLabel; set { _explicitNullValueTzLabel = value; AdditionalData?.Remove("tz_label"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("tz_label"); else _explicitNullProperties?.Remove("tz_label"); } }
-        private string? _explicitNullValueTzLabel = default!;
-#nullable restore
-#else
-        public string TzLabel { get => _explicitNullValueTzLabel; set { _explicitNullValueTzLabel = value; AdditionalData?.Remove("tz_label"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("tz_label"); else _explicitNullProperties?.Remove("tz_label"); } }
-        private string _explicitNullValueTzLabel = default!;
-#endif
-        /// <summary>The tz_offset property</summary>
-        public double? TzOffset { get => _explicitNullValueTzOffset; set { _explicitNullValueTzOffset = value; AdditionalData?.Remove("tz_offset"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("tz_offset"); else _explicitNullProperties?.Remove("tz_offset"); } }
-        private double? _explicitNullValueTzOffset = default!;
-        /// <summary>The updated property</summary>
-        public double? Updated { get => _explicitNullValueUpdated; set { _explicitNullValueUpdated = value; AdditionalData?.Remove("updated"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("updated"); else _explicitNullProperties?.Remove("updated"); } }
-        private double? _explicitNullValueUpdated = default!;
-        /// <summary>The who_can_share_contact_card property</summary>
-#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
-#nullable enable
-        public string? WhoCanShareContactCard { get => _explicitNullValueWhoCanShareContactCard; set { _explicitNullValueWhoCanShareContactCard = value; AdditionalData?.Remove("who_can_share_contact_card"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("who_can_share_contact_card"); else _explicitNullProperties?.Remove("who_can_share_contact_card"); } }
-        private string? _explicitNullValueWhoCanShareContactCard = default!;
-#nullable restore
-#else
-        public string WhoCanShareContactCard { get => _explicitNullValueWhoCanShareContactCard; set { _explicitNullValueWhoCanShareContactCard = value; AdditionalData?.Remove("who_can_share_contact_card"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("who_can_share_contact_card"); else _explicitNullProperties?.Remove("who_can_share_contact_card"); } }
-        private string _explicitNullValueWhoCanShareContactCard = default!;
-#endif
+        /// <summary>The video_clips_created_count property</summary>
+        public double? VideoClipsCreatedCount { get => _explicitNullValueVideoClipsCreatedCount; set { _explicitNullValueVideoClipsCreatedCount = value; AdditionalData?.Remove("video_clips_created_count"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("video_clips_created_count"); else _explicitNullProperties?.Remove("video_clips_created_count"); } }
+        private double? _explicitNullValueVideoClipsCreatedCount = default!;
+        /// <summary>The video_clips_played_count property</summary>
+        public double? VideoClipsPlayedCount { get => _explicitNullValueVideoClipsPlayedCount; set { _explicitNullValueVideoClipsPlayedCount = value; AdditionalData?.Remove("video_clips_played_count"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("video_clips_played_count"); else _explicitNullProperties?.Remove("video_clips_played_count"); } }
+        private double? _explicitNullValueVideoClipsPlayedCount = default!;
+        /// <summary>The workflow_run_count property</summary>
+        public double? WorkflowRunCount { get => _explicitNullValueWorkflowRunCount; set { _explicitNullValueWorkflowRunCount = value; AdditionalData?.Remove("workflow_run_count"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("workflow_run_count"); else _explicitNullProperties?.Remove("workflow_run_count"); } }
+        private double? _explicitNullValueWorkflowRunCount = default!;
         /// <summary>
         /// Instantiates a new <see cref="global::Soenneker.Slack.OpenApiClient.Models.Member"/> and sets the default values.
         /// </summary>
@@ -263,35 +407,75 @@ namespace Soenneker.Slack.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(27)
+            return new Dictionary<string, Action<IParseNode>>(67)
             {
-                { "color", n => { Color = n.GetStringValue(); } },
-                { "deleted", n => { Deleted = n.GetBoolValue(); } },
-                { "enterprise_user", n => { EnterpriseUser = n.GetObjectValue<global::Soenneker.Slack.OpenApiClient.Models.EnterpriseUser>(global::Soenneker.Slack.OpenApiClient.Models.EnterpriseUser.CreateFromDiscriminatorValue); } },
-                { "has_2fa", n => { Has2fa = n.GetBoolValue(); } },
-                { "id", n => { Id = n.GetStringValue(); } },
+                { "account_type", n => { AccountType = n.GetStringValue(); } },
+                { "actions_taken_with_apps_count", n => { ActionsTakenWithAppsCount = n.GetDoubleValue(); } },
+                { "active_day_count", n => { ActiveDayCount = n.GetDoubleValue(); } },
+                { "active_on_android_day_count", n => { ActiveOnAndroidDayCount = n.GetDoubleValue(); } },
+                { "active_on_desktop_day_count", n => { ActiveOnDesktopDayCount = n.GetDoubleValue(); } },
+                { "active_on_ios_day_count", n => { ActiveOnIosDayCount = n.GetDoubleValue(); } },
+                { "active_on_slack_connect_day_count", n => { ActiveOnSlackConnectDayCount = n.GetDoubleValue(); } },
+                { "ai_assisted_workflow_drafts_created_count", n => { AiAssistedWorkflowDraftsCreatedCount = n.GetDoubleValue(); } },
+                { "ai_huddle_notes_generated_count", n => { AiHuddleNotesGeneratedCount = n.GetDoubleValue(); } },
+                { "ai_usage_count", n => { AiUsageCount = n.GetDoubleValue(); } },
+                { "audio_clips_created_count", n => { AudioClipsCreatedCount = n.GetDoubleValue(); } },
+                { "audio_clips_played_count", n => { AudioClipsPlayedCount = n.GetDoubleValue(); } },
+                { "automations_executed_with_apps_count", n => { AutomationsExecutedWithAppsCount = n.GetDoubleValue(); } },
+                { "canvases_created_count", n => { CanvasesCreatedCount = n.GetDoubleValue(); } },
+                { "canvases_edited_count", n => { CanvasesEditedCount = n.GetDoubleValue(); } },
+                { "canvases_shared_count", n => { CanvasesSharedCount = n.GetDoubleValue(); } },
+                { "canvases_viewed_count", n => { CanvasesViewedCount = n.GetDoubleValue(); } },
+                { "channel_message_count", n => { ChannelMessageCount = n.GetDoubleValue(); } },
+                { "channel_summaries_viewed_count", n => { ChannelSummariesViewedCount = n.GetDoubleValue(); } },
+                { "clips_created_count", n => { ClipsCreatedCount = n.GetDoubleValue(); } },
+                { "clips_played_count", n => { ClipsPlayedCount = n.GetDoubleValue(); } },
+                { "comments_added_to_canvases_count", n => { CommentsAddedToCanvasesCount = n.GetDoubleValue(); } },
+                { "comments_added_to_lists_count", n => { CommentsAddedToListsCount = n.GetDoubleValue(); } },
+                { "date_claimed", n => { DateClaimed = n.GetDoubleValue(); } },
+                { "date_created", n => { DateCreated = n.GetDoubleValue(); } },
+                { "date_deleted", n => { DateDeleted = n.GetDoubleValue(); } },
+                { "date_last_active", n => { DateLastActive = n.GetDoubleValue(); } },
+                { "date_last_active_android", n => { DateLastActiveAndroid = n.GetDoubleValue(); } },
+                { "date_last_active_desktop", n => { DateLastActiveDesktop = n.GetDoubleValue(); } },
+                { "date_last_active_ios", n => { DateLastActiveIos = n.GetDoubleValue(); } },
+                { "enterprise_id", n => { EnterpriseId = n.GetStringValue(); } },
+                { "file_summaries_viewed_count", n => { FileSummariesViewedCount = n.GetDoubleValue(); } },
+                { "file_translations_generated_count", n => { FileTranslationsGeneratedCount = n.GetDoubleValue(); } },
+                { "files_added_count", n => { FilesAddedCount = n.GetDoubleValue(); } },
                 { "is_admin", n => { IsAdmin = n.GetBoolValue(); } },
-                { "is_app_user", n => { IsAppUser = n.GetBoolValue(); } },
-                { "is_bot", n => { IsBot = n.GetBoolValue(); } },
-                { "is_email_confirmed", n => { IsEmailConfirmed = n.GetBoolValue(); } },
-                { "is_invited_user", n => { IsInvitedUser = n.GetBoolValue(); } },
+                { "is_invited_guest", n => { IsInvitedGuest = n.GetBoolValue(); } },
+                { "is_invited_member", n => { IsInvitedMember = n.GetBoolValue(); } },
                 { "is_owner", n => { IsOwner = n.GetBoolValue(); } },
                 { "is_primary_owner", n => { IsPrimaryOwner = n.GetBoolValue(); } },
                 { "is_restricted", n => { IsRestricted = n.GetBoolValue(); } },
-                { "is_seamless_enabled_app_bot", n => { IsSeamlessEnabledAppBot = n.GetBoolValue(); } },
                 { "is_ultra_restricted", n => { IsUltraRestricted = n.GetBoolValue(); } },
-                { "is_workflow_bot", n => { IsWorkflowBot = n.GetBoolValue(); } },
-                { "locale", n => { Locale = n.GetStringValue(); } },
-                { "name", n => { Name = n.GetStringValue(); } },
-                { "profile", n => { Profile = n.GetObjectValue<global::Soenneker.Slack.OpenApiClient.Models.Profile5>(global::Soenneker.Slack.OpenApiClient.Models.Profile5.CreateFromDiscriminatorValue); } },
-                { "real_name", n => { RealName = n.GetStringValue(); } },
+                { "keyword_search_summaries_viewed_count", n => { KeywordSearchSummariesViewedCount = n.GetDoubleValue(); } },
+                { "lists_created_count", n => { ListsCreatedCount = n.GetDoubleValue(); } },
+                { "lists_edited_count", n => { ListsEditedCount = n.GetDoubleValue(); } },
+                { "lists_shared_count", n => { ListsSharedCount = n.GetDoubleValue(); } },
+                { "lists_viewed_count", n => { ListsViewedCount = n.GetDoubleValue(); } },
+                { "max_channels_joined_count", n => { MaxChannelsJoinedCount = n.GetDoubleValue(); } },
+                { "message_count", n => { MessageCount = n.GetDoubleValue(); } },
+                { "message_explanations_viewed_count", n => { MessageExplanationsViewedCount = n.GetDoubleValue(); } },
+                { "message_translations_generated_count", n => { MessageTranslationsGeneratedCount = n.GetDoubleValue(); } },
+                { "messages_read_from_apps_count", n => { MessagesReadFromAppsCount = n.GetDoubleValue(); } },
+                { "messages_sent_to_slackbot_count", n => { MessagesSentToSlackbotCount = n.GetDoubleValue(); } },
+                { "natural_language_search_summaries_viewed_count", n => { NaturalLanguageSearchSummariesViewedCount = n.GetDoubleValue(); } },
+                { "reaction_count", n => { ReactionCount = n.GetDoubleValue(); } },
+                { "reactions_added_to_canvases_count", n => { ReactionsAddedToCanvasesCount = n.GetDoubleValue(); } },
+                { "recaps_viewed_count", n => { RecapsViewedCount = n.GetDoubleValue(); } },
+                { "search_count", n => { SearchCount = n.GetDoubleValue(); } },
+                { "slack_huddles_count", n => { SlackHuddlesCount = n.GetDoubleValue(); } },
+                { "slackbot_skill_usage_count", n => { SlackbotSkillUsageCount = n.GetDoubleValue(); } },
+                { "slackbot_skills_created_count", n => { SlackbotSkillsCreatedCount = n.GetDoubleValue(); } },
                 { "team_id", n => { TeamId = n.GetStringValue(); } },
-                { "two_factor_type", n => { TwoFactorType = n.GetStringValue(); } },
-                { "tz", n => { Tz = n.GetStringValue(); } },
-                { "tz_label", n => { TzLabel = n.GetStringValue(); } },
-                { "tz_offset", n => { TzOffset = n.GetDoubleValue(); } },
-                { "updated", n => { Updated = n.GetDoubleValue(); } },
-                { "who_can_share_contact_card", n => { WhoCanShareContactCard = n.GetStringValue(); } },
+                { "thread_summaries_viewed_count", n => { ThreadSummariesViewedCount = n.GetDoubleValue(); } },
+                { "translations_generated_count", n => { TranslationsGeneratedCount = n.GetDoubleValue(); } },
+                { "user_id", n => { UserId = n.GetStringValue(); } },
+                { "video_clips_created_count", n => { VideoClipsCreatedCount = n.GetDoubleValue(); } },
+                { "video_clips_played_count", n => { VideoClipsPlayedCount = n.GetDoubleValue(); } },
+                { "workflow_run_count", n => { WorkflowRunCount = n.GetDoubleValue(); } },
             };
         }
         /// <summary>
@@ -301,33 +485,73 @@ namespace Soenneker.Slack.OpenApiClient.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteStringValue("color", Color);
-            writer.WriteBoolValue("deleted", Deleted);
-            writer.WriteObjectValue<global::Soenneker.Slack.OpenApiClient.Models.EnterpriseUser>("enterprise_user", EnterpriseUser);
-            writer.WriteBoolValue("has_2fa", Has2fa);
-            writer.WriteStringValue("id", Id);
+            writer.WriteStringValue("account_type", AccountType);
+            writer.WriteDoubleValue("actions_taken_with_apps_count", ActionsTakenWithAppsCount);
+            writer.WriteDoubleValue("active_day_count", ActiveDayCount);
+            writer.WriteDoubleValue("active_on_android_day_count", ActiveOnAndroidDayCount);
+            writer.WriteDoubleValue("active_on_desktop_day_count", ActiveOnDesktopDayCount);
+            writer.WriteDoubleValue("active_on_ios_day_count", ActiveOnIosDayCount);
+            writer.WriteDoubleValue("active_on_slack_connect_day_count", ActiveOnSlackConnectDayCount);
+            writer.WriteDoubleValue("ai_assisted_workflow_drafts_created_count", AiAssistedWorkflowDraftsCreatedCount);
+            writer.WriteDoubleValue("ai_huddle_notes_generated_count", AiHuddleNotesGeneratedCount);
+            writer.WriteDoubleValue("ai_usage_count", AiUsageCount);
+            writer.WriteDoubleValue("audio_clips_created_count", AudioClipsCreatedCount);
+            writer.WriteDoubleValue("audio_clips_played_count", AudioClipsPlayedCount);
+            writer.WriteDoubleValue("automations_executed_with_apps_count", AutomationsExecutedWithAppsCount);
+            writer.WriteDoubleValue("canvases_created_count", CanvasesCreatedCount);
+            writer.WriteDoubleValue("canvases_edited_count", CanvasesEditedCount);
+            writer.WriteDoubleValue("canvases_shared_count", CanvasesSharedCount);
+            writer.WriteDoubleValue("canvases_viewed_count", CanvasesViewedCount);
+            writer.WriteDoubleValue("channel_message_count", ChannelMessageCount);
+            writer.WriteDoubleValue("channel_summaries_viewed_count", ChannelSummariesViewedCount);
+            writer.WriteDoubleValue("clips_created_count", ClipsCreatedCount);
+            writer.WriteDoubleValue("clips_played_count", ClipsPlayedCount);
+            writer.WriteDoubleValue("comments_added_to_canvases_count", CommentsAddedToCanvasesCount);
+            writer.WriteDoubleValue("comments_added_to_lists_count", CommentsAddedToListsCount);
+            writer.WriteDoubleValue("date_claimed", DateClaimed);
+            writer.WriteDoubleValue("date_created", DateCreated);
+            writer.WriteDoubleValue("date_deleted", DateDeleted);
+            writer.WriteDoubleValue("date_last_active", DateLastActive);
+            writer.WriteDoubleValue("date_last_active_android", DateLastActiveAndroid);
+            writer.WriteDoubleValue("date_last_active_desktop", DateLastActiveDesktop);
+            writer.WriteDoubleValue("date_last_active_ios", DateLastActiveIos);
+            writer.WriteStringValue("enterprise_id", EnterpriseId);
+            writer.WriteDoubleValue("files_added_count", FilesAddedCount);
+            writer.WriteDoubleValue("file_summaries_viewed_count", FileSummariesViewedCount);
+            writer.WriteDoubleValue("file_translations_generated_count", FileTranslationsGeneratedCount);
             writer.WriteBoolValue("is_admin", IsAdmin);
-            writer.WriteBoolValue("is_app_user", IsAppUser);
-            writer.WriteBoolValue("is_bot", IsBot);
-            writer.WriteBoolValue("is_email_confirmed", IsEmailConfirmed);
-            writer.WriteBoolValue("is_invited_user", IsInvitedUser);
+            writer.WriteBoolValue("is_invited_guest", IsInvitedGuest);
+            writer.WriteBoolValue("is_invited_member", IsInvitedMember);
             writer.WriteBoolValue("is_owner", IsOwner);
             writer.WriteBoolValue("is_primary_owner", IsPrimaryOwner);
             writer.WriteBoolValue("is_restricted", IsRestricted);
-            writer.WriteBoolValue("is_seamless_enabled_app_bot", IsSeamlessEnabledAppBot);
             writer.WriteBoolValue("is_ultra_restricted", IsUltraRestricted);
-            writer.WriteBoolValue("is_workflow_bot", IsWorkflowBot);
-            writer.WriteStringValue("locale", Locale);
-            writer.WriteStringValue("name", Name);
-            writer.WriteObjectValue<global::Soenneker.Slack.OpenApiClient.Models.Profile5>("profile", Profile);
-            writer.WriteStringValue("real_name", RealName);
+            writer.WriteDoubleValue("keyword_search_summaries_viewed_count", KeywordSearchSummariesViewedCount);
+            writer.WriteDoubleValue("lists_created_count", ListsCreatedCount);
+            writer.WriteDoubleValue("lists_edited_count", ListsEditedCount);
+            writer.WriteDoubleValue("lists_shared_count", ListsSharedCount);
+            writer.WriteDoubleValue("lists_viewed_count", ListsViewedCount);
+            writer.WriteDoubleValue("max_channels_joined_count", MaxChannelsJoinedCount);
+            writer.WriteDoubleValue("message_count", MessageCount);
+            writer.WriteDoubleValue("message_explanations_viewed_count", MessageExplanationsViewedCount);
+            writer.WriteDoubleValue("messages_read_from_apps_count", MessagesReadFromAppsCount);
+            writer.WriteDoubleValue("messages_sent_to_slackbot_count", MessagesSentToSlackbotCount);
+            writer.WriteDoubleValue("message_translations_generated_count", MessageTranslationsGeneratedCount);
+            writer.WriteDoubleValue("natural_language_search_summaries_viewed_count", NaturalLanguageSearchSummariesViewedCount);
+            writer.WriteDoubleValue("reaction_count", ReactionCount);
+            writer.WriteDoubleValue("reactions_added_to_canvases_count", ReactionsAddedToCanvasesCount);
+            writer.WriteDoubleValue("recaps_viewed_count", RecapsViewedCount);
+            writer.WriteDoubleValue("search_count", SearchCount);
+            writer.WriteDoubleValue("slackbot_skills_created_count", SlackbotSkillsCreatedCount);
+            writer.WriteDoubleValue("slackbot_skill_usage_count", SlackbotSkillUsageCount);
+            writer.WriteDoubleValue("slack_huddles_count", SlackHuddlesCount);
             writer.WriteStringValue("team_id", TeamId);
-            writer.WriteStringValue("two_factor_type", TwoFactorType);
-            writer.WriteStringValue("tz", Tz);
-            writer.WriteStringValue("tz_label", TzLabel);
-            writer.WriteDoubleValue("tz_offset", TzOffset);
-            writer.WriteDoubleValue("updated", Updated);
-            writer.WriteStringValue("who_can_share_contact_card", WhoCanShareContactCard);
+            writer.WriteDoubleValue("thread_summaries_viewed_count", ThreadSummariesViewedCount);
+            writer.WriteDoubleValue("translations_generated_count", TranslationsGeneratedCount);
+            writer.WriteStringValue("user_id", UserId);
+            writer.WriteDoubleValue("video_clips_created_count", VideoClipsCreatedCount);
+            writer.WriteDoubleValue("video_clips_played_count", VideoClipsPlayedCount);
+            writer.WriteDoubleValue("workflow_run_count", WorkflowRunCount);
             if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             writer.WriteAdditionalData(AdditionalData);
         }

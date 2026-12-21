@@ -28,12 +28,12 @@ namespace Soenneker.Slack.OpenApiClient.Models
         /// <summary>The skill property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Soenneker.Slack.OpenApiClient.Models.Skill2? Skill { get => _explicitNullValueSkill; set { _explicitNullValueSkill = value; AdditionalData?.Remove("skill"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("skill"); else _explicitNullProperties?.Remove("skill"); } }
-        private global::Soenneker.Slack.OpenApiClient.Models.Skill2? _explicitNullValueSkill = default!;
+        public global::Soenneker.Slack.OpenApiClient.Models.Skill3? Skill { get => _explicitNullValueSkill; set { _explicitNullValueSkill = value; AdditionalData?.Remove("skill"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("skill"); else _explicitNullProperties?.Remove("skill"); } }
+        private global::Soenneker.Slack.OpenApiClient.Models.Skill3? _explicitNullValueSkill = default!;
 #nullable restore
 #else
-        public global::Soenneker.Slack.OpenApiClient.Models.Skill2 Skill { get => _explicitNullValueSkill; set { _explicitNullValueSkill = value; AdditionalData?.Remove("skill"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("skill"); else _explicitNullProperties?.Remove("skill"); } }
-        private global::Soenneker.Slack.OpenApiClient.Models.Skill2 _explicitNullValueSkill = default!;
+        public global::Soenneker.Slack.OpenApiClient.Models.Skill3 Skill { get => _explicitNullValueSkill; set { _explicitNullValueSkill = value; AdditionalData?.Remove("skill"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("skill"); else _explicitNullProperties?.Remove("skill"); } }
+        private global::Soenneker.Slack.OpenApiClient.Models.Skill3 _explicitNullValueSkill = default!;
 #endif
         /// <summary>The skill_id property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -70,7 +70,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "skill", n => { Skill = n.GetObjectValue<global::Soenneker.Slack.OpenApiClient.Models.Skill2>(global::Soenneker.Slack.OpenApiClient.Models.Skill2.CreateFromDiscriminatorValue); } },
+                { "skill", n => { Skill = n.GetObjectValue<global::Soenneker.Slack.OpenApiClient.Models.Skill3>(global::Soenneker.Slack.OpenApiClient.Models.Skill3.CreateFromDiscriminatorValue); } },
                 { "skill_id", n => { SkillId = n.GetStringValue(); } },
             };
         }
@@ -81,7 +81,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteObjectValue<global::Soenneker.Slack.OpenApiClient.Models.Skill2>("skill", Skill);
+            writer.WriteObjectValue<global::Soenneker.Slack.OpenApiClient.Models.Skill3>("skill", Skill);
             writer.WriteStringValue("skill_id", SkillId);
             if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             writer.WriteAdditionalData(AdditionalData);

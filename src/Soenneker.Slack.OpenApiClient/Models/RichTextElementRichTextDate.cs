@@ -53,12 +53,12 @@ namespace Soenneker.Slack.OpenApiClient.Models
         /// <summary>A limited style object for styling rich text `text` elements.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Soenneker.Slack.OpenApiClient.Models.RichTextDateStyle? Style { get => _explicitNullValueStyle; set { _explicitNullValueStyle = value; if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("style"); else _explicitNullProperties?.Remove("style"); } }
-        private global::Soenneker.Slack.OpenApiClient.Models.RichTextDateStyle? _explicitNullValueStyle = default!;
+        public global::Soenneker.Slack.OpenApiClient.Models.RichTextStyle? Style { get => _explicitNullValueStyle; set { _explicitNullValueStyle = value; if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("style"); else _explicitNullProperties?.Remove("style"); } }
+        private global::Soenneker.Slack.OpenApiClient.Models.RichTextStyle? _explicitNullValueStyle = default!;
 #nullable restore
 #else
-        public global::Soenneker.Slack.OpenApiClient.Models.RichTextDateStyle Style { get => _explicitNullValueStyle; set { _explicitNullValueStyle = value; if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("style"); else _explicitNullProperties?.Remove("style"); } }
-        private global::Soenneker.Slack.OpenApiClient.Models.RichTextDateStyle _explicitNullValueStyle = default!;
+        public global::Soenneker.Slack.OpenApiClient.Models.RichTextStyle Style { get => _explicitNullValueStyle; set { _explicitNullValueStyle = value; if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("style"); else _explicitNullProperties?.Remove("style"); } }
+        private global::Soenneker.Slack.OpenApiClient.Models.RichTextStyle _explicitNullValueStyle = default!;
 #endif
         /// <summary>A UNIX timestamp for the date to be displayed in seconds.</summary>
         public double? Timestamp { get => _explicitNullValueTimestamp; set { _explicitNullValueTimestamp = value; if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("timestamp"); else _explicitNullProperties?.Remove("timestamp"); } }
@@ -93,7 +93,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
             {
                 { "fallback", n => { Fallback = n.GetStringValue(); } },
                 { "format", n => { Format = n.GetStringValue(); } },
-                { "style", n => { Style = n.GetObjectValue<global::Soenneker.Slack.OpenApiClient.Models.RichTextDateStyle>(global::Soenneker.Slack.OpenApiClient.Models.RichTextDateStyle.CreateFromDiscriminatorValue); } },
+                { "style", n => { Style = n.GetObjectValue<global::Soenneker.Slack.OpenApiClient.Models.RichTextStyle>(global::Soenneker.Slack.OpenApiClient.Models.RichTextStyle.CreateFromDiscriminatorValue); } },
                 { "timestamp", n => { Timestamp = n.GetDoubleValue(); } },
                 { "url", n => { Url = n.GetStringValue(); } },
             };
@@ -108,7 +108,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
             base.Serialize(writer);
             writer.WriteStringValue("fallback", Fallback);
             writer.WriteStringValue("format", Format);
-            writer.WriteObjectValue<global::Soenneker.Slack.OpenApiClient.Models.RichTextDateStyle>("style", Style);
+            writer.WriteObjectValue<global::Soenneker.Slack.OpenApiClient.Models.RichTextStyle>("style", Style);
             writer.WriteDoubleValue("timestamp", Timestamp);
             writer.WriteStringValue("url", Url);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             

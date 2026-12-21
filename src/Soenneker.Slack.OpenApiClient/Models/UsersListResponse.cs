@@ -55,12 +55,12 @@ namespace Soenneker.Slack.OpenApiClient.Models
         /// <summary>The members property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Soenneker.Slack.OpenApiClient.Models.Member>? Members { get => _explicitNullValueMembers; set { _explicitNullValueMembers = value; AdditionalData?.Remove("members"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("members"); else _explicitNullProperties?.Remove("members"); } }
-        private List<global::Soenneker.Slack.OpenApiClient.Models.Member>? _explicitNullValueMembers = default!;
+        public List<global::Soenneker.Slack.OpenApiClient.Models.Member3>? Members { get => _explicitNullValueMembers; set { _explicitNullValueMembers = value; AdditionalData?.Remove("members"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("members"); else _explicitNullProperties?.Remove("members"); } }
+        private List<global::Soenneker.Slack.OpenApiClient.Models.Member3>? _explicitNullValueMembers = default!;
 #nullable restore
 #else
-        public List<global::Soenneker.Slack.OpenApiClient.Models.Member> Members { get => _explicitNullValueMembers; set { _explicitNullValueMembers = value; AdditionalData?.Remove("members"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("members"); else _explicitNullProperties?.Remove("members"); } }
-        private List<global::Soenneker.Slack.OpenApiClient.Models.Member> _explicitNullValueMembers = default!;
+        public List<global::Soenneker.Slack.OpenApiClient.Models.Member3> Members { get => _explicitNullValueMembers; set { _explicitNullValueMembers = value; AdditionalData?.Remove("members"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("members"); else _explicitNullProperties?.Remove("members"); } }
+        private List<global::Soenneker.Slack.OpenApiClient.Models.Member3> _explicitNullValueMembers = default!;
 #endif
         /// <summary>The needed property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -142,7 +142,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
             {
                 { "cache_ts", n => { CacheTs = n.GetDoubleValue(); } },
                 { "error", n => { Error = n.GetStringValue(); } },
-                { "members", n => { Members = n.GetCollectionOfObjectValues<global::Soenneker.Slack.OpenApiClient.Models.Member>(global::Soenneker.Slack.OpenApiClient.Models.Member.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "members", n => { Members = n.GetCollectionOfObjectValues<global::Soenneker.Slack.OpenApiClient.Models.Member3>(global::Soenneker.Slack.OpenApiClient.Models.Member3.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "needed", n => { Needed = n.GetStringValue(); } },
                 { "offset", n => { Offset = n.GetStringValue(); } },
                 { "ok", n => { Ok = n.GetBoolValue(); } },
@@ -160,7 +160,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteDoubleValue("cache_ts", CacheTs);
             writer.WriteStringValue("error", Error);
-            writer.WriteCollectionOfObjectValues<global::Soenneker.Slack.OpenApiClient.Models.Member>("members", Members);
+            writer.WriteCollectionOfObjectValues<global::Soenneker.Slack.OpenApiClient.Models.Member3>("members", Members);
             writer.WriteStringValue("needed", Needed);
             writer.WriteStringValue("offset", Offset);
             writer.WriteBoolValue("ok", Ok);

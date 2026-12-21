@@ -37,6 +37,8 @@ namespace Soenneker.Slack.OpenApiClient.Models
             else if (parseNode.GetChildNode("text") is { } nullNodeText && nullNodeText.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Text = null;
             if (parseNode.GetChildNode("ts") is null) { _explicitNullValueTs = default!; _explicitNullProperties?.Remove("ts"); }
             else if (parseNode.GetChildNode("ts") is { } nullNodeTs && nullNodeTs.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Ts = null;
+            if (parseNode.GetChildNode("unfurled_attachments") is null) { _explicitNullValueUnfurledAttachments = default!; _explicitNullProperties?.Remove("unfurled_attachments"); }
+            else if (parseNode.GetChildNode("unfurled_attachments") is { } nullNodeUnfurledAttachments && nullNodeUnfurledAttachments.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) UnfurledAttachments = null;
         }
 
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
@@ -113,6 +115,16 @@ namespace Soenneker.Slack.OpenApiClient.Models
         public string Ts { get => _explicitNullValueTs; set { _explicitNullValueTs = value; AdditionalData?.Remove("ts"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("ts"); else _explicitNullProperties?.Remove("ts"); } }
         private string _explicitNullValueTs = default!;
 #endif
+        /// <summary>An array of structured attachments.</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public List<global::Soenneker.Slack.OpenApiClient.Models.MessageAttachment>? UnfurledAttachments { get => _explicitNullValueUnfurledAttachments; set { _explicitNullValueUnfurledAttachments = value; AdditionalData?.Remove("unfurled_attachments"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("unfurled_attachments"); else _explicitNullProperties?.Remove("unfurled_attachments"); } }
+        private List<global::Soenneker.Slack.OpenApiClient.Models.MessageAttachment>? _explicitNullValueUnfurledAttachments = default!;
+#nullable restore
+#else
+        public List<global::Soenneker.Slack.OpenApiClient.Models.MessageAttachment> UnfurledAttachments { get => _explicitNullValueUnfurledAttachments; set { _explicitNullValueUnfurledAttachments = value; AdditionalData?.Remove("unfurled_attachments"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("unfurled_attachments"); else _explicitNullProperties?.Remove("unfurled_attachments"); } }
+        private List<global::Soenneker.Slack.OpenApiClient.Models.MessageAttachment> _explicitNullValueUnfurledAttachments = default!;
+#endif
         /// <summary>
         /// Instantiates a new <see cref="global::Soenneker.Slack.OpenApiClient.Models.ChatUpdateArgumentsMember3"/> and sets the default values.
         /// </summary>
@@ -136,7 +148,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(10)
+            return new Dictionary<string, Action<IParseNode>>(11)
             {
                 { "as_user", n => { AsUser = n.GetBoolValue(); } },
                 { "attachments", n => { Attachments = n.GetCollectionOfObjectValues<global::Soenneker.Slack.OpenApiClient.Models.MessageAttachment>(global::Soenneker.Slack.OpenApiClient.Models.MessageAttachment.CreateFromDiscriminatorValue)?.AsList(); } },
@@ -148,6 +160,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
                 { "reply_broadcast", n => { ReplyBroadcast = n.GetBoolValue(); } },
                 { "text", n => { Text = n.GetStringValue(); } },
                 { "ts", n => { Ts = n.GetStringValue(); } },
+                { "unfurled_attachments", n => { UnfurledAttachments = n.GetCollectionOfObjectValues<global::Soenneker.Slack.OpenApiClient.Models.MessageAttachment>(global::Soenneker.Slack.OpenApiClient.Models.MessageAttachment.CreateFromDiscriminatorValue)?.AsList(); } },
             };
         }
         /// <summary>
@@ -167,6 +180,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
             writer.WriteBoolValue("reply_broadcast", ReplyBroadcast);
             writer.WriteStringValue("text", Text);
             writer.WriteStringValue("ts", Ts);
+            writer.WriteCollectionOfObjectValues<global::Soenneker.Slack.OpenApiClient.Models.MessageAttachment>("unfurled_attachments", UnfurledAttachments);
             if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             writer.WriteAdditionalData(AdditionalData);
         }

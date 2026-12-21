@@ -21,6 +21,8 @@ namespace Soenneker.Slack.OpenApiClient.Models
             else if (parseNode.GetChildNode("canvas_id") is { } nullNodeCanvasId && nullNodeCanvasId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) CanvasId = null;
             if (parseNode.GetChildNode("category") is null) { _explicitNullValueCategory = default!; _explicitNullProperties?.Remove("category"); }
             else if (parseNode.GetChildNode("category") is { } nullNodeCategory && nullNodeCategory.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Category = null;
+            if (parseNode.GetChildNode("custom_category_id") is null) { _explicitNullValueCustomCategoryId = default!; _explicitNullProperties?.Remove("custom_category_id"); }
+            else if (parseNode.GetChildNode("custom_category_id") is { } nullNodeCustomCategoryId && nullNodeCustomCategoryId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) CustomCategoryId = null;
             if (parseNode.GetChildNode("description") is null) { _explicitNullValueDescription = default!; _explicitNullProperties?.Remove("description"); }
             else if (parseNode.GetChildNode("description") is { } nullNodeDescription && nullNodeDescription.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Description = null;
             if (parseNode.GetChildNode("display_name") is null) { _explicitNullValueDisplayName = default!; _explicitNullProperties?.Remove("display_name"); }
@@ -50,6 +52,16 @@ namespace Soenneker.Slack.OpenApiClient.Models
         /// <summary>One of the skill categories.</summary>
         public global::Soenneker.Slack.OpenApiClient.Models.SlackbotSkillsCreateArgumentsCategory? Category { get => _explicitNullValueCategory; set { _explicitNullValueCategory = value; AdditionalData?.Remove("category"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("category"); else _explicitNullProperties?.Remove("category"); } }
         private global::Soenneker.Slack.OpenApiClient.Models.SlackbotSkillsCreateArgumentsCategory? _explicitNullValueCategory = default!;
+        /// <summary>An existing custom category ID from the caller&apos;s organization. Requires custom categories to beenabled for the caller. Cannot be combined with `category`.</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? CustomCategoryId { get => _explicitNullValueCustomCategoryId; set { _explicitNullValueCustomCategoryId = value; AdditionalData?.Remove("custom_category_id"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("custom_category_id"); else _explicitNullProperties?.Remove("custom_category_id"); } }
+        private string? _explicitNullValueCustomCategoryId = default!;
+#nullable restore
+#else
+        public string CustomCategoryId { get => _explicitNullValueCustomCategoryId; set { _explicitNullValueCustomCategoryId = value; AdditionalData?.Remove("custom_category_id"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("custom_category_id"); else _explicitNullProperties?.Remove("custom_category_id"); } }
+        private string _explicitNullValueCustomCategoryId = default!;
+#endif
         /// <summary>When Slackbot should use the skill. Max 400 characters.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -133,10 +145,11 @@ namespace Soenneker.Slack.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(8)
+            return new Dictionary<string, Action<IParseNode>>(9)
             {
                 { "canvas_id", n => { CanvasId = n.GetStringValue(); } },
                 { "category", n => { var parsed = n.GetEnumValue<global::Soenneker.Slack.OpenApiClient.Models.SlackbotSkillsCreateArgumentsCategory>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueCategory = default; _explicitNullProperties?.Remove("category"); AdditionalData["category"] = unknown; } else { Category = parsed; AdditionalData.Remove("category"); } } },
+                { "custom_category_id", n => { CustomCategoryId = n.GetStringValue(); } },
                 { "description", n => { Description = n.GetStringValue(); } },
                 { "display_name", n => { DisplayName = n.GetStringValue(); } },
                 { "example_prompt", n => { ExamplePrompt = n.GetStringValue(); } },
@@ -154,6 +167,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteStringValue("canvas_id", CanvasId);
             writer.WriteEnumValue<global::Soenneker.Slack.OpenApiClient.Models.SlackbotSkillsCreateArgumentsCategory>("category", Category);
+            writer.WriteStringValue("custom_category_id", CustomCategoryId);
             writer.WriteStringValue("description", Description);
             writer.WriteStringValue("display_name", DisplayName);
             writer.WriteStringValue("example_prompt", ExamplePrompt);

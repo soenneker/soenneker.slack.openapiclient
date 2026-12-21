@@ -31,30 +31,40 @@ namespace Soenneker.Slack.OpenApiClient.Models
             else if (parseNode.GetChildNode("date_update") is { } nullNodeDateUpdate && nullNodeDateUpdate.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) DateUpdate = null;
             if (parseNode.GetChildNode("description") is null) { _explicitNullValueDescription = default!; _explicitNullProperties?.Remove("description"); }
             else if (parseNode.GetChildNode("description") is { } nullNodeDescription && nullNodeDescription.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Description = null;
+            if (parseNode.GetChildNode("enterprise_id") is null) { _explicitNullValueEnterpriseId = default!; _explicitNullProperties?.Remove("enterprise_id"); }
+            else if (parseNode.GetChildNode("enterprise_id") is { } nullNodeEnterpriseId && nullNodeEnterpriseId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) EnterpriseId = null;
             if (parseNode.GetChildNode("enterprise_subteam_id") is null) { _explicitNullValueEnterpriseSubteamId = default!; _explicitNullProperties?.Remove("enterprise_subteam_id"); }
             else if (parseNode.GetChildNode("enterprise_subteam_id") is { } nullNodeEnterpriseSubteamId && nullNodeEnterpriseSubteamId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) EnterpriseSubteamId = null;
             if (parseNode.GetChildNode("handle") is null) { _explicitNullValueHandle = default!; _explicitNullProperties?.Remove("handle"); }
             else if (parseNode.GetChildNode("handle") is { } nullNodeHandle && nullNodeHandle.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Handle = null;
             if (parseNode.GetChildNode("id") is null) { _explicitNullValueId = default!; _explicitNullProperties?.Remove("id"); }
             else if (parseNode.GetChildNode("id") is { } nullNodeId && nullNodeId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Id = null;
+            if (parseNode.GetChildNode("is_editing_restricted") is null) { _explicitNullValueIsEditingRestricted = default!; _explicitNullProperties?.Remove("is_editing_restricted"); }
+            else if (parseNode.GetChildNode("is_editing_restricted") is { } nullNodeIsEditingRestricted && nullNodeIsEditingRestricted.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) IsEditingRestricted = null;
             if (parseNode.GetChildNode("is_external") is null) { _explicitNullValueIsExternal = default!; _explicitNullProperties?.Remove("is_external"); }
             else if (parseNode.GetChildNode("is_external") is { } nullNodeIsExternal && nullNodeIsExternal.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) IsExternal = null;
+            if (parseNode.GetChildNode("is_idp_group") is null) { _explicitNullValueIsIdpGroup = default!; _explicitNullProperties?.Remove("is_idp_group"); }
+            else if (parseNode.GetChildNode("is_idp_group") is { } nullNodeIsIdpGroup && nullNodeIsIdpGroup.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) IsIdpGroup = null;
+            if (parseNode.GetChildNode("is_membership_locked") is null) { _explicitNullValueIsMembershipLocked = default!; _explicitNullProperties?.Remove("is_membership_locked"); }
+            else if (parseNode.GetChildNode("is_membership_locked") is { } nullNodeIsMembershipLocked && nullNodeIsMembershipLocked.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) IsMembershipLocked = null;
+            if (parseNode.GetChildNode("is_org_level") is null) { _explicitNullValueIsOrgLevel = default!; _explicitNullProperties?.Remove("is_org_level"); }
+            else if (parseNode.GetChildNode("is_org_level") is { } nullNodeIsOrgLevel && nullNodeIsOrgLevel.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) IsOrgLevel = null;
+            if (parseNode.GetChildNode("is_section") is null) { _explicitNullValueIsSection = default!; _explicitNullProperties?.Remove("is_section"); }
+            else if (parseNode.GetChildNode("is_section") is { } nullNodeIsSection && nullNodeIsSection.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) IsSection = null;
             if (parseNode.GetChildNode("is_subteam") is null) { _explicitNullValueIsSubteam = default!; _explicitNullProperties?.Remove("is_subteam"); }
             else if (parseNode.GetChildNode("is_subteam") is { } nullNodeIsSubteam && nullNodeIsSubteam.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) IsSubteam = null;
             if (parseNode.GetChildNode("is_usergroup") is null) { _explicitNullValueIsUsergroup = default!; _explicitNullProperties?.Remove("is_usergroup"); }
             else if (parseNode.GetChildNode("is_usergroup") is { } nullNodeIsUsergroup && nullNodeIsUsergroup.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) IsUsergroup = null;
+            if (parseNode.GetChildNode("is_visible") is null) { _explicitNullValueIsVisible = default!; _explicitNullProperties?.Remove("is_visible"); }
+            else if (parseNode.GetChildNode("is_visible") is { } nullNodeIsVisible && nullNodeIsVisible.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) IsVisible = null;
             if (parseNode.GetChildNode("name") is null) { _explicitNullValueName = default!; _explicitNullProperties?.Remove("name"); }
             else if (parseNode.GetChildNode("name") is { } nullNodeName && nullNodeName.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Name = null;
-            if (parseNode.GetChildNode("prefs") is null) { _explicitNullValuePrefs = default!; _explicitNullProperties?.Remove("prefs"); }
-            else if (parseNode.GetChildNode("prefs") is { } nullNodePrefs && nullNodePrefs.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Prefs = null;
             if (parseNode.GetChildNode("team_id") is null) { _explicitNullValueTeamId = default!; _explicitNullProperties?.Remove("team_id"); }
             else if (parseNode.GetChildNode("team_id") is { } nullNodeTeamId && nullNodeTeamId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) TeamId = null;
             if (parseNode.GetChildNode("updated_by") is null) { _explicitNullValueUpdatedBy = default!; _explicitNullProperties?.Remove("updated_by"); }
             else if (parseNode.GetChildNode("updated_by") is { } nullNodeUpdatedBy && nullNodeUpdatedBy.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) UpdatedBy = null;
             if (parseNode.GetChildNode("user_count") is null) { _explicitNullValueUserCount = default!; _explicitNullProperties?.Remove("user_count"); }
             else if (parseNode.GetChildNode("user_count") is { } nullNodeUserCount && nullNodeUserCount.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) UserCount = null;
-            if (parseNode.GetChildNode("users") is null) { _explicitNullValueUsers = default!; _explicitNullProperties?.Remove("users"); }
-            else if (parseNode.GetChildNode("users") is { } nullNodeUsers && nullNodeUsers.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Users = null;
         }
 
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
@@ -94,6 +104,16 @@ namespace Soenneker.Slack.OpenApiClient.Models
         public string Description { get => _explicitNullValueDescription; set { _explicitNullValueDescription = value; AdditionalData?.Remove("description"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("description"); else _explicitNullProperties?.Remove("description"); } }
         private string _explicitNullValueDescription = default!;
 #endif
+        /// <summary>The enterprise_id property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? EnterpriseId { get => _explicitNullValueEnterpriseId; set { _explicitNullValueEnterpriseId = value; AdditionalData?.Remove("enterprise_id"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("enterprise_id"); else _explicitNullProperties?.Remove("enterprise_id"); } }
+        private string? _explicitNullValueEnterpriseId = default!;
+#nullable restore
+#else
+        public string EnterpriseId { get => _explicitNullValueEnterpriseId; set { _explicitNullValueEnterpriseId = value; AdditionalData?.Remove("enterprise_id"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("enterprise_id"); else _explicitNullProperties?.Remove("enterprise_id"); } }
+        private string _explicitNullValueEnterpriseId = default!;
+#endif
         /// <summary>The enterprise_subteam_id property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -124,15 +144,33 @@ namespace Soenneker.Slack.OpenApiClient.Models
         public string Id { get => _explicitNullValueId; set { _explicitNullValueId = value; AdditionalData?.Remove("id"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("id"); else _explicitNullProperties?.Remove("id"); } }
         private string _explicitNullValueId = default!;
 #endif
+        /// <summary>The is_editing_restricted property</summary>
+        public bool? IsEditingRestricted { get => _explicitNullValueIsEditingRestricted; set { _explicitNullValueIsEditingRestricted = value; AdditionalData?.Remove("is_editing_restricted"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("is_editing_restricted"); else _explicitNullProperties?.Remove("is_editing_restricted"); } }
+        private bool? _explicitNullValueIsEditingRestricted = default!;
         /// <summary>The is_external property</summary>
         public bool? IsExternal { get => _explicitNullValueIsExternal; set { _explicitNullValueIsExternal = value; AdditionalData?.Remove("is_external"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("is_external"); else _explicitNullProperties?.Remove("is_external"); } }
         private bool? _explicitNullValueIsExternal = default!;
+        /// <summary>The is_idp_group property</summary>
+        public bool? IsIdpGroup { get => _explicitNullValueIsIdpGroup; set { _explicitNullValueIsIdpGroup = value; AdditionalData?.Remove("is_idp_group"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("is_idp_group"); else _explicitNullProperties?.Remove("is_idp_group"); } }
+        private bool? _explicitNullValueIsIdpGroup = default!;
+        /// <summary>The is_membership_locked property</summary>
+        public bool? IsMembershipLocked { get => _explicitNullValueIsMembershipLocked; set { _explicitNullValueIsMembershipLocked = value; AdditionalData?.Remove("is_membership_locked"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("is_membership_locked"); else _explicitNullProperties?.Remove("is_membership_locked"); } }
+        private bool? _explicitNullValueIsMembershipLocked = default!;
+        /// <summary>The is_org_level property</summary>
+        public bool? IsOrgLevel { get => _explicitNullValueIsOrgLevel; set { _explicitNullValueIsOrgLevel = value; AdditionalData?.Remove("is_org_level"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("is_org_level"); else _explicitNullProperties?.Remove("is_org_level"); } }
+        private bool? _explicitNullValueIsOrgLevel = default!;
+        /// <summary>The is_section property</summary>
+        public bool? IsSection { get => _explicitNullValueIsSection; set { _explicitNullValueIsSection = value; AdditionalData?.Remove("is_section"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("is_section"); else _explicitNullProperties?.Remove("is_section"); } }
+        private bool? _explicitNullValueIsSection = default!;
         /// <summary>The is_subteam property</summary>
         public bool? IsSubteam { get => _explicitNullValueIsSubteam; set { _explicitNullValueIsSubteam = value; AdditionalData?.Remove("is_subteam"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("is_subteam"); else _explicitNullProperties?.Remove("is_subteam"); } }
         private bool? _explicitNullValueIsSubteam = default!;
         /// <summary>The is_usergroup property</summary>
         public bool? IsUsergroup { get => _explicitNullValueIsUsergroup; set { _explicitNullValueIsUsergroup = value; AdditionalData?.Remove("is_usergroup"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("is_usergroup"); else _explicitNullProperties?.Remove("is_usergroup"); } }
         private bool? _explicitNullValueIsUsergroup = default!;
+        /// <summary>The is_visible property</summary>
+        public bool? IsVisible { get => _explicitNullValueIsVisible; set { _explicitNullValueIsVisible = value; AdditionalData?.Remove("is_visible"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("is_visible"); else _explicitNullProperties?.Remove("is_visible"); } }
+        private bool? _explicitNullValueIsVisible = default!;
         /// <summary>The name property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -142,16 +180,6 @@ namespace Soenneker.Slack.OpenApiClient.Models
 #else
         public string Name { get => _explicitNullValueName; set { _explicitNullValueName = value; AdditionalData?.Remove("name"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("name"); else _explicitNullProperties?.Remove("name"); } }
         private string _explicitNullValueName = default!;
-#endif
-        /// <summary>The prefs property</summary>
-#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
-#nullable enable
-        public global::Soenneker.Slack.OpenApiClient.Models.SubteamPrefs? Prefs { get => _explicitNullValuePrefs; set { _explicitNullValuePrefs = value; AdditionalData?.Remove("prefs"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("prefs"); else _explicitNullProperties?.Remove("prefs"); } }
-        private global::Soenneker.Slack.OpenApiClient.Models.SubteamPrefs? _explicitNullValuePrefs = default!;
-#nullable restore
-#else
-        public global::Soenneker.Slack.OpenApiClient.Models.SubteamPrefs Prefs { get => _explicitNullValuePrefs; set { _explicitNullValuePrefs = value; AdditionalData?.Remove("prefs"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("prefs"); else _explicitNullProperties?.Remove("prefs"); } }
-        private global::Soenneker.Slack.OpenApiClient.Models.SubteamPrefs _explicitNullValuePrefs = default!;
 #endif
         /// <summary>The team_id property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -176,16 +204,6 @@ namespace Soenneker.Slack.OpenApiClient.Models
         /// <summary>The user_count property</summary>
         public double? UserCount { get => _explicitNullValueUserCount; set { _explicitNullValueUserCount = value; AdditionalData?.Remove("user_count"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("user_count"); else _explicitNullProperties?.Remove("user_count"); } }
         private double? _explicitNullValueUserCount = default!;
-        /// <summary>The users property</summary>
-#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
-#nullable enable
-        public List<string>? Users { get => _explicitNullValueUsers; set { _explicitNullValueUsers = value; AdditionalData?.Remove("users"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("users"); else _explicitNullProperties?.Remove("users"); } }
-        private List<string>? _explicitNullValueUsers = default!;
-#nullable restore
-#else
-        public List<string> Users { get => _explicitNullValueUsers; set { _explicitNullValueUsers = value; AdditionalData?.Remove("users"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("users"); else _explicitNullProperties?.Remove("users"); } }
-        private List<string> _explicitNullValueUsers = default!;
-#endif
         /// <summary>
         /// Instantiates a new <see cref="global::Soenneker.Slack.OpenApiClient.Models.Subteam"/> and sets the default values.
         /// </summary>
@@ -209,7 +227,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(19)
+            return new Dictionary<string, Action<IParseNode>>(24)
             {
                 { "auto_provision", n => { AutoProvision = n.GetBoolValue(); } },
                 { "channel_count", n => { ChannelCount = n.GetDoubleValue(); } },
@@ -218,18 +236,23 @@ namespace Soenneker.Slack.OpenApiClient.Models
                 { "date_delete", n => { DateDelete = n.GetDoubleValue(); } },
                 { "date_update", n => { DateUpdate = n.GetDoubleValue(); } },
                 { "description", n => { Description = n.GetStringValue(); } },
+                { "enterprise_id", n => { EnterpriseId = n.GetStringValue(); } },
                 { "enterprise_subteam_id", n => { EnterpriseSubteamId = n.GetStringValue(); } },
                 { "handle", n => { Handle = n.GetStringValue(); } },
                 { "id", n => { Id = n.GetStringValue(); } },
+                { "is_editing_restricted", n => { IsEditingRestricted = n.GetBoolValue(); } },
                 { "is_external", n => { IsExternal = n.GetBoolValue(); } },
+                { "is_idp_group", n => { IsIdpGroup = n.GetBoolValue(); } },
+                { "is_membership_locked", n => { IsMembershipLocked = n.GetBoolValue(); } },
+                { "is_org_level", n => { IsOrgLevel = n.GetBoolValue(); } },
+                { "is_section", n => { IsSection = n.GetBoolValue(); } },
                 { "is_subteam", n => { IsSubteam = n.GetBoolValue(); } },
                 { "is_usergroup", n => { IsUsergroup = n.GetBoolValue(); } },
+                { "is_visible", n => { IsVisible = n.GetBoolValue(); } },
                 { "name", n => { Name = n.GetStringValue(); } },
-                { "prefs", n => { Prefs = n.GetObjectValue<global::Soenneker.Slack.OpenApiClient.Models.SubteamPrefs>(global::Soenneker.Slack.OpenApiClient.Models.SubteamPrefs.CreateFromDiscriminatorValue); } },
                 { "team_id", n => { TeamId = n.GetStringValue(); } },
                 { "updated_by", n => { UpdatedBy = n.GetStringValue(); } },
                 { "user_count", n => { UserCount = n.GetDoubleValue(); } },
-                { "users", n => { Users = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
             };
         }
         /// <summary>
@@ -246,18 +269,23 @@ namespace Soenneker.Slack.OpenApiClient.Models
             writer.WriteDoubleValue("date_delete", DateDelete);
             writer.WriteDoubleValue("date_update", DateUpdate);
             writer.WriteStringValue("description", Description);
+            writer.WriteStringValue("enterprise_id", EnterpriseId);
             writer.WriteStringValue("enterprise_subteam_id", EnterpriseSubteamId);
             writer.WriteStringValue("handle", Handle);
             writer.WriteStringValue("id", Id);
+            writer.WriteBoolValue("is_editing_restricted", IsEditingRestricted);
             writer.WriteBoolValue("is_external", IsExternal);
+            writer.WriteBoolValue("is_idp_group", IsIdpGroup);
+            writer.WriteBoolValue("is_membership_locked", IsMembershipLocked);
+            writer.WriteBoolValue("is_org_level", IsOrgLevel);
+            writer.WriteBoolValue("is_section", IsSection);
             writer.WriteBoolValue("is_subteam", IsSubteam);
             writer.WriteBoolValue("is_usergroup", IsUsergroup);
+            writer.WriteBoolValue("is_visible", IsVisible);
             writer.WriteStringValue("name", Name);
-            writer.WriteObjectValue<global::Soenneker.Slack.OpenApiClient.Models.SubteamPrefs>("prefs", Prefs);
             writer.WriteStringValue("team_id", TeamId);
             writer.WriteStringValue("updated_by", UpdatedBy);
             writer.WriteDoubleValue("user_count", UserCount);
-            writer.WriteCollectionOfPrimitiveValues<string>("users", Users);
             if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             writer.WriteAdditionalData(AdditionalData);
         }

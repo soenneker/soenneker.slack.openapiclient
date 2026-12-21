@@ -49,12 +49,12 @@ namespace Soenneker.Slack.OpenApiClient.Models
         /// <summary>A limited style object for styling rich text `text` elements.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Soenneker.Slack.OpenApiClient.Models.RichTextCanvasMessageUnfurlStyle? Style { get => _explicitNullValueStyle; set { _explicitNullValueStyle = value; if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("style"); else _explicitNullProperties?.Remove("style"); } }
-        private global::Soenneker.Slack.OpenApiClient.Models.RichTextCanvasMessageUnfurlStyle? _explicitNullValueStyle = default!;
+        public global::Soenneker.Slack.OpenApiClient.Models.RichTextStyle? Style { get => _explicitNullValueStyle; set { _explicitNullValueStyle = value; if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("style"); else _explicitNullProperties?.Remove("style"); } }
+        private global::Soenneker.Slack.OpenApiClient.Models.RichTextStyle? _explicitNullValueStyle = default!;
 #nullable restore
 #else
-        public global::Soenneker.Slack.OpenApiClient.Models.RichTextCanvasMessageUnfurlStyle Style { get => _explicitNullValueStyle; set { _explicitNullValueStyle = value; if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("style"); else _explicitNullProperties?.Remove("style"); } }
-        private global::Soenneker.Slack.OpenApiClient.Models.RichTextCanvasMessageUnfurlStyle _explicitNullValueStyle = default!;
+        public global::Soenneker.Slack.OpenApiClient.Models.RichTextStyle Style { get => _explicitNullValueStyle; set { _explicitNullValueStyle = value; if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("style"); else _explicitNullProperties?.Remove("style"); } }
+        private global::Soenneker.Slack.OpenApiClient.Models.RichTextStyle _explicitNullValueStyle = default!;
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
@@ -76,7 +76,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
             {
                 { "root_message_channel", n => { RootMessageChannel = n.GetStringValue(); } },
                 { "root_message_ts", n => { RootMessageTs = n.GetStringValue(); } },
-                { "style", n => { Style = n.GetObjectValue<global::Soenneker.Slack.OpenApiClient.Models.RichTextCanvasMessageUnfurlStyle>(global::Soenneker.Slack.OpenApiClient.Models.RichTextCanvasMessageUnfurlStyle.CreateFromDiscriminatorValue); } },
+                { "style", n => { Style = n.GetObjectValue<global::Soenneker.Slack.OpenApiClient.Models.RichTextStyle>(global::Soenneker.Slack.OpenApiClient.Models.RichTextStyle.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -89,7 +89,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
             base.Serialize(writer);
             writer.WriteStringValue("root_message_channel", RootMessageChannel);
             writer.WriteStringValue("root_message_ts", RootMessageTs);
-            writer.WriteObjectValue<global::Soenneker.Slack.OpenApiClient.Models.RichTextCanvasMessageUnfurlStyle>("style", Style);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
+            writer.WriteObjectValue<global::Soenneker.Slack.OpenApiClient.Models.RichTextStyle>("style", Style);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             
         }
     }

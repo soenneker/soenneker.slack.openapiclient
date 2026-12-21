@@ -78,8 +78,8 @@ namespace Soenneker.Slack.OpenApiClient.Models
         private List<global::Soenneker.Slack.OpenApiClient.Models.MatchTitleBlock> _explicitNullValueBlocks = default!;
 #endif
         /// <summary>The channel property</summary>
-        public global::Soenneker.Slack.OpenApiClient.Models.Channel3? Channel { get => _explicitNullValueChannel; set { _explicitNullValueChannel = value; AdditionalData?.Remove("channel"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("channel"); else _explicitNullProperties?.Remove("channel"); } }
-        private global::Soenneker.Slack.OpenApiClient.Models.Channel3? _explicitNullValueChannel = default!;
+        public global::Soenneker.Slack.OpenApiClient.Models.Channel5? Channel { get => _explicitNullValueChannel; set { _explicitNullValueChannel = value; AdditionalData?.Remove("channel"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("channel"); else _explicitNullProperties?.Remove("channel"); } }
+        private global::Soenneker.Slack.OpenApiClient.Models.Channel5? _explicitNullValueChannel = default!;
         /// <summary>The db_message property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -236,7 +236,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
             {
                 { "attachments", n => { Attachments = n.GetCollectionOfObjectValues<global::Soenneker.Slack.OpenApiClient.Models.Attachment7>(global::Soenneker.Slack.OpenApiClient.Models.Attachment7.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "blocks", n => { Blocks = n.GetCollectionOfObjectValues<global::Soenneker.Slack.OpenApiClient.Models.MatchTitleBlock>(global::Soenneker.Slack.OpenApiClient.Models.MatchTitleBlock.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "channel", n => { var parsed = n.GetEnumValue<global::Soenneker.Slack.OpenApiClient.Models.Channel3>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueChannel = default; _explicitNullProperties?.Remove("channel"); AdditionalData["channel"] = unknown; } else { Channel = parsed; AdditionalData.Remove("channel"); } } },
+                { "channel", n => { var parsed = n.GetEnumValue<global::Soenneker.Slack.OpenApiClient.Models.Channel5>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueChannel = default; _explicitNullProperties?.Remove("channel"); AdditionalData["channel"] = unknown; } else { Channel = parsed; AdditionalData.Remove("channel"); } } },
                 { "db_message", n => { DbMessage = n.GetObjectValue<global::Soenneker.Slack.OpenApiClient.Models.MessagesMatchDbMessage>(global::Soenneker.Slack.OpenApiClient.Models.MessagesMatchDbMessage.CreateFromDiscriminatorValue); } },
                 { "files", n => { Files = n.GetCollectionOfObjectValues<global::Soenneker.Slack.OpenApiClient.Models.FileElement4>(global::Soenneker.Slack.OpenApiClient.Models.FileElement4.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "iid", n => { Iid = n.GetStringValue(); } },
@@ -263,7 +263,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteCollectionOfObjectValues<global::Soenneker.Slack.OpenApiClient.Models.Attachment7>("attachments", Attachments);
             writer.WriteCollectionOfObjectValues<global::Soenneker.Slack.OpenApiClient.Models.MatchTitleBlock>("blocks", Blocks);
-            writer.WriteEnumValue<global::Soenneker.Slack.OpenApiClient.Models.Channel3>("channel", Channel);
+            writer.WriteEnumValue<global::Soenneker.Slack.OpenApiClient.Models.Channel5>("channel", Channel);
             writer.WriteObjectValue<global::Soenneker.Slack.OpenApiClient.Models.MessagesMatchDbMessage>("db_message", DbMessage);
             writer.WriteCollectionOfObjectValues<global::Soenneker.Slack.OpenApiClient.Models.FileElement4>("files", Files);
             writer.WriteStringValue("iid", Iid);

@@ -67,12 +67,12 @@ namespace Soenneker.Slack.OpenApiClient.Models
         /// <summary>The messages property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Soenneker.Slack.OpenApiClient.Models.Message10>? Messages { get => _explicitNullValueMessages; set { _explicitNullValueMessages = value; AdditionalData?.Remove("messages"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("messages"); else _explicitNullProperties?.Remove("messages"); } }
-        private List<global::Soenneker.Slack.OpenApiClient.Models.Message10>? _explicitNullValueMessages = default!;
+        public List<global::Soenneker.Slack.OpenApiClient.Models.Message11>? Messages { get => _explicitNullValueMessages; set { _explicitNullValueMessages = value; AdditionalData?.Remove("messages"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("messages"); else _explicitNullProperties?.Remove("messages"); } }
+        private List<global::Soenneker.Slack.OpenApiClient.Models.Message11>? _explicitNullValueMessages = default!;
 #nullable restore
 #else
-        public List<global::Soenneker.Slack.OpenApiClient.Models.Message10> Messages { get => _explicitNullValueMessages; set { _explicitNullValueMessages = value; AdditionalData?.Remove("messages"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("messages"); else _explicitNullProperties?.Remove("messages"); } }
-        private List<global::Soenneker.Slack.OpenApiClient.Models.Message10> _explicitNullValueMessages = default!;
+        public List<global::Soenneker.Slack.OpenApiClient.Models.Message11> Messages { get => _explicitNullValueMessages; set { _explicitNullValueMessages = value; AdditionalData?.Remove("messages"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("messages"); else _explicitNullProperties?.Remove("messages"); } }
+        private List<global::Soenneker.Slack.OpenApiClient.Models.Message11> _explicitNullValueMessages = default!;
 #endif
         /// <summary>The messages_status property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -162,7 +162,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
                 { "conversation_id", n => { ConversationId = n.GetStringValue(); } },
                 { "date_created", n => { DateCreated = n.GetDoubleValue(); } },
                 { "feedback_selections", n => { FeedbackSelections = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
-                { "messages", n => { Messages = n.GetCollectionOfObjectValues<global::Soenneker.Slack.OpenApiClient.Models.Message10>(global::Soenneker.Slack.OpenApiClient.Models.Message10.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "messages", n => { Messages = n.GetCollectionOfObjectValues<global::Soenneker.Slack.OpenApiClient.Models.Message11>(global::Soenneker.Slack.OpenApiClient.Models.Message11.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "messages_status", n => { MessagesStatus = n.GetStringValue(); } },
                 { "rating", n => { Rating = n.GetStringValue(); } },
                 { "team_id", n => { TeamId = n.GetStringValue(); } },
@@ -181,7 +181,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
             writer.WriteStringValue("conversation_id", ConversationId);
             writer.WriteDoubleValue("date_created", DateCreated);
             writer.WriteCollectionOfPrimitiveValues<string>("feedback_selections", FeedbackSelections);
-            writer.WriteCollectionOfObjectValues<global::Soenneker.Slack.OpenApiClient.Models.Message10>("messages", Messages);
+            writer.WriteCollectionOfObjectValues<global::Soenneker.Slack.OpenApiClient.Models.Message11>("messages", Messages);
             writer.WriteStringValue("messages_status", MessagesStatus);
             writer.WriteStringValue("rating", Rating);
             writer.WriteStringValue("team_id", TeamId);
