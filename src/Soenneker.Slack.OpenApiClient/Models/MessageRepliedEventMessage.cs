@@ -7,153 +7,56 @@ using System.IO;
 using System;
 namespace Soenneker.Slack.OpenApiClient.Models
 {
-    /// <summary>
-    /// Composed type wrapper for classes <see cref="global::Soenneker.Slack.OpenApiClient.Models.MessageRepliedEventMessageMember1"/>, <see cref="global::Soenneker.Slack.OpenApiClient.Models.MessageRepliedEventMessageMember10"/>, <see cref="global::Soenneker.Slack.OpenApiClient.Models.MessageRepliedEventMessageMember11"/>, <see cref="global::Soenneker.Slack.OpenApiClient.Models.MessageRepliedEventMessageMember12"/>, <see cref="global::Soenneker.Slack.OpenApiClient.Models.MessageRepliedEventMessageMember13"/>, <see cref="global::Soenneker.Slack.OpenApiClient.Models.MessageRepliedEventMessageMember14"/>, <see cref="global::Soenneker.Slack.OpenApiClient.Models.MessageRepliedEventMessageMember15"/>, <see cref="global::Soenneker.Slack.OpenApiClient.Models.MessageRepliedEventMessageMember16"/>, <see cref="global::Soenneker.Slack.OpenApiClient.Models.MessageRepliedEventMessageMember17"/>, <see cref="global::Soenneker.Slack.OpenApiClient.Models.MessageRepliedEventMessageMember2"/>, <see cref="global::Soenneker.Slack.OpenApiClient.Models.MessageRepliedEventMessageMember3"/>, <see cref="global::Soenneker.Slack.OpenApiClient.Models.MessageRepliedEventMessageMember4"/>, <see cref="global::Soenneker.Slack.OpenApiClient.Models.MessageRepliedEventMessageMember5"/>, <see cref="global::Soenneker.Slack.OpenApiClient.Models.MessageRepliedEventMessageMember6"/>, <see cref="global::Soenneker.Slack.OpenApiClient.Models.MessageRepliedEventMessageMember7"/>, <see cref="global::Soenneker.Slack.OpenApiClient.Models.MessageRepliedEventMessageMember8"/>, <see cref="global::Soenneker.Slack.OpenApiClient.Models.MessageRepliedEventMessageMember9"/>
-    /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    public partial class MessageRepliedEventMessage : IComposedTypeWrapper, IParsable
-    , global::Microsoft.Kiota.Abstractions.Serialization.IAdditionalDataHolder {
-        // Preserve ambiguous union payloads without inventing a discriminator.
-        /// <summary>The complete payload when no unique typed union branch can be selected.</summary>
-        public global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode UnrecognizedValue { get; set; } = null!;
-        public global::System.Collections.Generic.IDictionary<string, object> AdditionalData { get; set; } = new global::System.Collections.Generic.Dictionary<string, object>();
+    #pragma warning disable CS1591
+    public partial class MessageRepliedEventMessage : IAdditionalDataHolder, IParsable
+    #pragma warning restore CS1591
+    , global::Soenneker.OpenApi.Generated.IOpenApiExplicitNulls {
+        // Track explicitly assigned nulls separately from absent properties.
+        private global::System.Collections.Generic.HashSet<string> _explicitNullProperties = null!;
 
-        /// <summary>Composed type representation for type <see cref="global::Soenneker.Slack.OpenApiClient.Models.MessageRepliedEventMessageMember1"/></summary>
+        public virtual void CaptureExplicitNulls(global::Microsoft.Kiota.Abstractions.Serialization.IParseNode parseNode)
+        {
+            if (parseNode.GetChildNode("replies") is null) { _explicitNullValueReplies = default!; _explicitNullProperties?.Remove("replies"); }
+            else if (parseNode.GetChildNode("replies") is { } nullNodeReplies && nullNodeReplies.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Replies = null;
+            if (parseNode.GetChildNode("reply_count") is null) { _explicitNullValueReplyCount = default!; _explicitNullProperties?.Remove("reply_count"); }
+            else if (parseNode.GetChildNode("reply_count") is { } nullNodeReplyCount && nullNodeReplyCount.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ReplyCount = null;
+            if (parseNode.GetChildNode("thread_ts") is null) { _explicitNullValueThreadTs = default!; _explicitNullProperties?.Remove("thread_ts"); }
+            else if (parseNode.GetChildNode("thread_ts") is { } nullNodeThreadTs && nullNodeThreadTs.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ThreadTs = null;
+        }
+
+        /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
+        public IDictionary<string, object> AdditionalData { get; set; }
+        /// <summary>The replies property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Soenneker.Slack.OpenApiClient.Models.MessageRepliedEventMessageMember1? MessageRepliedEventMessageMember1 { get; set; }
+        public List<global::Soenneker.Slack.OpenApiClient.Models.AllMessageEvents>? Replies { get => _explicitNullValueReplies; set { _explicitNullValueReplies = value; AdditionalData?.Remove("replies"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("replies"); else _explicitNullProperties?.Remove("replies"); } }
+        private List<global::Soenneker.Slack.OpenApiClient.Models.AllMessageEvents>? _explicitNullValueReplies = default!;
 #nullable restore
 #else
-        public global::Soenneker.Slack.OpenApiClient.Models.MessageRepliedEventMessageMember1 MessageRepliedEventMessageMember1 { get; set; }
+        public List<global::Soenneker.Slack.OpenApiClient.Models.AllMessageEvents> Replies { get => _explicitNullValueReplies; set { _explicitNullValueReplies = value; AdditionalData?.Remove("replies"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("replies"); else _explicitNullProperties?.Remove("replies"); } }
+        private List<global::Soenneker.Slack.OpenApiClient.Models.AllMessageEvents> _explicitNullValueReplies = default!;
 #endif
-        /// <summary>Composed type representation for type <see cref="global::Soenneker.Slack.OpenApiClient.Models.MessageRepliedEventMessageMember10"/></summary>
+        /// <summary>The reply_count property</summary>
+        public double? ReplyCount { get => _explicitNullValueReplyCount; set { _explicitNullValueReplyCount = value; AdditionalData?.Remove("reply_count"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("reply_count"); else _explicitNullProperties?.Remove("reply_count"); } }
+        private double? _explicitNullValueReplyCount = default!;
+        /// <summary>The thread_ts property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Soenneker.Slack.OpenApiClient.Models.MessageRepliedEventMessageMember10? MessageRepliedEventMessageMember10 { get; set; }
+        public string? ThreadTs { get => _explicitNullValueThreadTs; set { _explicitNullValueThreadTs = value; AdditionalData?.Remove("thread_ts"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("thread_ts"); else _explicitNullProperties?.Remove("thread_ts"); } }
+        private string? _explicitNullValueThreadTs = default!;
 #nullable restore
 #else
-        public global::Soenneker.Slack.OpenApiClient.Models.MessageRepliedEventMessageMember10 MessageRepliedEventMessageMember10 { get; set; }
+        public string ThreadTs { get => _explicitNullValueThreadTs; set { _explicitNullValueThreadTs = value; AdditionalData?.Remove("thread_ts"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("thread_ts"); else _explicitNullProperties?.Remove("thread_ts"); } }
+        private string _explicitNullValueThreadTs = default!;
 #endif
-        /// <summary>Composed type representation for type <see cref="global::Soenneker.Slack.OpenApiClient.Models.MessageRepliedEventMessageMember11"/></summary>
-#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
-#nullable enable
-        public global::Soenneker.Slack.OpenApiClient.Models.MessageRepliedEventMessageMember11? MessageRepliedEventMessageMember11 { get; set; }
-#nullable restore
-#else
-        public global::Soenneker.Slack.OpenApiClient.Models.MessageRepliedEventMessageMember11 MessageRepliedEventMessageMember11 { get; set; }
-#endif
-        /// <summary>Composed type representation for type <see cref="global::Soenneker.Slack.OpenApiClient.Models.MessageRepliedEventMessageMember12"/></summary>
-#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
-#nullable enable
-        public global::Soenneker.Slack.OpenApiClient.Models.MessageRepliedEventMessageMember12? MessageRepliedEventMessageMember12 { get; set; }
-#nullable restore
-#else
-        public global::Soenneker.Slack.OpenApiClient.Models.MessageRepliedEventMessageMember12 MessageRepliedEventMessageMember12 { get; set; }
-#endif
-        /// <summary>Composed type representation for type <see cref="global::Soenneker.Slack.OpenApiClient.Models.MessageRepliedEventMessageMember13"/></summary>
-#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
-#nullable enable
-        public global::Soenneker.Slack.OpenApiClient.Models.MessageRepliedEventMessageMember13? MessageRepliedEventMessageMember13 { get; set; }
-#nullable restore
-#else
-        public global::Soenneker.Slack.OpenApiClient.Models.MessageRepliedEventMessageMember13 MessageRepliedEventMessageMember13 { get; set; }
-#endif
-        /// <summary>Composed type representation for type <see cref="global::Soenneker.Slack.OpenApiClient.Models.MessageRepliedEventMessageMember14"/></summary>
-#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
-#nullable enable
-        public global::Soenneker.Slack.OpenApiClient.Models.MessageRepliedEventMessageMember14? MessageRepliedEventMessageMember14 { get; set; }
-#nullable restore
-#else
-        public global::Soenneker.Slack.OpenApiClient.Models.MessageRepliedEventMessageMember14 MessageRepliedEventMessageMember14 { get; set; }
-#endif
-        /// <summary>Composed type representation for type <see cref="global::Soenneker.Slack.OpenApiClient.Models.MessageRepliedEventMessageMember15"/></summary>
-#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
-#nullable enable
-        public global::Soenneker.Slack.OpenApiClient.Models.MessageRepliedEventMessageMember15? MessageRepliedEventMessageMember15 { get; set; }
-#nullable restore
-#else
-        public global::Soenneker.Slack.OpenApiClient.Models.MessageRepliedEventMessageMember15 MessageRepliedEventMessageMember15 { get; set; }
-#endif
-        /// <summary>Composed type representation for type <see cref="global::Soenneker.Slack.OpenApiClient.Models.MessageRepliedEventMessageMember16"/></summary>
-#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
-#nullable enable
-        public global::Soenneker.Slack.OpenApiClient.Models.MessageRepliedEventMessageMember16? MessageRepliedEventMessageMember16 { get; set; }
-#nullable restore
-#else
-        public global::Soenneker.Slack.OpenApiClient.Models.MessageRepliedEventMessageMember16 MessageRepliedEventMessageMember16 { get; set; }
-#endif
-        /// <summary>Composed type representation for type <see cref="global::Soenneker.Slack.OpenApiClient.Models.MessageRepliedEventMessageMember17"/></summary>
-#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
-#nullable enable
-        public global::Soenneker.Slack.OpenApiClient.Models.MessageRepliedEventMessageMember17? MessageRepliedEventMessageMember17 { get; set; }
-#nullable restore
-#else
-        public global::Soenneker.Slack.OpenApiClient.Models.MessageRepliedEventMessageMember17 MessageRepliedEventMessageMember17 { get; set; }
-#endif
-        /// <summary>Composed type representation for type <see cref="global::Soenneker.Slack.OpenApiClient.Models.MessageRepliedEventMessageMember2"/></summary>
-#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
-#nullable enable
-        public global::Soenneker.Slack.OpenApiClient.Models.MessageRepliedEventMessageMember2? MessageRepliedEventMessageMember2 { get; set; }
-#nullable restore
-#else
-        public global::Soenneker.Slack.OpenApiClient.Models.MessageRepliedEventMessageMember2 MessageRepliedEventMessageMember2 { get; set; }
-#endif
-        /// <summary>Composed type representation for type <see cref="global::Soenneker.Slack.OpenApiClient.Models.MessageRepliedEventMessageMember3"/></summary>
-#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
-#nullable enable
-        public global::Soenneker.Slack.OpenApiClient.Models.MessageRepliedEventMessageMember3? MessageRepliedEventMessageMember3 { get; set; }
-#nullable restore
-#else
-        public global::Soenneker.Slack.OpenApiClient.Models.MessageRepliedEventMessageMember3 MessageRepliedEventMessageMember3 { get; set; }
-#endif
-        /// <summary>Composed type representation for type <see cref="global::Soenneker.Slack.OpenApiClient.Models.MessageRepliedEventMessageMember4"/></summary>
-#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
-#nullable enable
-        public global::Soenneker.Slack.OpenApiClient.Models.MessageRepliedEventMessageMember4? MessageRepliedEventMessageMember4 { get; set; }
-#nullable restore
-#else
-        public global::Soenneker.Slack.OpenApiClient.Models.MessageRepliedEventMessageMember4 MessageRepliedEventMessageMember4 { get; set; }
-#endif
-        /// <summary>Composed type representation for type <see cref="global::Soenneker.Slack.OpenApiClient.Models.MessageRepliedEventMessageMember5"/></summary>
-#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
-#nullable enable
-        public global::Soenneker.Slack.OpenApiClient.Models.MessageRepliedEventMessageMember5? MessageRepliedEventMessageMember5 { get; set; }
-#nullable restore
-#else
-        public global::Soenneker.Slack.OpenApiClient.Models.MessageRepliedEventMessageMember5 MessageRepliedEventMessageMember5 { get; set; }
-#endif
-        /// <summary>Composed type representation for type <see cref="global::Soenneker.Slack.OpenApiClient.Models.MessageRepliedEventMessageMember6"/></summary>
-#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
-#nullable enable
-        public global::Soenneker.Slack.OpenApiClient.Models.MessageRepliedEventMessageMember6? MessageRepliedEventMessageMember6 { get; set; }
-#nullable restore
-#else
-        public global::Soenneker.Slack.OpenApiClient.Models.MessageRepliedEventMessageMember6 MessageRepliedEventMessageMember6 { get; set; }
-#endif
-        /// <summary>Composed type representation for type <see cref="global::Soenneker.Slack.OpenApiClient.Models.MessageRepliedEventMessageMember7"/></summary>
-#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
-#nullable enable
-        public global::Soenneker.Slack.OpenApiClient.Models.MessageRepliedEventMessageMember7? MessageRepliedEventMessageMember7 { get; set; }
-#nullable restore
-#else
-        public global::Soenneker.Slack.OpenApiClient.Models.MessageRepliedEventMessageMember7 MessageRepliedEventMessageMember7 { get; set; }
-#endif
-        /// <summary>Composed type representation for type <see cref="global::Soenneker.Slack.OpenApiClient.Models.MessageRepliedEventMessageMember8"/></summary>
-#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
-#nullable enable
-        public global::Soenneker.Slack.OpenApiClient.Models.MessageRepliedEventMessageMember8? MessageRepliedEventMessageMember8 { get; set; }
-#nullable restore
-#else
-        public global::Soenneker.Slack.OpenApiClient.Models.MessageRepliedEventMessageMember8 MessageRepliedEventMessageMember8 { get; set; }
-#endif
-        /// <summary>Composed type representation for type <see cref="global::Soenneker.Slack.OpenApiClient.Models.MessageRepliedEventMessageMember9"/></summary>
-#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
-#nullable enable
-        public global::Soenneker.Slack.OpenApiClient.Models.MessageRepliedEventMessageMember9? MessageRepliedEventMessageMember9 { get; set; }
-#nullable restore
-#else
-        public global::Soenneker.Slack.OpenApiClient.Models.MessageRepliedEventMessageMember9 MessageRepliedEventMessageMember9 { get; set; }
-#endif
+        /// <summary>
+        /// Instantiates a new <see cref="global::Soenneker.Slack.OpenApiClient.Models.MessageRepliedEventMessage"/> and sets the default values.
+        /// </summary>
+        public MessageRepliedEventMessage()
+        {
+            AdditionalData = new Dictionary<string, object>();
+        }
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
@@ -162,81 +65,7 @@ namespace Soenneker.Slack.OpenApiClient.Models
         public static global::Soenneker.Slack.OpenApiClient.Models.MessageRepliedEventMessage CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            var result = new global::Soenneker.Slack.OpenApiClient.Models.MessageRepliedEventMessage();
-            
-            
-            
-            
-            
-            
-            
-            
-            
-            
-            
-            
-            
-            
-            
-            
-            
-            
-            var unionPayload = parseNode.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue);
-            bool? matchesUnionBranch0 = unionPayload is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject ? (bool?)null : (bool?)false;
-            bool? matchesUnionBranch1 = unionPayload is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject ? (bool?)null : (bool?)false;
-            bool? matchesUnionBranch2 = unionPayload is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject ? (bool?)null : (bool?)false;
-            bool? matchesUnionBranch3 = unionPayload is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject ? (bool?)null : (bool?)false;
-            bool? matchesUnionBranch4 = unionPayload is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject ? (bool?)null : (bool?)false;
-            bool? matchesUnionBranch5 = unionPayload is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject ? (bool?)null : (bool?)false;
-            bool? matchesUnionBranch6 = unionPayload is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject ? (bool?)null : (bool?)false;
-            bool? matchesUnionBranch7 = unionPayload is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject ? (bool?)null : (bool?)false;
-            bool? matchesUnionBranch8 = unionPayload is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject ? (bool?)null : (bool?)false;
-            bool? matchesUnionBranch9 = unionPayload is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject ? (bool?)null : (bool?)false;
-            bool? matchesUnionBranch10 = unionPayload is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject ? (bool?)null : (bool?)false;
-            bool? matchesUnionBranch11 = unionPayload is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject ? (bool?)null : (bool?)false;
-            bool? matchesUnionBranch12 = unionPayload is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject ? (bool?)null : (bool?)false;
-            bool? matchesUnionBranch13 = unionPayload is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject ? (bool?)null : (bool?)false;
-            bool? matchesUnionBranch14 = unionPayload is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject ? (bool?)null : (bool?)false;
-            bool? matchesUnionBranch15 = unionPayload is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject ? (bool?)null : (bool?)false;
-            bool? matchesUnionBranch16 = unionPayload is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject ? (bool?)null : (bool?)false;
-            int matchingUnionBranches = 0;
-            if (matchesUnionBranch0 != false) matchingUnionBranches++;
-            if (matchesUnionBranch1 != false) matchingUnionBranches++;
-            if (matchesUnionBranch2 != false) matchingUnionBranches++;
-            if (matchesUnionBranch3 != false) matchingUnionBranches++;
-            if (matchesUnionBranch4 != false) matchingUnionBranches++;
-            if (matchesUnionBranch5 != false) matchingUnionBranches++;
-            if (matchesUnionBranch6 != false) matchingUnionBranches++;
-            if (matchesUnionBranch7 != false) matchingUnionBranches++;
-            if (matchesUnionBranch8 != false) matchingUnionBranches++;
-            if (matchesUnionBranch9 != false) matchingUnionBranches++;
-            if (matchesUnionBranch10 != false) matchingUnionBranches++;
-            if (matchesUnionBranch11 != false) matchingUnionBranches++;
-            if (matchesUnionBranch12 != false) matchingUnionBranches++;
-            if (matchesUnionBranch13 != false) matchingUnionBranches++;
-            if (matchesUnionBranch14 != false) matchingUnionBranches++;
-            if (matchesUnionBranch15 != false) matchingUnionBranches++;
-            if (matchesUnionBranch16 != false) matchingUnionBranches++;
-            bool noSelectedUnionBranch = result.MessageRepliedEventMessageMember1 == null && result.MessageRepliedEventMessageMember10 == null && result.MessageRepliedEventMessageMember11 == null && result.MessageRepliedEventMessageMember12 == null && result.MessageRepliedEventMessageMember13 == null && result.MessageRepliedEventMessageMember14 == null && result.MessageRepliedEventMessageMember15 == null && result.MessageRepliedEventMessageMember16 == null && result.MessageRepliedEventMessageMember17 == null && result.MessageRepliedEventMessageMember2 == null && result.MessageRepliedEventMessageMember3 == null && result.MessageRepliedEventMessageMember4 == null && result.MessageRepliedEventMessageMember5 == null && result.MessageRepliedEventMessageMember6 == null && result.MessageRepliedEventMessageMember7 == null && result.MessageRepliedEventMessageMember8 == null && result.MessageRepliedEventMessageMember9 == null;
-            if (noSelectedUnionBranch && matchesUnionBranch0 == true && matchingUnionBranches == 1) result.MessageRepliedEventMessageMember1 = global::Soenneker.OpenApi.Generated.OpenApiNullTracking.Capture(new global::Soenneker.Slack.OpenApiClient.Models.MessageRepliedEventMessageMember1(), parseNode);
-            if (noSelectedUnionBranch && matchesUnionBranch1 == true && matchingUnionBranches == 1) result.MessageRepliedEventMessageMember10 = global::Soenneker.OpenApi.Generated.OpenApiNullTracking.Capture(new global::Soenneker.Slack.OpenApiClient.Models.MessageRepliedEventMessageMember10(), parseNode);
-            if (noSelectedUnionBranch && matchesUnionBranch2 == true && matchingUnionBranches == 1) result.MessageRepliedEventMessageMember11 = global::Soenneker.OpenApi.Generated.OpenApiNullTracking.Capture(new global::Soenneker.Slack.OpenApiClient.Models.MessageRepliedEventMessageMember11(), parseNode);
-            if (noSelectedUnionBranch && matchesUnionBranch3 == true && matchingUnionBranches == 1) result.MessageRepliedEventMessageMember12 = global::Soenneker.OpenApi.Generated.OpenApiNullTracking.Capture(new global::Soenneker.Slack.OpenApiClient.Models.MessageRepliedEventMessageMember12(), parseNode);
-            if (noSelectedUnionBranch && matchesUnionBranch4 == true && matchingUnionBranches == 1) result.MessageRepliedEventMessageMember13 = global::Soenneker.OpenApi.Generated.OpenApiNullTracking.Capture(new global::Soenneker.Slack.OpenApiClient.Models.MessageRepliedEventMessageMember13(), parseNode);
-            if (noSelectedUnionBranch && matchesUnionBranch5 == true && matchingUnionBranches == 1) result.MessageRepliedEventMessageMember14 = global::Soenneker.OpenApi.Generated.OpenApiNullTracking.Capture(new global::Soenneker.Slack.OpenApiClient.Models.MessageRepliedEventMessageMember14(), parseNode);
-            if (noSelectedUnionBranch && matchesUnionBranch6 == true && matchingUnionBranches == 1) result.MessageRepliedEventMessageMember15 = global::Soenneker.OpenApi.Generated.OpenApiNullTracking.Capture(new global::Soenneker.Slack.OpenApiClient.Models.MessageRepliedEventMessageMember15(), parseNode);
-            if (noSelectedUnionBranch && matchesUnionBranch7 == true && matchingUnionBranches == 1) result.MessageRepliedEventMessageMember16 = global::Soenneker.OpenApi.Generated.OpenApiNullTracking.Capture(new global::Soenneker.Slack.OpenApiClient.Models.MessageRepliedEventMessageMember16(), parseNode);
-            if (noSelectedUnionBranch && matchesUnionBranch8 == true && matchingUnionBranches == 1) result.MessageRepliedEventMessageMember17 = global::Soenneker.OpenApi.Generated.OpenApiNullTracking.Capture(new global::Soenneker.Slack.OpenApiClient.Models.MessageRepliedEventMessageMember17(), parseNode);
-            if (noSelectedUnionBranch && matchesUnionBranch9 == true && matchingUnionBranches == 1) result.MessageRepliedEventMessageMember2 = global::Soenneker.OpenApi.Generated.OpenApiNullTracking.Capture(new global::Soenneker.Slack.OpenApiClient.Models.MessageRepliedEventMessageMember2(), parseNode);
-            if (noSelectedUnionBranch && matchesUnionBranch10 == true && matchingUnionBranches == 1) result.MessageRepliedEventMessageMember3 = global::Soenneker.OpenApi.Generated.OpenApiNullTracking.Capture(new global::Soenneker.Slack.OpenApiClient.Models.MessageRepliedEventMessageMember3(), parseNode);
-            if (noSelectedUnionBranch && matchesUnionBranch11 == true && matchingUnionBranches == 1) result.MessageRepliedEventMessageMember4 = global::Soenneker.OpenApi.Generated.OpenApiNullTracking.Capture(new global::Soenneker.Slack.OpenApiClient.Models.MessageRepliedEventMessageMember4(), parseNode);
-            if (noSelectedUnionBranch && matchesUnionBranch12 == true && matchingUnionBranches == 1) result.MessageRepliedEventMessageMember5 = global::Soenneker.OpenApi.Generated.OpenApiNullTracking.Capture(new global::Soenneker.Slack.OpenApiClient.Models.MessageRepliedEventMessageMember5(), parseNode);
-            if (noSelectedUnionBranch && matchesUnionBranch13 == true && matchingUnionBranches == 1) result.MessageRepliedEventMessageMember6 = global::Soenneker.OpenApi.Generated.OpenApiNullTracking.Capture(new global::Soenneker.Slack.OpenApiClient.Models.MessageRepliedEventMessageMember6(), parseNode);
-            if (noSelectedUnionBranch && matchesUnionBranch14 == true && matchingUnionBranches == 1) result.MessageRepliedEventMessageMember7 = global::Soenneker.OpenApi.Generated.OpenApiNullTracking.Capture(new global::Soenneker.Slack.OpenApiClient.Models.MessageRepliedEventMessageMember7(), parseNode);
-            if (noSelectedUnionBranch && matchesUnionBranch15 == true && matchingUnionBranches == 1) result.MessageRepliedEventMessageMember8 = global::Soenneker.OpenApi.Generated.OpenApiNullTracking.Capture(new global::Soenneker.Slack.OpenApiClient.Models.MessageRepliedEventMessageMember8(), parseNode);
-            if (noSelectedUnionBranch && matchesUnionBranch16 == true && matchingUnionBranches == 1) result.MessageRepliedEventMessageMember9 = global::Soenneker.OpenApi.Generated.OpenApiNullTracking.Capture(new global::Soenneker.Slack.OpenApiClient.Models.MessageRepliedEventMessageMember9(), parseNode);
-            if (result.MessageRepliedEventMessageMember1 == null && result.MessageRepliedEventMessageMember10 == null && result.MessageRepliedEventMessageMember11 == null && result.MessageRepliedEventMessageMember12 == null && result.MessageRepliedEventMessageMember13 == null && result.MessageRepliedEventMessageMember14 == null && result.MessageRepliedEventMessageMember15 == null && result.MessageRepliedEventMessageMember16 == null && result.MessageRepliedEventMessageMember17 == null && result.MessageRepliedEventMessageMember2 == null && result.MessageRepliedEventMessageMember3 == null && result.MessageRepliedEventMessageMember4 == null && result.MessageRepliedEventMessageMember5 == null && result.MessageRepliedEventMessageMember6 == null && result.MessageRepliedEventMessageMember7 == null && result.MessageRepliedEventMessageMember8 == null && result.MessageRepliedEventMessageMember9 == null) result.UnrecognizedValue = unionPayload;
-return result;
+            return global::Soenneker.OpenApi.Generated.OpenApiNullTracking.Capture(new global::Soenneker.Slack.OpenApiClient.Models.MessageRepliedEventMessage(), parseNode);
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -244,13 +73,12 @@ return result;
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            if (UnrecognizedValue is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject rawFields) { var fields = new global::System.Collections.Generic.Dictionary<string, global::System.Action<IParseNode>>(); foreach (var entry in rawFields.GetValue()) fields[entry.Key] = _ => { }; return fields; }
-
-            if(MessageRepliedEventMessageMember1 != null || MessageRepliedEventMessageMember10 != null || MessageRepliedEventMessageMember11 != null || MessageRepliedEventMessageMember12 != null || MessageRepliedEventMessageMember13 != null || MessageRepliedEventMessageMember14 != null || MessageRepliedEventMessageMember15 != null || MessageRepliedEventMessageMember16 != null || MessageRepliedEventMessageMember17 != null || MessageRepliedEventMessageMember2 != null || MessageRepliedEventMessageMember3 != null || MessageRepliedEventMessageMember4 != null || MessageRepliedEventMessageMember5 != null || MessageRepliedEventMessageMember6 != null || MessageRepliedEventMessageMember7 != null || MessageRepliedEventMessageMember8 != null || MessageRepliedEventMessageMember9 != null)
+            return new Dictionary<string, Action<IParseNode>>
             {
-                return ParseNodeHelper.MergeDeserializersForIntersectionWrapper(MessageRepliedEventMessageMember1, MessageRepliedEventMessageMember10, MessageRepliedEventMessageMember11, MessageRepliedEventMessageMember12, MessageRepliedEventMessageMember13, MessageRepliedEventMessageMember14, MessageRepliedEventMessageMember15, MessageRepliedEventMessageMember16, MessageRepliedEventMessageMember17, MessageRepliedEventMessageMember2, MessageRepliedEventMessageMember3, MessageRepliedEventMessageMember4, MessageRepliedEventMessageMember5, MessageRepliedEventMessageMember6, MessageRepliedEventMessageMember7, MessageRepliedEventMessageMember8, MessageRepliedEventMessageMember9);
-            }
-            return new Dictionary<string, Action<IParseNode>>();
+                { "replies", n => { Replies = n.GetCollectionOfObjectValues<global::Soenneker.Slack.OpenApiClient.Models.AllMessageEvents>(global::Soenneker.Slack.OpenApiClient.Models.AllMessageEvents.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "reply_count", n => { ReplyCount = n.GetDoubleValue(); } },
+                { "thread_ts", n => { ThreadTs = n.GetStringValue(); } },
+            };
         }
         /// <summary>
         /// Serializes information the current object
@@ -258,46 +86,12 @@ return result;
         /// <param name="writer">Serialization writer to use to serialize this model</param>
         public virtual void Serialize(ISerializationWriter writer)
         {
-            if (global::System.Object.ReferenceEquals(writer, null)) throw new global::System.ArgumentNullException(nameof(writer));
-            if (MessageRepliedEventMessageMember1 == null && MessageRepliedEventMessageMember10 == null && MessageRepliedEventMessageMember11 == null && MessageRepliedEventMessageMember12 == null && MessageRepliedEventMessageMember13 == null && MessageRepliedEventMessageMember14 == null && MessageRepliedEventMessageMember15 == null && MessageRepliedEventMessageMember16 == null && MessageRepliedEventMessageMember17 == null && MessageRepliedEventMessageMember2 == null && MessageRepliedEventMessageMember3 == null && MessageRepliedEventMessageMember4 == null && MessageRepliedEventMessageMember5 == null && MessageRepliedEventMessageMember6 == null && MessageRepliedEventMessageMember7 == null && MessageRepliedEventMessageMember8 == null && MessageRepliedEventMessageMember9 == null) { if (UnrecognizedValue is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject rawObject) writer.WriteObjectValue(null, new global::Soenneker.OpenApi.Generated.OpenApiUnionAdditionalData(AdditionalData, rawObject)); else if (UnrecognizedValue != null) writer.WriteObjectValue(null, UnrecognizedValue); else if (AdditionalData.Count > 0) writer.WriteObjectValue(null, new global::Soenneker.OpenApi.Generated.OpenApiUnionAdditionalData(AdditionalData)); else writer.WriteNullValue(null); return; }
-            int selectedUnionBranches = 0;
-            if (MessageRepliedEventMessageMember1 != null) selectedUnionBranches++;
-            if (MessageRepliedEventMessageMember10 != null) selectedUnionBranches++;
-            if (MessageRepliedEventMessageMember11 != null) selectedUnionBranches++;
-            if (MessageRepliedEventMessageMember12 != null) selectedUnionBranches++;
-            if (MessageRepliedEventMessageMember13 != null) selectedUnionBranches++;
-            if (MessageRepliedEventMessageMember14 != null) selectedUnionBranches++;
-            if (MessageRepliedEventMessageMember15 != null) selectedUnionBranches++;
-            if (MessageRepliedEventMessageMember16 != null) selectedUnionBranches++;
-            if (MessageRepliedEventMessageMember17 != null) selectedUnionBranches++;
-            if (MessageRepliedEventMessageMember2 != null) selectedUnionBranches++;
-            if (MessageRepliedEventMessageMember3 != null) selectedUnionBranches++;
-            if (MessageRepliedEventMessageMember4 != null) selectedUnionBranches++;
-            if (MessageRepliedEventMessageMember5 != null) selectedUnionBranches++;
-            if (MessageRepliedEventMessageMember6 != null) selectedUnionBranches++;
-            if (MessageRepliedEventMessageMember7 != null) selectedUnionBranches++;
-            if (MessageRepliedEventMessageMember8 != null) selectedUnionBranches++;
-            if (MessageRepliedEventMessageMember9 != null) selectedUnionBranches++;
-            if (MessageRepliedEventMessageMember1 != null && selectedUnionBranches == 1) { if (MessageRepliedEventMessageMember1 is global::Microsoft.Kiota.Abstractions.Serialization.IAdditionalDataHolder selectedData) foreach (var entry in AdditionalData) selectedData.AdditionalData[entry.Key] = entry.Value; writer.WriteObjectValue(null, MessageRepliedEventMessageMember1); return; }
-            if (MessageRepliedEventMessageMember10 != null && selectedUnionBranches == 1) { if (MessageRepliedEventMessageMember10 is global::Microsoft.Kiota.Abstractions.Serialization.IAdditionalDataHolder selectedData) foreach (var entry in AdditionalData) selectedData.AdditionalData[entry.Key] = entry.Value; writer.WriteObjectValue(null, MessageRepliedEventMessageMember10); return; }
-            if (MessageRepliedEventMessageMember11 != null && selectedUnionBranches == 1) { if (MessageRepliedEventMessageMember11 is global::Microsoft.Kiota.Abstractions.Serialization.IAdditionalDataHolder selectedData) foreach (var entry in AdditionalData) selectedData.AdditionalData[entry.Key] = entry.Value; writer.WriteObjectValue(null, MessageRepliedEventMessageMember11); return; }
-            if (MessageRepliedEventMessageMember12 != null && selectedUnionBranches == 1) { if (MessageRepliedEventMessageMember12 is global::Microsoft.Kiota.Abstractions.Serialization.IAdditionalDataHolder selectedData) foreach (var entry in AdditionalData) selectedData.AdditionalData[entry.Key] = entry.Value; writer.WriteObjectValue(null, MessageRepliedEventMessageMember12); return; }
-            if (MessageRepliedEventMessageMember13 != null && selectedUnionBranches == 1) { if (MessageRepliedEventMessageMember13 is global::Microsoft.Kiota.Abstractions.Serialization.IAdditionalDataHolder selectedData) foreach (var entry in AdditionalData) selectedData.AdditionalData[entry.Key] = entry.Value; writer.WriteObjectValue(null, MessageRepliedEventMessageMember13); return; }
-            if (MessageRepliedEventMessageMember14 != null && selectedUnionBranches == 1) { if (MessageRepliedEventMessageMember14 is global::Microsoft.Kiota.Abstractions.Serialization.IAdditionalDataHolder selectedData) foreach (var entry in AdditionalData) selectedData.AdditionalData[entry.Key] = entry.Value; writer.WriteObjectValue(null, MessageRepliedEventMessageMember14); return; }
-            if (MessageRepliedEventMessageMember15 != null && selectedUnionBranches == 1) { if (MessageRepliedEventMessageMember15 is global::Microsoft.Kiota.Abstractions.Serialization.IAdditionalDataHolder selectedData) foreach (var entry in AdditionalData) selectedData.AdditionalData[entry.Key] = entry.Value; writer.WriteObjectValue(null, MessageRepliedEventMessageMember15); return; }
-            if (MessageRepliedEventMessageMember16 != null && selectedUnionBranches == 1) { if (MessageRepliedEventMessageMember16 is global::Microsoft.Kiota.Abstractions.Serialization.IAdditionalDataHolder selectedData) foreach (var entry in AdditionalData) selectedData.AdditionalData[entry.Key] = entry.Value; writer.WriteObjectValue(null, MessageRepliedEventMessageMember16); return; }
-            if (MessageRepliedEventMessageMember17 != null && selectedUnionBranches == 1) { if (MessageRepliedEventMessageMember17 is global::Microsoft.Kiota.Abstractions.Serialization.IAdditionalDataHolder selectedData) foreach (var entry in AdditionalData) selectedData.AdditionalData[entry.Key] = entry.Value; writer.WriteObjectValue(null, MessageRepliedEventMessageMember17); return; }
-            if (MessageRepliedEventMessageMember2 != null && selectedUnionBranches == 1) { if (MessageRepliedEventMessageMember2 is global::Microsoft.Kiota.Abstractions.Serialization.IAdditionalDataHolder selectedData) foreach (var entry in AdditionalData) selectedData.AdditionalData[entry.Key] = entry.Value; writer.WriteObjectValue(null, MessageRepliedEventMessageMember2); return; }
-            if (MessageRepliedEventMessageMember3 != null && selectedUnionBranches == 1) { if (MessageRepliedEventMessageMember3 is global::Microsoft.Kiota.Abstractions.Serialization.IAdditionalDataHolder selectedData) foreach (var entry in AdditionalData) selectedData.AdditionalData[entry.Key] = entry.Value; writer.WriteObjectValue(null, MessageRepliedEventMessageMember3); return; }
-            if (MessageRepliedEventMessageMember4 != null && selectedUnionBranches == 1) { if (MessageRepliedEventMessageMember4 is global::Microsoft.Kiota.Abstractions.Serialization.IAdditionalDataHolder selectedData) foreach (var entry in AdditionalData) selectedData.AdditionalData[entry.Key] = entry.Value; writer.WriteObjectValue(null, MessageRepliedEventMessageMember4); return; }
-            if (MessageRepliedEventMessageMember5 != null && selectedUnionBranches == 1) { if (MessageRepliedEventMessageMember5 is global::Microsoft.Kiota.Abstractions.Serialization.IAdditionalDataHolder selectedData) foreach (var entry in AdditionalData) selectedData.AdditionalData[entry.Key] = entry.Value; writer.WriteObjectValue(null, MessageRepliedEventMessageMember5); return; }
-            if (MessageRepliedEventMessageMember6 != null && selectedUnionBranches == 1) { if (MessageRepliedEventMessageMember6 is global::Microsoft.Kiota.Abstractions.Serialization.IAdditionalDataHolder selectedData) foreach (var entry in AdditionalData) selectedData.AdditionalData[entry.Key] = entry.Value; writer.WriteObjectValue(null, MessageRepliedEventMessageMember6); return; }
-            if (MessageRepliedEventMessageMember7 != null && selectedUnionBranches == 1) { if (MessageRepliedEventMessageMember7 is global::Microsoft.Kiota.Abstractions.Serialization.IAdditionalDataHolder selectedData) foreach (var entry in AdditionalData) selectedData.AdditionalData[entry.Key] = entry.Value; writer.WriteObjectValue(null, MessageRepliedEventMessageMember7); return; }
-            if (MessageRepliedEventMessageMember8 != null && selectedUnionBranches == 1) { if (MessageRepliedEventMessageMember8 is global::Microsoft.Kiota.Abstractions.Serialization.IAdditionalDataHolder selectedData) foreach (var entry in AdditionalData) selectedData.AdditionalData[entry.Key] = entry.Value; writer.WriteObjectValue(null, MessageRepliedEventMessageMember8); return; }
-            if (MessageRepliedEventMessageMember9 != null && selectedUnionBranches == 1) { if (MessageRepliedEventMessageMember9 is global::Microsoft.Kiota.Abstractions.Serialization.IAdditionalDataHolder selectedData) foreach (var entry in AdditionalData) selectedData.AdditionalData[entry.Key] = entry.Value; writer.WriteObjectValue(null, MessageRepliedEventMessageMember9); return; }
-
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteObjectValue<global::Soenneker.Slack.OpenApiClient.Models.MessageRepliedEventMessageMember1>(null, MessageRepliedEventMessageMember1, MessageRepliedEventMessageMember10, MessageRepliedEventMessageMember11, MessageRepliedEventMessageMember12, MessageRepliedEventMessageMember13, MessageRepliedEventMessageMember14, MessageRepliedEventMessageMember15, MessageRepliedEventMessageMember16, MessageRepliedEventMessageMember17, MessageRepliedEventMessageMember2, MessageRepliedEventMessageMember3, MessageRepliedEventMessageMember4, MessageRepliedEventMessageMember5, MessageRepliedEventMessageMember6, MessageRepliedEventMessageMember7, MessageRepliedEventMessageMember8, MessageRepliedEventMessageMember9);
+            writer.WriteCollectionOfObjectValues<global::Soenneker.Slack.OpenApiClient.Models.AllMessageEvents>("replies", Replies);
+            writer.WriteDoubleValue("reply_count", ReplyCount);
+            writer.WriteStringValue("thread_ts", ThreadTs);
+            if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
+            writer.WriteAdditionalData(AdditionalData);
         }
     }
 }
